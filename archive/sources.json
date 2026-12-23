@@ -1,0 +1,25 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "modified": "2026-04-09T06:30:00",
+  "files": [
+    {
+      "name": "deaths.json",
+      "url": "https://opendata.cbs.nl/ODataFeed/odata/71936ned/TypedDataSet",
+      "bytes": 1217182,
+      "sha256": "61b6f711db399505f1ccdc6362eeded0b450ac17aa565188534141a9b45f5116"
+    },
+    {
+      "name": "labels.json",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/71936ned/{WijzeVanDeelname,Leeftijd,Geslacht,Perioden}",
+      "bytes": 10426,
+      "sha256": "06368c5bef111d05162ff26e4f82738fefd176dab945f1138b632786cf080b97"
+    },
+    {
+      "name": "table.json",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/71936ned/TableInfos",
+      "bytes": 6221,
+      "sha256": "88144fac999de569fbd534b7dfc1cbf0ccacd408381dd4eb46617ec6d987577b"
+    }
+  ]
+}

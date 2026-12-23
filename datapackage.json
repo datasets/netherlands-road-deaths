@@ -1,0 +1,1203 @@
+{
+  "name": "netherlands-road-deaths",
+  "title": "Road Deaths in the Netherlands",
+  "description": "People killed on Dutch roads each year since 1996, by how they were travelling, age and sex. More cyclists now die than people in cars: 281 against 228 in 2025. In 1996 it was 239 against 609.",
+  "keywords": [
+    "road deaths netherlands",
+    "dutch traffic fatalities",
+    "cyclist deaths netherlands",
+    "cycling deaths by age",
+    "road deaths by type of road user",
+    "traffic accident deaths by age and sex",
+    "verkeersdoden",
+    "cbs statline road deaths"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.cbs.nl/en-gb/about-us/website/copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Statistics Netherlands (CBS), StatLine table 71936ned",
+      "path": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/71936ned/table"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 460,
+    "gate": {
+      "minRows": 300,
+      "key": [
+        "year",
+        "traveller"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/by-age.csv": {
+          "minRows": 2700,
+          "key": [
+            "year",
+            "traveller",
+            "age"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/detail.csv": {
+          "minRows": 4860,
+          "key": [
+            "year",
+            "traveller",
+            "age",
+            "sex"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/by-traveller.csv",
+      "name": "by-traveller",
+      "title": "Road deaths by year and type of road user",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "traveller"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the accident, which may differ from the year of death.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "traveller",
+            "type": "string",
+            "description": "Type of road user killed, or All road users for the total. Cyclists include e-bike riders; people in cars are drivers and passengers; mobility scooter users include other motorised vehicles for disabled people; moped riders include light mopeds and microcars; other covers buses, trams and farm vehicles, for example.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All road users",
+                "Cyclists",
+                "People in cars",
+                "Pedestrians",
+                "Mobility scooter users",
+                "Motorcyclists",
+                "Moped riders",
+                "People in vans and lorries",
+                "Other",
+                "Unknown"
+              ]
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "People killed.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "men",
+            "type": "integer",
+            "description": "Men and boys killed.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "women",
+            "type": "integer",
+            "description": "Women and girls killed.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of all road deaths that year, percent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Whether Statistics Netherlands calls the year's figures final or provisional. All are final so far.",
+            "constraints": {
+              "enum": [
+                "final",
+                "provisional",
+                "revised provisional"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-age.csv",
+      "name": "by-age",
+      "title": "Road deaths by year, type of road user and age",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "traveller",
+          "age"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the accident, which may differ from the year of death.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "traveller",
+            "type": "string",
+            "description": "Type of road user killed, or All road users for the total. Cyclists include e-bike riders; people in cars are drivers and passengers; mobility scooter users include other motorised vehicles for disabled people; moped riders include light mopeds and microcars; other covers buses, trams and farm vehicles, for example.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All road users",
+                "Cyclists",
+                "People in cars",
+                "Pedestrians",
+                "Mobility scooter users",
+                "Motorcyclists",
+                "Moped riders",
+                "People in vans and lorries",
+                "Other",
+                "Unknown"
+              ]
+            }
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "Age group at death, in years.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Under 15",
+                "15-19",
+                "20-29",
+                "30-39",
+                "40-49",
+                "50-59",
+                "60-69",
+                "70-79",
+                "80 and over"
+              ]
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "People killed.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/detail.csv",
+      "name": "detail",
+      "title": "Road deaths by year, type of road user, age and sex, without totals",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "traveller",
+          "age",
+          "sex"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the accident, which may differ from the year of death.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "traveller",
+            "type": "string",
+            "description": "Type of road user killed. No total row, so the rows can be added up. Cyclists include e-bike riders; people in cars are drivers and passengers; mobility scooter users include other motorised vehicles for disabled people; moped riders include light mopeds and microcars; other covers buses, trams and farm vehicles, for example.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Cyclists",
+                "People in cars",
+                "Pedestrians",
+                "Mobility scooter users",
+                "Motorcyclists",
+                "Moped riders",
+                "People in vans and lorries",
+                "Other",
+                "Unknown"
+              ]
+            }
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "Age group at death, in years.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Under 15",
+                "15-19",
+                "20-29",
+                "30-39",
+                "40-49",
+                "50-59",
+                "60-69",
+                "70-79",
+                "80 and over"
+              ]
+            }
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Men or Women; children are included.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Men",
+                "Women"
+              ]
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "People killed.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "cyclists-and-cars",
+      "title": "Dutch roads now kill more cyclists than people in cars: 281 against 228 in 2025",
+      "description": "People killed in road accidents in the Netherlands each year, by how they were travelling. In 1996 far more died in cars: 609, against 239 on bikes. Deaths in cars have since fallen by 63%, while those of cyclists have risen. Cyclists first overtook in 2017 and have been ahead every year since 2020. E-bikes count as bikes.",
+      "resources": [
+        "by-traveller"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "traveller",
+              "oneOf": [
+                "Cyclists",
+                "People in cars"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.deaths) && datum.deaths !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.deaths) / 1",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.traveller === 'Cyclists' ? 'Cyclists' : datum.traveller === 'People in cars' ? 'People in cars' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === 'Cyclists' ? 0 : datum.lab === 'People in cars' ? 0 : 0",
+            "as": "ldy"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "zero": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Cyclists",
+                    "People in cars"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Travelling"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "People killed",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Cyclists",
+                    "People in cars"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "x",
+                    "as": "lastx"
+                  }
+                ],
+                "groupby": [
+                  "lab"
+                ]
+              },
+              {
+                "filter": "datum.x - datum.lastx == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "baseline": "middle",
+              "dx": 7,
+              "dy": {
+                "expr": "datum.ldy"
+              },
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "lab"
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Cyclists",
+                    "People in cars"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "cyclists-by-age",
+      "title": "Cyclists killed at 70 or over: about 80 a year in the late 1990s, almost 150 a year now",
+      "description": "Cyclists killed on Dutch roads each year, by age. In 2025, 161 of the 281 were 70 or older. Among under-20s deaths fell from 56 in 1996 to 19. There are more older people now: relative to their numbers, Statistics Netherlands says, deaths of cyclists aged 70 and over have not risen in 25 years.",
+      "resources": [
+        "by-age"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "datum.traveller === 'Cyclists'"
+          },
+          {
+            "calculate": "datum.age === 'Under 15' || datum.age === '15-19' ? 'Under 20' : datum.age === '70-79' || datum.age === '80 and over' ? '70 and over' : '20 to 69'",
+            "as": "grp"
+          },
+          {
+            "calculate": "toNumber(datum.deaths)",
+            "as": "n"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "n",
+                "as": "deaths"
+              }
+            ],
+            "groupby": [
+              "year",
+              "grp"
+            ]
+          },
+          {
+            "filter": {
+              "field": "grp",
+              "oneOf": [
+                "70 and over",
+                "20 to 69",
+                "Under 20"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.deaths) && datum.deaths !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.deaths) / 1",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.grp === '70 and over' ? '70 and over' : datum.grp === '20 to 69' ? '20 to 69' : datum.grp === 'Under 20' ? 'Under 20' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === '70 and over' ? 0 : datum.lab === '20 to 69' ? 0 : datum.lab === 'Under 20' ? 0 : 0",
+            "as": "ldy"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "zero": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Cyclists killed",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "70 and over",
+                    "20 to 69",
+                    "Under 20"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#2563eb"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Age"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Cyclists killed",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Cyclists killed",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "70 and over",
+                    "20 to 69",
+                    "Under 20"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#2563eb"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "x",
+                    "as": "lastx"
+                  }
+                ],
+                "groupby": [
+                  "lab"
+                ]
+              },
+              {
+                "filter": "datum.x - datum.lastx == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "baseline": "middle",
+              "dx": 7,
+              "dy": {
+                "expr": "datum.ldy"
+              },
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Cyclists killed",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "lab"
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "70 and over",
+                    "20 to 69",
+                    "Under 20"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#2563eb"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "total",
+      "title": "Road deaths in the Netherlands fell by more than half to 2013, then rose to 759 in 2025",
+      "description": "Everyone killed in road accidents in the Netherlands each year, visitors included. Deaths fell from 1,251 in 1996 to 570 in both 2013 and 2014, the lowest in these records. They have since climbed by a third. The 759 killed in 2025 are the most since 2007, and 84 more than the year before.",
+      "resources": [
+        "by-traveller"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "traveller",
+              "oneOf": [
+                "All road users"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.deaths) && datum.deaths !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.deaths) / 1",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.traveller === 'All road users' ? 'All road users' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === 'All road users' ? 0 : 0",
+            "as": "ldy"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "zero": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1400
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "All road users"
+                  ],
+                  "range": [
+                    "#111827"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Travelling"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "People killed",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1400
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "All road users"
+                  ],
+                  "range": [
+                    "#111827"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 1996.3,
+                  "v": 1251,
+                  "t": "1,251"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dy": -9,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "\n"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1400
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2013.5,
+                  "v": 570,
+                  "t": "570"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dy": 18,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "\n"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1400
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2025,
+                  "v": 759,
+                  "t": "759"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dy": -10,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "\n"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "People killed",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1400
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

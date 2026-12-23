@@ -1,0 +1,4861 @@
+year,traveller,age,sex,deaths
+1996,Cyclists,Under 15,Men,16
+1996,Cyclists,Under 15,Women,14
+1996,Cyclists,15-19,Men,16
+1996,Cyclists,15-19,Women,10
+1996,Cyclists,20-29,Men,5
+1996,Cyclists,20-29,Women,5
+1996,Cyclists,30-39,Men,2
+1996,Cyclists,30-39,Women,2
+1996,Cyclists,40-49,Men,9
+1996,Cyclists,40-49,Women,5
+1996,Cyclists,50-59,Men,11
+1996,Cyclists,50-59,Women,9
+1996,Cyclists,60-69,Men,19
+1996,Cyclists,60-69,Women,9
+1996,Cyclists,70-79,Men,45
+1996,Cyclists,70-79,Women,25
+1996,Cyclists,80 and over,Men,27
+1996,Cyclists,80 and over,Women,10
+1996,People in cars,Under 15,Men,10
+1996,People in cars,Under 15,Women,6
+1996,People in cars,15-19,Men,28
+1996,People in cars,15-19,Women,8
+1996,People in cars,20-29,Men,166
+1996,People in cars,20-29,Women,35
+1996,People in cars,30-39,Men,85
+1996,People in cars,30-39,Women,26
+1996,People in cars,40-49,Men,54
+1996,People in cars,40-49,Women,26
+1996,People in cars,50-59,Men,38
+1996,People in cars,50-59,Women,15
+1996,People in cars,60-69,Men,30
+1996,People in cars,60-69,Women,10
+1996,People in cars,70-79,Men,21
+1996,People in cars,70-79,Women,21
+1996,People in cars,80 and over,Men,17
+1996,People in cars,80 and over,Women,13
+1996,Pedestrians,Under 15,Men,8
+1996,Pedestrians,Under 15,Women,4
+1996,Pedestrians,15-19,Men,4
+1996,Pedestrians,15-19,Women,7
+1996,Pedestrians,20-29,Men,12
+1996,Pedestrians,20-29,Women,3
+1996,Pedestrians,30-39,Men,6
+1996,Pedestrians,30-39,Women,2
+1996,Pedestrians,40-49,Men,7
+1996,Pedestrians,40-49,Women,5
+1996,Pedestrians,50-59,Men,6
+1996,Pedestrians,50-59,Women,4
+1996,Pedestrians,60-69,Men,8
+1996,Pedestrians,60-69,Women,6
+1996,Pedestrians,70-79,Men,9
+1996,Pedestrians,70-79,Women,20
+1996,Pedestrians,80 and over,Men,7
+1996,Pedestrians,80 and over,Women,14
+1996,Mobility scooter users,Under 15,Men,0
+1996,Mobility scooter users,Under 15,Women,0
+1996,Mobility scooter users,15-19,Men,0
+1996,Mobility scooter users,15-19,Women,0
+1996,Mobility scooter users,20-29,Men,0
+1996,Mobility scooter users,20-29,Women,0
+1996,Mobility scooter users,30-39,Men,0
+1996,Mobility scooter users,30-39,Women,0
+1996,Mobility scooter users,40-49,Men,0
+1996,Mobility scooter users,40-49,Women,0
+1996,Mobility scooter users,50-59,Men,0
+1996,Mobility scooter users,50-59,Women,0
+1996,Mobility scooter users,60-69,Men,1
+1996,Mobility scooter users,60-69,Women,0
+1996,Mobility scooter users,70-79,Men,1
+1996,Mobility scooter users,70-79,Women,0
+1996,Mobility scooter users,80 and over,Men,0
+1996,Mobility scooter users,80 and over,Women,0
+1996,Motorcyclists,Under 15,Men,0
+1996,Motorcyclists,Under 15,Women,0
+1996,Motorcyclists,15-19,Men,4
+1996,Motorcyclists,15-19,Women,1
+1996,Motorcyclists,20-29,Men,30
+1996,Motorcyclists,20-29,Women,3
+1996,Motorcyclists,30-39,Men,25
+1996,Motorcyclists,30-39,Women,2
+1996,Motorcyclists,40-49,Men,13
+1996,Motorcyclists,40-49,Women,1
+1996,Motorcyclists,50-59,Men,12
+1996,Motorcyclists,50-59,Women,0
+1996,Motorcyclists,60-69,Men,1
+1996,Motorcyclists,60-69,Women,0
+1996,Motorcyclists,70-79,Men,1
+1996,Motorcyclists,70-79,Women,1
+1996,Motorcyclists,80 and over,Men,0
+1996,Motorcyclists,80 and over,Women,0
+1996,Moped riders,Under 15,Men,2
+1996,Moped riders,Under 15,Women,2
+1996,Moped riders,15-19,Men,40
+1996,Moped riders,15-19,Women,7
+1996,Moped riders,20-29,Men,10
+1996,Moped riders,20-29,Women,3
+1996,Moped riders,30-39,Men,2
+1996,Moped riders,30-39,Women,1
+1996,Moped riders,40-49,Men,3
+1996,Moped riders,40-49,Women,1
+1996,Moped riders,50-59,Men,5
+1996,Moped riders,50-59,Women,2
+1996,Moped riders,60-69,Men,2
+1996,Moped riders,60-69,Women,0
+1996,Moped riders,70-79,Men,9
+1996,Moped riders,70-79,Women,2
+1996,Moped riders,80 and over,Men,7
+1996,Moped riders,80 and over,Women,2
+1996,People in vans and lorries,Under 15,Men,0
+1996,People in vans and lorries,Under 15,Women,0
+1996,People in vans and lorries,15-19,Men,1
+1996,People in vans and lorries,15-19,Women,0
+1996,People in vans and lorries,20-29,Men,5
+1996,People in vans and lorries,20-29,Women,1
+1996,People in vans and lorries,30-39,Men,5
+1996,People in vans and lorries,30-39,Women,0
+1996,People in vans and lorries,40-49,Men,7
+1996,People in vans and lorries,40-49,Women,0
+1996,People in vans and lorries,50-59,Men,4
+1996,People in vans and lorries,50-59,Women,1
+1996,People in vans and lorries,60-69,Men,3
+1996,People in vans and lorries,60-69,Women,0
+1996,People in vans and lorries,70-79,Men,0
+1996,People in vans and lorries,70-79,Women,0
+1996,People in vans and lorries,80 and over,Men,0
+1996,People in vans and lorries,80 and over,Women,0
+1996,Other,Under 15,Men,2
+1996,Other,Under 15,Women,1
+1996,Other,15-19,Men,2
+1996,Other,15-19,Women,1
+1996,Other,20-29,Men,13
+1996,Other,20-29,Women,3
+1996,Other,30-39,Men,0
+1996,Other,30-39,Women,1
+1996,Other,40-49,Men,1
+1996,Other,40-49,Women,0
+1996,Other,50-59,Men,3
+1996,Other,50-59,Women,1
+1996,Other,60-69,Men,0
+1996,Other,60-69,Women,0
+1996,Other,70-79,Men,1
+1996,Other,70-79,Women,1
+1996,Other,80 and over,Men,0
+1996,Other,80 and over,Women,1
+1996,Unknown,Under 15,Men,3
+1996,Unknown,Under 15,Women,0
+1996,Unknown,15-19,Men,1
+1996,Unknown,15-19,Women,0
+1996,Unknown,20-29,Men,1
+1996,Unknown,20-29,Women,1
+1996,Unknown,30-39,Men,1
+1996,Unknown,30-39,Women,0
+1996,Unknown,40-49,Men,2
+1996,Unknown,40-49,Women,0
+1996,Unknown,50-59,Men,0
+1996,Unknown,50-59,Women,0
+1996,Unknown,60-69,Men,2
+1996,Unknown,60-69,Women,0
+1996,Unknown,70-79,Men,2
+1996,Unknown,70-79,Women,2
+1996,Unknown,80 and over,Men,1
+1996,Unknown,80 and over,Women,1
+1997,Cyclists,Under 15,Men,20
+1997,Cyclists,Under 15,Women,15
+1997,Cyclists,15-19,Men,15
+1997,Cyclists,15-19,Women,12
+1997,Cyclists,20-29,Men,10
+1997,Cyclists,20-29,Women,6
+1997,Cyclists,30-39,Men,11
+1997,Cyclists,30-39,Women,4
+1997,Cyclists,40-49,Men,14
+1997,Cyclists,40-49,Women,9
+1997,Cyclists,50-59,Men,17
+1997,Cyclists,50-59,Women,6
+1997,Cyclists,60-69,Men,15
+1997,Cyclists,60-69,Women,16
+1997,Cyclists,70-79,Men,32
+1997,Cyclists,70-79,Women,22
+1997,Cyclists,80 and over,Men,28
+1997,Cyclists,80 and over,Women,12
+1997,People in cars,Under 15,Men,4
+1997,People in cars,Under 15,Women,10
+1997,People in cars,15-19,Men,31
+1997,People in cars,15-19,Women,10
+1997,People in cars,20-29,Men,164
+1997,People in cars,20-29,Women,39
+1997,People in cars,30-39,Men,74
+1997,People in cars,30-39,Women,16
+1997,People in cars,40-49,Men,54
+1997,People in cars,40-49,Women,18
+1997,People in cars,50-59,Men,41
+1997,People in cars,50-59,Women,14
+1997,People in cars,60-69,Men,22
+1997,People in cars,60-69,Women,11
+1997,People in cars,70-79,Men,27
+1997,People in cars,70-79,Women,32
+1997,People in cars,80 and over,Men,15
+1997,People in cars,80 and over,Women,9
+1997,Pedestrians,Under 15,Men,8
+1997,Pedestrians,Under 15,Women,8
+1997,Pedestrians,15-19,Men,4
+1997,Pedestrians,15-19,Women,1
+1997,Pedestrians,20-29,Men,5
+1997,Pedestrians,20-29,Women,3
+1997,Pedestrians,30-39,Men,5
+1997,Pedestrians,30-39,Women,2
+1997,Pedestrians,40-49,Men,3
+1997,Pedestrians,40-49,Women,5
+1997,Pedestrians,50-59,Men,13
+1997,Pedestrians,50-59,Women,8
+1997,Pedestrians,60-69,Men,10
+1997,Pedestrians,60-69,Women,4
+1997,Pedestrians,70-79,Men,11
+1997,Pedestrians,70-79,Women,11
+1997,Pedestrians,80 and over,Men,14
+1997,Pedestrians,80 and over,Women,17
+1997,Mobility scooter users,Under 15,Men,0
+1997,Mobility scooter users,Under 15,Women,0
+1997,Mobility scooter users,15-19,Men,0
+1997,Mobility scooter users,15-19,Women,0
+1997,Mobility scooter users,20-29,Men,0
+1997,Mobility scooter users,20-29,Women,0
+1997,Mobility scooter users,30-39,Men,0
+1997,Mobility scooter users,30-39,Women,0
+1997,Mobility scooter users,40-49,Men,1
+1997,Mobility scooter users,40-49,Women,0
+1997,Mobility scooter users,50-59,Men,1
+1997,Mobility scooter users,50-59,Women,0
+1997,Mobility scooter users,60-69,Men,1
+1997,Mobility scooter users,60-69,Women,2
+1997,Mobility scooter users,70-79,Men,3
+1997,Mobility scooter users,70-79,Women,1
+1997,Mobility scooter users,80 and over,Men,1
+1997,Mobility scooter users,80 and over,Women,2
+1997,Motorcyclists,Under 15,Men,0
+1997,Motorcyclists,Under 15,Women,0
+1997,Motorcyclists,15-19,Men,3
+1997,Motorcyclists,15-19,Women,2
+1997,Motorcyclists,20-29,Men,34
+1997,Motorcyclists,20-29,Women,4
+1997,Motorcyclists,30-39,Men,30
+1997,Motorcyclists,30-39,Women,2
+1997,Motorcyclists,40-49,Men,11
+1997,Motorcyclists,40-49,Women,2
+1997,Motorcyclists,50-59,Men,6
+1997,Motorcyclists,50-59,Women,1
+1997,Motorcyclists,60-69,Men,1
+1997,Motorcyclists,60-69,Women,0
+1997,Motorcyclists,70-79,Men,1
+1997,Motorcyclists,70-79,Women,1
+1997,Motorcyclists,80 and over,Men,0
+1997,Motorcyclists,80 and over,Women,0
+1997,Moped riders,Under 15,Men,1
+1997,Moped riders,Under 15,Women,0
+1997,Moped riders,15-19,Men,31
+1997,Moped riders,15-19,Women,8
+1997,Moped riders,20-29,Men,5
+1997,Moped riders,20-29,Women,1
+1997,Moped riders,30-39,Men,6
+1997,Moped riders,30-39,Women,2
+1997,Moped riders,40-49,Men,3
+1997,Moped riders,40-49,Women,2
+1997,Moped riders,50-59,Men,3
+1997,Moped riders,50-59,Women,1
+1997,Moped riders,60-69,Men,6
+1997,Moped riders,60-69,Women,2
+1997,Moped riders,70-79,Men,6
+1997,Moped riders,70-79,Women,1
+1997,Moped riders,80 and over,Men,7
+1997,Moped riders,80 and over,Women,1
+1997,People in vans and lorries,Under 15,Men,1
+1997,People in vans and lorries,Under 15,Women,0
+1997,People in vans and lorries,15-19,Men,1
+1997,People in vans and lorries,15-19,Women,0
+1997,People in vans and lorries,20-29,Men,9
+1997,People in vans and lorries,20-29,Women,0
+1997,People in vans and lorries,30-39,Men,9
+1997,People in vans and lorries,30-39,Women,0
+1997,People in vans and lorries,40-49,Men,8
+1997,People in vans and lorries,40-49,Women,2
+1997,People in vans and lorries,50-59,Men,2
+1997,People in vans and lorries,50-59,Women,0
+1997,People in vans and lorries,60-69,Men,2
+1997,People in vans and lorries,60-69,Women,0
+1997,People in vans and lorries,70-79,Men,0
+1997,People in vans and lorries,70-79,Women,0
+1997,People in vans and lorries,80 and over,Men,0
+1997,People in vans and lorries,80 and over,Women,0
+1997,Other,Under 15,Men,1
+1997,Other,Under 15,Women,0
+1997,Other,15-19,Men,2
+1997,Other,15-19,Women,0
+1997,Other,20-29,Men,0
+1997,Other,20-29,Women,0
+1997,Other,30-39,Men,0
+1997,Other,30-39,Women,0
+1997,Other,40-49,Men,1
+1997,Other,40-49,Women,0
+1997,Other,50-59,Men,0
+1997,Other,50-59,Women,0
+1997,Other,60-69,Men,1
+1997,Other,60-69,Women,0
+1997,Other,70-79,Men,0
+1997,Other,70-79,Women,0
+1997,Other,80 and over,Men,0
+1997,Other,80 and over,Women,0
+1997,Unknown,Under 15,Men,0
+1997,Unknown,Under 15,Women,0
+1997,Unknown,15-19,Men,0
+1997,Unknown,15-19,Women,0
+1997,Unknown,20-29,Men,3
+1997,Unknown,20-29,Women,0
+1997,Unknown,30-39,Men,3
+1997,Unknown,30-39,Women,1
+1997,Unknown,40-49,Men,2
+1997,Unknown,40-49,Women,0
+1997,Unknown,50-59,Men,3
+1997,Unknown,50-59,Women,0
+1997,Unknown,60-69,Men,0
+1997,Unknown,60-69,Women,0
+1997,Unknown,70-79,Men,1
+1997,Unknown,70-79,Women,0
+1997,Unknown,80 and over,Men,0
+1997,Unknown,80 and over,Women,0
+1998,Cyclists,Under 15,Men,14
+1998,Cyclists,Under 15,Women,8
+1998,Cyclists,15-19,Men,11
+1998,Cyclists,15-19,Women,8
+1998,Cyclists,20-29,Men,5
+1998,Cyclists,20-29,Women,5
+1998,Cyclists,30-39,Men,8
+1998,Cyclists,30-39,Women,3
+1998,Cyclists,40-49,Men,10
+1998,Cyclists,40-49,Women,2
+1998,Cyclists,50-59,Men,23
+1998,Cyclists,50-59,Women,7
+1998,Cyclists,60-69,Men,25
+1998,Cyclists,60-69,Women,21
+1998,Cyclists,70-79,Men,26
+1998,Cyclists,70-79,Women,11
+1998,Cyclists,80 and over,Men,18
+1998,Cyclists,80 and over,Women,7
+1998,People in cars,Under 15,Men,11
+1998,People in cars,Under 15,Women,6
+1998,People in cars,15-19,Men,34
+1998,People in cars,15-19,Women,12
+1998,People in cars,20-29,Men,162
+1998,People in cars,20-29,Women,30
+1998,People in cars,30-39,Men,83
+1998,People in cars,30-39,Women,20
+1998,People in cars,40-49,Men,44
+1998,People in cars,40-49,Women,21
+1998,People in cars,50-59,Men,32
+1998,People in cars,50-59,Women,20
+1998,People in cars,60-69,Men,29
+1998,People in cars,60-69,Women,16
+1998,People in cars,70-79,Men,35
+1998,People in cars,70-79,Women,26
+1998,People in cars,80 and over,Men,10
+1998,People in cars,80 and over,Women,12
+1998,Pedestrians,Under 15,Men,5
+1998,Pedestrians,Under 15,Women,5
+1998,Pedestrians,15-19,Men,6
+1998,Pedestrians,15-19,Women,2
+1998,Pedestrians,20-29,Men,11
+1998,Pedestrians,20-29,Women,5
+1998,Pedestrians,30-39,Men,9
+1998,Pedestrians,30-39,Women,4
+1998,Pedestrians,40-49,Men,9
+1998,Pedestrians,40-49,Women,2
+1998,Pedestrians,50-59,Men,11
+1998,Pedestrians,50-59,Women,8
+1998,Pedestrians,60-69,Men,3
+1998,Pedestrians,60-69,Women,8
+1998,Pedestrians,70-79,Men,12
+1998,Pedestrians,70-79,Women,13
+1998,Pedestrians,80 and over,Men,11
+1998,Pedestrians,80 and over,Women,9
+1998,Mobility scooter users,Under 15,Men,0
+1998,Mobility scooter users,Under 15,Women,0
+1998,Mobility scooter users,15-19,Men,0
+1998,Mobility scooter users,15-19,Women,0
+1998,Mobility scooter users,20-29,Men,0
+1998,Mobility scooter users,20-29,Women,0
+1998,Mobility scooter users,30-39,Men,0
+1998,Mobility scooter users,30-39,Women,0
+1998,Mobility scooter users,40-49,Men,0
+1998,Mobility scooter users,40-49,Women,0
+1998,Mobility scooter users,50-59,Men,0
+1998,Mobility scooter users,50-59,Women,1
+1998,Mobility scooter users,60-69,Men,0
+1998,Mobility scooter users,60-69,Women,1
+1998,Mobility scooter users,70-79,Men,1
+1998,Mobility scooter users,70-79,Women,0
+1998,Mobility scooter users,80 and over,Men,0
+1998,Mobility scooter users,80 and over,Women,0
+1998,Motorcyclists,Under 15,Men,0
+1998,Motorcyclists,Under 15,Women,0
+1998,Motorcyclists,15-19,Men,1
+1998,Motorcyclists,15-19,Women,1
+1998,Motorcyclists,20-29,Men,27
+1998,Motorcyclists,20-29,Women,1
+1998,Motorcyclists,30-39,Men,21
+1998,Motorcyclists,30-39,Women,2
+1998,Motorcyclists,40-49,Men,20
+1998,Motorcyclists,40-49,Women,2
+1998,Motorcyclists,50-59,Men,4
+1998,Motorcyclists,50-59,Women,0
+1998,Motorcyclists,60-69,Men,1
+1998,Motorcyclists,60-69,Women,0
+1998,Motorcyclists,70-79,Men,3
+1998,Motorcyclists,70-79,Women,0
+1998,Motorcyclists,80 and over,Men,2
+1998,Motorcyclists,80 and over,Women,0
+1998,Moped riders,Under 15,Men,0
+1998,Moped riders,Under 15,Women,0
+1998,Moped riders,15-19,Men,40
+1998,Moped riders,15-19,Women,8
+1998,Moped riders,20-29,Men,8
+1998,Moped riders,20-29,Women,2
+1998,Moped riders,30-39,Men,6
+1998,Moped riders,30-39,Women,0
+1998,Moped riders,40-49,Men,1
+1998,Moped riders,40-49,Women,2
+1998,Moped riders,50-59,Men,3
+1998,Moped riders,50-59,Women,2
+1998,Moped riders,60-69,Men,3
+1998,Moped riders,60-69,Women,0
+1998,Moped riders,70-79,Men,3
+1998,Moped riders,70-79,Women,2
+1998,Moped riders,80 and over,Men,2
+1998,Moped riders,80 and over,Women,0
+1998,People in vans and lorries,Under 15,Men,0
+1998,People in vans and lorries,Under 15,Women,0
+1998,People in vans and lorries,15-19,Men,2
+1998,People in vans and lorries,15-19,Women,0
+1998,People in vans and lorries,20-29,Men,3
+1998,People in vans and lorries,20-29,Women,0
+1998,People in vans and lorries,30-39,Men,4
+1998,People in vans and lorries,30-39,Women,1
+1998,People in vans and lorries,40-49,Men,8
+1998,People in vans and lorries,40-49,Women,0
+1998,People in vans and lorries,50-59,Men,2
+1998,People in vans and lorries,50-59,Women,0
+1998,People in vans and lorries,60-69,Men,1
+1998,People in vans and lorries,60-69,Women,0
+1998,People in vans and lorries,70-79,Men,0
+1998,People in vans and lorries,70-79,Women,0
+1998,People in vans and lorries,80 and over,Men,0
+1998,People in vans and lorries,80 and over,Women,0
+1998,Other,Under 15,Men,0
+1998,Other,Under 15,Women,0
+1998,Other,15-19,Men,1
+1998,Other,15-19,Women,0
+1998,Other,20-29,Men,1
+1998,Other,20-29,Women,2
+1998,Other,30-39,Men,0
+1998,Other,30-39,Women,0
+1998,Other,40-49,Men,0
+1998,Other,40-49,Women,0
+1998,Other,50-59,Men,0
+1998,Other,50-59,Women,1
+1998,Other,60-69,Men,0
+1998,Other,60-69,Women,0
+1998,Other,70-79,Men,2
+1998,Other,70-79,Women,0
+1998,Other,80 and over,Men,0
+1998,Other,80 and over,Women,0
+1998,Unknown,Under 15,Men,0
+1998,Unknown,Under 15,Women,0
+1998,Unknown,15-19,Men,0
+1998,Unknown,15-19,Women,0
+1998,Unknown,20-29,Men,0
+1998,Unknown,20-29,Women,0
+1998,Unknown,30-39,Men,0
+1998,Unknown,30-39,Women,0
+1998,Unknown,40-49,Men,0
+1998,Unknown,40-49,Women,0
+1998,Unknown,50-59,Men,0
+1998,Unknown,50-59,Women,0
+1998,Unknown,60-69,Men,2
+1998,Unknown,60-69,Women,0
+1998,Unknown,70-79,Men,0
+1998,Unknown,70-79,Women,0
+1998,Unknown,80 and over,Men,0
+1998,Unknown,80 and over,Women,1
+1999,Cyclists,Under 15,Men,26
+1999,Cyclists,Under 15,Women,12
+1999,Cyclists,15-19,Men,15
+1999,Cyclists,15-19,Women,7
+1999,Cyclists,20-29,Men,8
+1999,Cyclists,20-29,Women,2
+1999,Cyclists,30-39,Men,9
+1999,Cyclists,30-39,Women,2
+1999,Cyclists,40-49,Men,14
+1999,Cyclists,40-49,Women,4
+1999,Cyclists,50-59,Men,19
+1999,Cyclists,50-59,Women,8
+1999,Cyclists,60-69,Men,19
+1999,Cyclists,60-69,Women,11
+1999,Cyclists,70-79,Men,26
+1999,Cyclists,70-79,Women,14
+1999,Cyclists,80 and over,Men,23
+1999,Cyclists,80 and over,Women,8
+1999,People in cars,Under 15,Men,11
+1999,People in cars,Under 15,Women,10
+1999,People in cars,15-19,Men,40
+1999,People in cars,15-19,Women,13
+1999,People in cars,20-29,Men,145
+1999,People in cars,20-29,Women,31
+1999,People in cars,30-39,Men,65
+1999,People in cars,30-39,Women,23
+1999,People in cars,40-49,Men,52
+1999,People in cars,40-49,Women,18
+1999,People in cars,50-59,Men,32
+1999,People in cars,50-59,Women,16
+1999,People in cars,60-69,Men,30
+1999,People in cars,60-69,Women,12
+1999,People in cars,70-79,Men,33
+1999,People in cars,70-79,Women,25
+1999,People in cars,80 and over,Men,19
+1999,People in cars,80 and over,Women,12
+1999,Pedestrians,Under 15,Men,16
+1999,Pedestrians,Under 15,Women,4
+1999,Pedestrians,15-19,Men,2
+1999,Pedestrians,15-19,Women,3
+1999,Pedestrians,20-29,Men,7
+1999,Pedestrians,20-29,Women,5
+1999,Pedestrians,30-39,Men,6
+1999,Pedestrians,30-39,Women,2
+1999,Pedestrians,40-49,Men,7
+1999,Pedestrians,40-49,Women,2
+1999,Pedestrians,50-59,Men,11
+1999,Pedestrians,50-59,Women,2
+1999,Pedestrians,60-69,Men,12
+1999,Pedestrians,60-69,Women,5
+1999,Pedestrians,70-79,Men,17
+1999,Pedestrians,70-79,Women,8
+1999,Pedestrians,80 and over,Men,12
+1999,Pedestrians,80 and over,Women,9
+1999,Mobility scooter users,Under 15,Men,0
+1999,Mobility scooter users,Under 15,Women,0
+1999,Mobility scooter users,15-19,Men,0
+1999,Mobility scooter users,15-19,Women,0
+1999,Mobility scooter users,20-29,Men,1
+1999,Mobility scooter users,20-29,Women,0
+1999,Mobility scooter users,30-39,Men,0
+1999,Mobility scooter users,30-39,Women,0
+1999,Mobility scooter users,40-49,Men,0
+1999,Mobility scooter users,40-49,Women,0
+1999,Mobility scooter users,50-59,Men,0
+1999,Mobility scooter users,50-59,Women,0
+1999,Mobility scooter users,60-69,Men,1
+1999,Mobility scooter users,60-69,Women,1
+1999,Mobility scooter users,70-79,Men,0
+1999,Mobility scooter users,70-79,Women,4
+1999,Mobility scooter users,80 and over,Men,1
+1999,Mobility scooter users,80 and over,Women,2
+1999,Motorcyclists,Under 15,Men,1
+1999,Motorcyclists,Under 15,Women,1
+1999,Motorcyclists,15-19,Men,2
+1999,Motorcyclists,15-19,Women,0
+1999,Motorcyclists,20-29,Men,30
+1999,Motorcyclists,20-29,Women,4
+1999,Motorcyclists,30-39,Men,26
+1999,Motorcyclists,30-39,Women,1
+1999,Motorcyclists,40-49,Men,9
+1999,Motorcyclists,40-49,Women,1
+1999,Motorcyclists,50-59,Men,6
+1999,Motorcyclists,50-59,Women,0
+1999,Motorcyclists,60-69,Men,1
+1999,Motorcyclists,60-69,Women,0
+1999,Motorcyclists,70-79,Men,0
+1999,Motorcyclists,70-79,Women,0
+1999,Motorcyclists,80 and over,Men,1
+1999,Motorcyclists,80 and over,Women,0
+1999,Moped riders,Under 15,Men,1
+1999,Moped riders,Under 15,Women,0
+1999,Moped riders,15-19,Men,25
+1999,Moped riders,15-19,Women,10
+1999,Moped riders,20-29,Men,8
+1999,Moped riders,20-29,Women,0
+1999,Moped riders,30-39,Men,9
+1999,Moped riders,30-39,Women,3
+1999,Moped riders,40-49,Men,5
+1999,Moped riders,40-49,Women,0
+1999,Moped riders,50-59,Men,6
+1999,Moped riders,50-59,Women,2
+1999,Moped riders,60-69,Men,4
+1999,Moped riders,60-69,Women,3
+1999,Moped riders,70-79,Men,11
+1999,Moped riders,70-79,Women,3
+1999,Moped riders,80 and over,Men,6
+1999,Moped riders,80 and over,Women,0
+1999,People in vans and lorries,Under 15,Men,0
+1999,People in vans and lorries,Under 15,Women,1
+1999,People in vans and lorries,15-19,Men,2
+1999,People in vans and lorries,15-19,Women,0
+1999,People in vans and lorries,20-29,Men,10
+1999,People in vans and lorries,20-29,Women,2
+1999,People in vans and lorries,30-39,Men,9
+1999,People in vans and lorries,30-39,Women,0
+1999,People in vans and lorries,40-49,Men,3
+1999,People in vans and lorries,40-49,Women,1
+1999,People in vans and lorries,50-59,Men,8
+1999,People in vans and lorries,50-59,Women,0
+1999,People in vans and lorries,60-69,Men,3
+1999,People in vans and lorries,60-69,Women,0
+1999,People in vans and lorries,70-79,Men,2
+1999,People in vans and lorries,70-79,Women,0
+1999,People in vans and lorries,80 and over,Men,0
+1999,People in vans and lorries,80 and over,Women,0
+1999,Other,Under 15,Men,0
+1999,Other,Under 15,Women,0
+1999,Other,15-19,Men,0
+1999,Other,15-19,Women,0
+1999,Other,20-29,Men,1
+1999,Other,20-29,Women,0
+1999,Other,30-39,Men,2
+1999,Other,30-39,Women,0
+1999,Other,40-49,Men,0
+1999,Other,40-49,Women,1
+1999,Other,50-59,Men,0
+1999,Other,50-59,Women,0
+1999,Other,60-69,Men,0
+1999,Other,60-69,Women,0
+1999,Other,70-79,Men,0
+1999,Other,70-79,Women,0
+1999,Other,80 and over,Men,0
+1999,Other,80 and over,Women,0
+1999,Unknown,Under 15,Men,0
+1999,Unknown,Under 15,Women,0
+1999,Unknown,15-19,Men,0
+1999,Unknown,15-19,Women,1
+1999,Unknown,20-29,Men,1
+1999,Unknown,20-29,Women,0
+1999,Unknown,30-39,Men,1
+1999,Unknown,30-39,Women,0
+1999,Unknown,40-49,Men,1
+1999,Unknown,40-49,Women,0
+1999,Unknown,50-59,Men,0
+1999,Unknown,50-59,Women,0
+1999,Unknown,60-69,Men,0
+1999,Unknown,60-69,Women,3
+1999,Unknown,70-79,Men,0
+1999,Unknown,70-79,Women,1
+1999,Unknown,80 and over,Men,0
+1999,Unknown,80 and over,Women,0
+2000,Cyclists,Under 15,Men,17
+2000,Cyclists,Under 15,Women,13
+2000,Cyclists,15-19,Men,15
+2000,Cyclists,15-19,Women,5
+2000,Cyclists,20-29,Men,8
+2000,Cyclists,20-29,Women,4
+2000,Cyclists,30-39,Men,12
+2000,Cyclists,30-39,Women,7
+2000,Cyclists,40-49,Men,11
+2000,Cyclists,40-49,Women,4
+2000,Cyclists,50-59,Men,13
+2000,Cyclists,50-59,Women,10
+2000,Cyclists,60-69,Men,22
+2000,Cyclists,60-69,Women,12
+2000,Cyclists,70-79,Men,26
+2000,Cyclists,70-79,Women,25
+2000,Cyclists,80 and over,Men,24
+2000,Cyclists,80 and over,Women,5
+2000,People in cars,Under 15,Men,6
+2000,People in cars,Under 15,Women,6
+2000,People in cars,15-19,Men,34
+2000,People in cars,15-19,Women,18
+2000,People in cars,20-29,Men,140
+2000,People in cars,20-29,Women,33
+2000,People in cars,30-39,Men,67
+2000,People in cars,30-39,Women,16
+2000,People in cars,40-49,Men,39
+2000,People in cars,40-49,Women,16
+2000,People in cars,50-59,Men,43
+2000,People in cars,50-59,Women,17
+2000,People in cars,60-69,Men,23
+2000,People in cars,60-69,Women,15
+2000,People in cars,70-79,Men,34
+2000,People in cars,70-79,Women,17
+2000,People in cars,80 and over,Men,11
+2000,People in cars,80 and over,Women,8
+2000,Pedestrians,Under 15,Men,9
+2000,Pedestrians,Under 15,Women,2
+2000,Pedestrians,15-19,Men,4
+2000,Pedestrians,15-19,Women,2
+2000,Pedestrians,20-29,Men,15
+2000,Pedestrians,20-29,Women,0
+2000,Pedestrians,30-39,Men,10
+2000,Pedestrians,30-39,Women,2
+2000,Pedestrians,40-49,Men,6
+2000,Pedestrians,40-49,Women,6
+2000,Pedestrians,50-59,Men,9
+2000,Pedestrians,50-59,Women,1
+2000,Pedestrians,60-69,Men,10
+2000,Pedestrians,60-69,Women,6
+2000,Pedestrians,70-79,Men,6
+2000,Pedestrians,70-79,Women,7
+2000,Pedestrians,80 and over,Men,11
+2000,Pedestrians,80 and over,Women,8
+2000,Mobility scooter users,Under 15,Men,0
+2000,Mobility scooter users,Under 15,Women,0
+2000,Mobility scooter users,15-19,Men,0
+2000,Mobility scooter users,15-19,Women,0
+2000,Mobility scooter users,20-29,Men,0
+2000,Mobility scooter users,20-29,Women,0
+2000,Mobility scooter users,30-39,Men,0
+2000,Mobility scooter users,30-39,Women,0
+2000,Mobility scooter users,40-49,Men,0
+2000,Mobility scooter users,40-49,Women,0
+2000,Mobility scooter users,50-59,Men,0
+2000,Mobility scooter users,50-59,Women,0
+2000,Mobility scooter users,60-69,Men,0
+2000,Mobility scooter users,60-69,Women,0
+2000,Mobility scooter users,70-79,Men,1
+2000,Mobility scooter users,70-79,Women,1
+2000,Mobility scooter users,80 and over,Men,2
+2000,Mobility scooter users,80 and over,Women,2
+2000,Motorcyclists,Under 15,Men,0
+2000,Motorcyclists,Under 15,Women,0
+2000,Motorcyclists,15-19,Men,7
+2000,Motorcyclists,15-19,Women,0
+2000,Motorcyclists,20-29,Men,24
+2000,Motorcyclists,20-29,Women,2
+2000,Motorcyclists,30-39,Men,22
+2000,Motorcyclists,30-39,Women,2
+2000,Motorcyclists,40-49,Men,20
+2000,Motorcyclists,40-49,Women,3
+2000,Motorcyclists,50-59,Men,13
+2000,Motorcyclists,50-59,Women,0
+2000,Motorcyclists,60-69,Men,1
+2000,Motorcyclists,60-69,Women,0
+2000,Motorcyclists,70-79,Men,1
+2000,Motorcyclists,70-79,Women,0
+2000,Motorcyclists,80 and over,Men,0
+2000,Motorcyclists,80 and over,Women,0
+2000,Moped riders,Under 15,Men,2
+2000,Moped riders,Under 15,Women,0
+2000,Moped riders,15-19,Men,35
+2000,Moped riders,15-19,Women,8
+2000,Moped riders,20-29,Men,11
+2000,Moped riders,20-29,Women,2
+2000,Moped riders,30-39,Men,3
+2000,Moped riders,30-39,Women,1
+2000,Moped riders,40-49,Men,8
+2000,Moped riders,40-49,Women,0
+2000,Moped riders,50-59,Men,3
+2000,Moped riders,50-59,Women,3
+2000,Moped riders,60-69,Men,7
+2000,Moped riders,60-69,Women,1
+2000,Moped riders,70-79,Men,11
+2000,Moped riders,70-79,Women,3
+2000,Moped riders,80 and over,Men,5
+2000,Moped riders,80 and over,Women,1
+2000,People in vans and lorries,Under 15,Men,3
+2000,People in vans and lorries,Under 15,Women,1
+2000,People in vans and lorries,15-19,Men,8
+2000,People in vans and lorries,15-19,Women,0
+2000,People in vans and lorries,20-29,Men,14
+2000,People in vans and lorries,20-29,Women,2
+2000,People in vans and lorries,30-39,Men,13
+2000,People in vans and lorries,30-39,Women,2
+2000,People in vans and lorries,40-49,Men,6
+2000,People in vans and lorries,40-49,Women,0
+2000,People in vans and lorries,50-59,Men,6
+2000,People in vans and lorries,50-59,Women,2
+2000,People in vans and lorries,60-69,Men,0
+2000,People in vans and lorries,60-69,Women,0
+2000,People in vans and lorries,70-79,Men,1
+2000,People in vans and lorries,70-79,Women,0
+2000,People in vans and lorries,80 and over,Men,0
+2000,People in vans and lorries,80 and over,Women,0
+2000,Other,Under 15,Men,0
+2000,Other,Under 15,Women,0
+2000,Other,15-19,Men,1
+2000,Other,15-19,Women,1
+2000,Other,20-29,Men,0
+2000,Other,20-29,Women,1
+2000,Other,30-39,Men,0
+2000,Other,30-39,Women,0
+2000,Other,40-49,Men,4
+2000,Other,40-49,Women,1
+2000,Other,50-59,Men,1
+2000,Other,50-59,Women,0
+2000,Other,60-69,Men,0
+2000,Other,60-69,Women,0
+2000,Other,70-79,Men,0
+2000,Other,70-79,Women,0
+2000,Other,80 and over,Men,0
+2000,Other,80 and over,Women,0
+2000,Unknown,Under 15,Men,0
+2000,Unknown,Under 15,Women,0
+2000,Unknown,15-19,Men,0
+2000,Unknown,15-19,Women,0
+2000,Unknown,20-29,Men,0
+2000,Unknown,20-29,Women,0
+2000,Unknown,30-39,Men,0
+2000,Unknown,30-39,Women,0
+2000,Unknown,40-49,Men,2
+2000,Unknown,40-49,Women,0
+2000,Unknown,50-59,Men,0
+2000,Unknown,50-59,Women,0
+2000,Unknown,60-69,Men,0
+2000,Unknown,60-69,Women,0
+2000,Unknown,70-79,Men,0
+2000,Unknown,70-79,Women,1
+2000,Unknown,80 and over,Men,1
+2000,Unknown,80 and over,Women,0
+2001,Cyclists,Under 15,Men,14
+2001,Cyclists,Under 15,Women,5
+2001,Cyclists,15-19,Men,12
+2001,Cyclists,15-19,Women,6
+2001,Cyclists,20-29,Men,10
+2001,Cyclists,20-29,Women,5
+2001,Cyclists,30-39,Men,11
+2001,Cyclists,30-39,Women,7
+2001,Cyclists,40-49,Men,13
+2001,Cyclists,40-49,Women,7
+2001,Cyclists,50-59,Men,22
+2001,Cyclists,50-59,Women,8
+2001,Cyclists,60-69,Men,15
+2001,Cyclists,60-69,Women,13
+2001,Cyclists,70-79,Men,31
+2001,Cyclists,70-79,Women,17
+2001,Cyclists,80 and over,Men,24
+2001,Cyclists,80 and over,Women,5
+2001,People in cars,Under 15,Men,8
+2001,People in cars,Under 15,Women,7
+2001,People in cars,15-19,Men,39
+2001,People in cars,15-19,Women,7
+2001,People in cars,20-29,Men,110
+2001,People in cars,20-29,Women,32
+2001,People in cars,30-39,Men,71
+2001,People in cars,30-39,Women,20
+2001,People in cars,40-49,Men,44
+2001,People in cars,40-49,Women,14
+2001,People in cars,50-59,Men,37
+2001,People in cars,50-59,Women,9
+2001,People in cars,60-69,Men,24
+2001,People in cars,60-69,Women,16
+2001,People in cars,70-79,Men,27
+2001,People in cars,70-79,Women,18
+2001,People in cars,80 and over,Men,11
+2001,People in cars,80 and over,Women,10
+2001,Pedestrians,Under 15,Men,12
+2001,Pedestrians,Under 15,Women,2
+2001,Pedestrians,15-19,Men,6
+2001,Pedestrians,15-19,Women,5
+2001,Pedestrians,20-29,Men,7
+2001,Pedestrians,20-29,Women,0
+2001,Pedestrians,30-39,Men,4
+2001,Pedestrians,30-39,Women,1
+2001,Pedestrians,40-49,Men,8
+2001,Pedestrians,40-49,Women,3
+2001,Pedestrians,50-59,Men,7
+2001,Pedestrians,50-59,Women,3
+2001,Pedestrians,60-69,Men,8
+2001,Pedestrians,60-69,Women,3
+2001,Pedestrians,70-79,Men,9
+2001,Pedestrians,70-79,Women,9
+2001,Pedestrians,80 and over,Men,16
+2001,Pedestrians,80 and over,Women,12
+2001,Mobility scooter users,Under 15,Men,0
+2001,Mobility scooter users,Under 15,Women,0
+2001,Mobility scooter users,15-19,Men,0
+2001,Mobility scooter users,15-19,Women,0
+2001,Mobility scooter users,20-29,Men,0
+2001,Mobility scooter users,20-29,Women,0
+2001,Mobility scooter users,30-39,Men,0
+2001,Mobility scooter users,30-39,Women,0
+2001,Mobility scooter users,40-49,Men,0
+2001,Mobility scooter users,40-49,Women,0
+2001,Mobility scooter users,50-59,Men,0
+2001,Mobility scooter users,50-59,Women,1
+2001,Mobility scooter users,60-69,Men,1
+2001,Mobility scooter users,60-69,Women,0
+2001,Mobility scooter users,70-79,Men,0
+2001,Mobility scooter users,70-79,Women,1
+2001,Mobility scooter users,80 and over,Men,3
+2001,Mobility scooter users,80 and over,Women,1
+2001,Motorcyclists,Under 15,Men,1
+2001,Motorcyclists,Under 15,Women,0
+2001,Motorcyclists,15-19,Men,2
+2001,Motorcyclists,15-19,Women,1
+2001,Motorcyclists,20-29,Men,21
+2001,Motorcyclists,20-29,Women,1
+2001,Motorcyclists,30-39,Men,38
+2001,Motorcyclists,30-39,Women,1
+2001,Motorcyclists,40-49,Men,11
+2001,Motorcyclists,40-49,Women,2
+2001,Motorcyclists,50-59,Men,5
+2001,Motorcyclists,50-59,Women,0
+2001,Motorcyclists,60-69,Men,2
+2001,Motorcyclists,60-69,Women,0
+2001,Motorcyclists,70-79,Men,0
+2001,Motorcyclists,70-79,Women,0
+2001,Motorcyclists,80 and over,Men,0
+2001,Motorcyclists,80 and over,Women,0
+2001,Moped riders,Under 15,Men,1
+2001,Moped riders,Under 15,Women,0
+2001,Moped riders,15-19,Men,22
+2001,Moped riders,15-19,Women,3
+2001,Moped riders,20-29,Men,11
+2001,Moped riders,20-29,Women,1
+2001,Moped riders,30-39,Men,5
+2001,Moped riders,30-39,Women,0
+2001,Moped riders,40-49,Men,4
+2001,Moped riders,40-49,Women,1
+2001,Moped riders,50-59,Men,6
+2001,Moped riders,50-59,Women,1
+2001,Moped riders,60-69,Men,5
+2001,Moped riders,60-69,Women,2
+2001,Moped riders,70-79,Men,12
+2001,Moped riders,70-79,Women,0
+2001,Moped riders,80 and over,Men,4
+2001,Moped riders,80 and over,Women,0
+2001,People in vans and lorries,Under 15,Men,0
+2001,People in vans and lorries,Under 15,Women,0
+2001,People in vans and lorries,15-19,Men,1
+2001,People in vans and lorries,15-19,Women,0
+2001,People in vans and lorries,20-29,Men,18
+2001,People in vans and lorries,20-29,Women,0
+2001,People in vans and lorries,30-39,Men,14
+2001,People in vans and lorries,30-39,Women,2
+2001,People in vans and lorries,40-49,Men,9
+2001,People in vans and lorries,40-49,Women,0
+2001,People in vans and lorries,50-59,Men,8
+2001,People in vans and lorries,50-59,Women,2
+2001,People in vans and lorries,60-69,Men,3
+2001,People in vans and lorries,60-69,Women,1
+2001,People in vans and lorries,70-79,Men,0
+2001,People in vans and lorries,70-79,Women,0
+2001,People in vans and lorries,80 and over,Men,1
+2001,People in vans and lorries,80 and over,Women,0
+2001,Other,Under 15,Men,0
+2001,Other,Under 15,Women,0
+2001,Other,15-19,Men,0
+2001,Other,15-19,Women,0
+2001,Other,20-29,Men,1
+2001,Other,20-29,Women,0
+2001,Other,30-39,Men,1
+2001,Other,30-39,Women,0
+2001,Other,40-49,Men,0
+2001,Other,40-49,Women,0
+2001,Other,50-59,Men,2
+2001,Other,50-59,Women,0
+2001,Other,60-69,Men,0
+2001,Other,60-69,Women,0
+2001,Other,70-79,Men,0
+2001,Other,70-79,Women,0
+2001,Other,80 and over,Men,0
+2001,Other,80 and over,Women,0
+2001,Unknown,Under 15,Men,0
+2001,Unknown,Under 15,Women,0
+2001,Unknown,15-19,Men,0
+2001,Unknown,15-19,Women,0
+2001,Unknown,20-29,Men,1
+2001,Unknown,20-29,Women,0
+2001,Unknown,30-39,Men,1
+2001,Unknown,30-39,Women,1
+2001,Unknown,40-49,Men,1
+2001,Unknown,40-49,Women,0
+2001,Unknown,50-59,Men,1
+2001,Unknown,50-59,Women,0
+2001,Unknown,60-69,Men,0
+2001,Unknown,60-69,Women,0
+2001,Unknown,70-79,Men,0
+2001,Unknown,70-79,Women,0
+2001,Unknown,80 and over,Men,0
+2001,Unknown,80 and over,Women,1
+2002,Cyclists,Under 15,Men,14
+2002,Cyclists,Under 15,Women,6
+2002,Cyclists,15-19,Men,11
+2002,Cyclists,15-19,Women,10
+2002,Cyclists,20-29,Men,10
+2002,Cyclists,20-29,Women,6
+2002,Cyclists,30-39,Men,12
+2002,Cyclists,30-39,Women,2
+2002,Cyclists,40-49,Men,11
+2002,Cyclists,40-49,Women,5
+2002,Cyclists,50-59,Men,9
+2002,Cyclists,50-59,Women,6
+2002,Cyclists,60-69,Men,14
+2002,Cyclists,60-69,Women,10
+2002,Cyclists,70-79,Men,29
+2002,Cyclists,70-79,Women,9
+2002,Cyclists,80 and over,Men,22
+2002,Cyclists,80 and over,Women,9
+2002,People in cars,Under 15,Men,3
+2002,People in cars,Under 15,Women,1
+2002,People in cars,15-19,Men,48
+2002,People in cars,15-19,Women,18
+2002,People in cars,20-29,Men,121
+2002,People in cars,20-29,Women,30
+2002,People in cars,30-39,Men,64
+2002,People in cars,30-39,Women,13
+2002,People in cars,40-49,Men,49
+2002,People in cars,40-49,Women,12
+2002,People in cars,50-59,Men,23
+2002,People in cars,50-59,Women,18
+2002,People in cars,60-69,Men,16
+2002,People in cars,60-69,Women,7
+2002,People in cars,70-79,Men,25
+2002,People in cars,70-79,Women,15
+2002,People in cars,80 and over,Men,23
+2002,People in cars,80 and over,Women,17
+2002,Pedestrians,Under 15,Men,10
+2002,Pedestrians,Under 15,Women,6
+2002,Pedestrians,15-19,Men,2
+2002,Pedestrians,15-19,Women,3
+2002,Pedestrians,20-29,Men,11
+2002,Pedestrians,20-29,Women,0
+2002,Pedestrians,30-39,Men,6
+2002,Pedestrians,30-39,Women,1
+2002,Pedestrians,40-49,Men,9
+2002,Pedestrians,40-49,Women,2
+2002,Pedestrians,50-59,Men,2
+2002,Pedestrians,50-59,Women,5
+2002,Pedestrians,60-69,Men,4
+2002,Pedestrians,60-69,Women,7
+2002,Pedestrians,70-79,Men,5
+2002,Pedestrians,70-79,Women,14
+2002,Pedestrians,80 and over,Men,12
+2002,Pedestrians,80 and over,Women,9
+2002,Mobility scooter users,Under 15,Men,0
+2002,Mobility scooter users,Under 15,Women,0
+2002,Mobility scooter users,15-19,Men,0
+2002,Mobility scooter users,15-19,Women,0
+2002,Mobility scooter users,20-29,Men,0
+2002,Mobility scooter users,20-29,Women,0
+2002,Mobility scooter users,30-39,Men,0
+2002,Mobility scooter users,30-39,Women,0
+2002,Mobility scooter users,40-49,Men,0
+2002,Mobility scooter users,40-49,Women,0
+2002,Mobility scooter users,50-59,Men,1
+2002,Mobility scooter users,50-59,Women,0
+2002,Mobility scooter users,60-69,Men,4
+2002,Mobility scooter users,60-69,Women,0
+2002,Mobility scooter users,70-79,Men,2
+2002,Mobility scooter users,70-79,Women,0
+2002,Mobility scooter users,80 and over,Men,5
+2002,Mobility scooter users,80 and over,Women,0
+2002,Motorcyclists,Under 15,Men,1
+2002,Motorcyclists,Under 15,Women,0
+2002,Motorcyclists,15-19,Men,2
+2002,Motorcyclists,15-19,Women,2
+2002,Motorcyclists,20-29,Men,26
+2002,Motorcyclists,20-29,Women,2
+2002,Motorcyclists,30-39,Men,32
+2002,Motorcyclists,30-39,Women,2
+2002,Motorcyclists,40-49,Men,22
+2002,Motorcyclists,40-49,Women,1
+2002,Motorcyclists,50-59,Men,7
+2002,Motorcyclists,50-59,Women,1
+2002,Motorcyclists,60-69,Men,3
+2002,Motorcyclists,60-69,Women,0
+2002,Motorcyclists,70-79,Men,1
+2002,Motorcyclists,70-79,Women,0
+2002,Motorcyclists,80 and over,Men,0
+2002,Motorcyclists,80 and over,Women,0
+2002,Moped riders,Under 15,Men,0
+2002,Moped riders,Under 15,Women,0
+2002,Moped riders,15-19,Men,32
+2002,Moped riders,15-19,Women,5
+2002,Moped riders,20-29,Men,9
+2002,Moped riders,20-29,Women,0
+2002,Moped riders,30-39,Men,11
+2002,Moped riders,30-39,Women,0
+2002,Moped riders,40-49,Men,2
+2002,Moped riders,40-49,Women,4
+2002,Moped riders,50-59,Men,4
+2002,Moped riders,50-59,Women,1
+2002,Moped riders,60-69,Men,2
+2002,Moped riders,60-69,Women,4
+2002,Moped riders,70-79,Men,4
+2002,Moped riders,70-79,Women,2
+2002,Moped riders,80 and over,Men,11
+2002,Moped riders,80 and over,Women,2
+2002,People in vans and lorries,Under 15,Men,0
+2002,People in vans and lorries,Under 15,Women,0
+2002,People in vans and lorries,15-19,Men,4
+2002,People in vans and lorries,15-19,Women,1
+2002,People in vans and lorries,20-29,Men,13
+2002,People in vans and lorries,20-29,Women,2
+2002,People in vans and lorries,30-39,Men,6
+2002,People in vans and lorries,30-39,Women,0
+2002,People in vans and lorries,40-49,Men,7
+2002,People in vans and lorries,40-49,Women,1
+2002,People in vans and lorries,50-59,Men,8
+2002,People in vans and lorries,50-59,Women,3
+2002,People in vans and lorries,60-69,Men,1
+2002,People in vans and lorries,60-69,Women,0
+2002,People in vans and lorries,70-79,Men,1
+2002,People in vans and lorries,70-79,Women,0
+2002,People in vans and lorries,80 and over,Men,0
+2002,People in vans and lorries,80 and over,Women,0
+2002,Other,Under 15,Men,0
+2002,Other,Under 15,Women,0
+2002,Other,15-19,Men,0
+2002,Other,15-19,Women,0
+2002,Other,20-29,Men,1
+2002,Other,20-29,Women,0
+2002,Other,30-39,Men,1
+2002,Other,30-39,Women,0
+2002,Other,40-49,Men,0
+2002,Other,40-49,Women,0
+2002,Other,50-59,Men,0
+2002,Other,50-59,Women,0
+2002,Other,60-69,Men,1
+2002,Other,60-69,Women,0
+2002,Other,70-79,Men,1
+2002,Other,70-79,Women,1
+2002,Other,80 and over,Men,0
+2002,Other,80 and over,Women,1
+2002,Unknown,Under 15,Men,0
+2002,Unknown,Under 15,Women,0
+2002,Unknown,15-19,Men,0
+2002,Unknown,15-19,Women,0
+2002,Unknown,20-29,Men,0
+2002,Unknown,20-29,Women,0
+2002,Unknown,30-39,Men,0
+2002,Unknown,30-39,Women,0
+2002,Unknown,40-49,Men,0
+2002,Unknown,40-49,Women,0
+2002,Unknown,50-59,Men,0
+2002,Unknown,50-59,Women,0
+2002,Unknown,60-69,Men,0
+2002,Unknown,60-69,Women,0
+2002,Unknown,70-79,Men,0
+2002,Unknown,70-79,Women,0
+2002,Unknown,80 and over,Men,0
+2002,Unknown,80 and over,Women,0
+2003,Cyclists,Under 15,Men,10
+2003,Cyclists,Under 15,Women,11
+2003,Cyclists,15-19,Men,9
+2003,Cyclists,15-19,Women,6
+2003,Cyclists,20-29,Men,5
+2003,Cyclists,20-29,Women,4
+2003,Cyclists,30-39,Men,9
+2003,Cyclists,30-39,Women,4
+2003,Cyclists,40-49,Men,10
+2003,Cyclists,40-49,Women,2
+2003,Cyclists,50-59,Men,17
+2003,Cyclists,50-59,Women,8
+2003,Cyclists,60-69,Men,25
+2003,Cyclists,60-69,Women,16
+2003,Cyclists,70-79,Men,28
+2003,Cyclists,70-79,Women,19
+2003,Cyclists,80 and over,Men,28
+2003,Cyclists,80 and over,Women,8
+2003,People in cars,Under 15,Men,11
+2003,People in cars,Under 15,Women,7
+2003,People in cars,15-19,Men,39
+2003,People in cars,15-19,Women,20
+2003,People in cars,20-29,Men,116
+2003,People in cars,20-29,Women,27
+2003,People in cars,30-39,Men,71
+2003,People in cars,30-39,Women,13
+2003,People in cars,40-49,Men,46
+2003,People in cars,40-49,Women,14
+2003,People in cars,50-59,Men,29
+2003,People in cars,50-59,Women,8
+2003,People in cars,60-69,Men,26
+2003,People in cars,60-69,Women,15
+2003,People in cars,70-79,Men,16
+2003,People in cars,70-79,Women,12
+2003,People in cars,80 and over,Men,18
+2003,People in cars,80 and over,Women,8
+2003,Pedestrians,Under 15,Men,14
+2003,Pedestrians,Under 15,Women,3
+2003,Pedestrians,15-19,Men,3
+2003,Pedestrians,15-19,Women,1
+2003,Pedestrians,20-29,Men,4
+2003,Pedestrians,20-29,Women,2
+2003,Pedestrians,30-39,Men,5
+2003,Pedestrians,30-39,Women,5
+2003,Pedestrians,40-49,Men,9
+2003,Pedestrians,40-49,Women,1
+2003,Pedestrians,50-59,Men,7
+2003,Pedestrians,50-59,Women,3
+2003,Pedestrians,60-69,Men,9
+2003,Pedestrians,60-69,Women,5
+2003,Pedestrians,70-79,Men,7
+2003,Pedestrians,70-79,Women,7
+2003,Pedestrians,80 and over,Men,7
+2003,Pedestrians,80 and over,Women,15
+2003,Mobility scooter users,Under 15,Men,0
+2003,Mobility scooter users,Under 15,Women,0
+2003,Mobility scooter users,15-19,Men,0
+2003,Mobility scooter users,15-19,Women,0
+2003,Mobility scooter users,20-29,Men,0
+2003,Mobility scooter users,20-29,Women,0
+2003,Mobility scooter users,30-39,Men,0
+2003,Mobility scooter users,30-39,Women,0
+2003,Mobility scooter users,40-49,Men,0
+2003,Mobility scooter users,40-49,Women,0
+2003,Mobility scooter users,50-59,Men,1
+2003,Mobility scooter users,50-59,Women,0
+2003,Mobility scooter users,60-69,Men,0
+2003,Mobility scooter users,60-69,Women,0
+2003,Mobility scooter users,70-79,Men,4
+2003,Mobility scooter users,70-79,Women,1
+2003,Mobility scooter users,80 and over,Men,5
+2003,Mobility scooter users,80 and over,Women,1
+2003,Motorcyclists,Under 15,Men,0
+2003,Motorcyclists,Under 15,Women,0
+2003,Motorcyclists,15-19,Men,2
+2003,Motorcyclists,15-19,Women,0
+2003,Motorcyclists,20-29,Men,34
+2003,Motorcyclists,20-29,Women,2
+2003,Motorcyclists,30-39,Men,27
+2003,Motorcyclists,30-39,Women,1
+2003,Motorcyclists,40-49,Men,19
+2003,Motorcyclists,40-49,Women,0
+2003,Motorcyclists,50-59,Men,8
+2003,Motorcyclists,50-59,Women,2
+2003,Motorcyclists,60-69,Men,1
+2003,Motorcyclists,60-69,Women,0
+2003,Motorcyclists,70-79,Men,0
+2003,Motorcyclists,70-79,Women,0
+2003,Motorcyclists,80 and over,Men,0
+2003,Motorcyclists,80 and over,Women,0
+2003,Moped riders,Under 15,Men,2
+2003,Moped riders,Under 15,Women,0
+2003,Moped riders,15-19,Men,23
+2003,Moped riders,15-19,Women,6
+2003,Moped riders,20-29,Men,5
+2003,Moped riders,20-29,Women,5
+2003,Moped riders,30-39,Men,12
+2003,Moped riders,30-39,Women,1
+2003,Moped riders,40-49,Men,2
+2003,Moped riders,40-49,Women,1
+2003,Moped riders,50-59,Men,4
+2003,Moped riders,50-59,Women,0
+2003,Moped riders,60-69,Men,5
+2003,Moped riders,60-69,Women,2
+2003,Moped riders,70-79,Men,8
+2003,Moped riders,70-79,Women,2
+2003,Moped riders,80 and over,Men,8
+2003,Moped riders,80 and over,Women,1
+2003,People in vans and lorries,Under 15,Men,2
+2003,People in vans and lorries,Under 15,Women,1
+2003,People in vans and lorries,15-19,Men,5
+2003,People in vans and lorries,15-19,Women,1
+2003,People in vans and lorries,20-29,Men,8
+2003,People in vans and lorries,20-29,Women,2
+2003,People in vans and lorries,30-39,Men,8
+2003,People in vans and lorries,30-39,Women,4
+2003,People in vans and lorries,40-49,Men,13
+2003,People in vans and lorries,40-49,Women,1
+2003,People in vans and lorries,50-59,Men,8
+2003,People in vans and lorries,50-59,Women,3
+2003,People in vans and lorries,60-69,Men,3
+2003,People in vans and lorries,60-69,Women,1
+2003,People in vans and lorries,70-79,Men,0
+2003,People in vans and lorries,70-79,Women,0
+2003,People in vans and lorries,80 and over,Men,1
+2003,People in vans and lorries,80 and over,Women,0
+2003,Other,Under 15,Men,1
+2003,Other,Under 15,Women,2
+2003,Other,15-19,Men,0
+2003,Other,15-19,Women,0
+2003,Other,20-29,Men,0
+2003,Other,20-29,Women,0
+2003,Other,30-39,Men,2
+2003,Other,30-39,Women,0
+2003,Other,40-49,Men,2
+2003,Other,40-49,Women,0
+2003,Other,50-59,Men,0
+2003,Other,50-59,Women,0
+2003,Other,60-69,Men,2
+2003,Other,60-69,Women,0
+2003,Other,70-79,Men,1
+2003,Other,70-79,Women,0
+2003,Other,80 and over,Men,0
+2003,Other,80 and over,Women,0
+2003,Unknown,Under 15,Men,0
+2003,Unknown,Under 15,Women,0
+2003,Unknown,15-19,Men,0
+2003,Unknown,15-19,Women,0
+2003,Unknown,20-29,Men,0
+2003,Unknown,20-29,Women,0
+2003,Unknown,30-39,Men,0
+2003,Unknown,30-39,Women,0
+2003,Unknown,40-49,Men,0
+2003,Unknown,40-49,Women,0
+2003,Unknown,50-59,Men,0
+2003,Unknown,50-59,Women,0
+2003,Unknown,60-69,Men,0
+2003,Unknown,60-69,Women,0
+2003,Unknown,70-79,Men,0
+2003,Unknown,70-79,Women,0
+2003,Unknown,80 and over,Men,0
+2003,Unknown,80 and over,Women,0
+2004,Cyclists,Under 15,Men,6
+2004,Cyclists,Under 15,Women,16
+2004,Cyclists,15-19,Men,9
+2004,Cyclists,15-19,Women,2
+2004,Cyclists,20-29,Men,6
+2004,Cyclists,20-29,Women,7
+2004,Cyclists,30-39,Men,4
+2004,Cyclists,30-39,Women,4
+2004,Cyclists,40-49,Men,11
+2004,Cyclists,40-49,Women,3
+2004,Cyclists,50-59,Men,11
+2004,Cyclists,50-59,Women,11
+2004,Cyclists,60-69,Men,13
+2004,Cyclists,60-69,Women,11
+2004,Cyclists,70-79,Men,26
+2004,Cyclists,70-79,Women,11
+2004,Cyclists,80 and over,Men,24
+2004,Cyclists,80 and over,Women,5
+2004,People in cars,Under 15,Men,2
+2004,People in cars,Under 15,Women,3
+2004,People in cars,15-19,Men,33
+2004,People in cars,15-19,Women,11
+2004,People in cars,20-29,Men,92
+2004,People in cars,20-29,Women,25
+2004,People in cars,30-39,Men,43
+2004,People in cars,30-39,Women,18
+2004,People in cars,40-49,Men,34
+2004,People in cars,40-49,Women,13
+2004,People in cars,50-59,Men,34
+2004,People in cars,50-59,Women,9
+2004,People in cars,60-69,Men,17
+2004,People in cars,60-69,Women,14
+2004,People in cars,70-79,Men,19
+2004,People in cars,70-79,Women,19
+2004,People in cars,80 and over,Men,22
+2004,People in cars,80 and over,Women,12
+2004,Pedestrians,Under 15,Men,5
+2004,Pedestrians,Under 15,Women,1
+2004,Pedestrians,15-19,Men,2
+2004,Pedestrians,15-19,Women,1
+2004,Pedestrians,20-29,Men,7
+2004,Pedestrians,20-29,Women,1
+2004,Pedestrians,30-39,Men,5
+2004,Pedestrians,30-39,Women,1
+2004,Pedestrians,40-49,Men,7
+2004,Pedestrians,40-49,Women,3
+2004,Pedestrians,50-59,Men,5
+2004,Pedestrians,50-59,Women,3
+2004,Pedestrians,60-69,Men,2
+2004,Pedestrians,60-69,Women,1
+2004,Pedestrians,70-79,Men,10
+2004,Pedestrians,70-79,Women,3
+2004,Pedestrians,80 and over,Men,9
+2004,Pedestrians,80 and over,Women,11
+2004,Mobility scooter users,Under 15,Men,1
+2004,Mobility scooter users,Under 15,Women,0
+2004,Mobility scooter users,15-19,Men,0
+2004,Mobility scooter users,15-19,Women,0
+2004,Mobility scooter users,20-29,Men,1
+2004,Mobility scooter users,20-29,Women,0
+2004,Mobility scooter users,30-39,Men,0
+2004,Mobility scooter users,30-39,Women,0
+2004,Mobility scooter users,40-49,Men,1
+2004,Mobility scooter users,40-49,Women,1
+2004,Mobility scooter users,50-59,Men,1
+2004,Mobility scooter users,50-59,Women,0
+2004,Mobility scooter users,60-69,Men,2
+2004,Mobility scooter users,60-69,Women,3
+2004,Mobility scooter users,70-79,Men,5
+2004,Mobility scooter users,70-79,Women,0
+2004,Mobility scooter users,80 and over,Men,10
+2004,Mobility scooter users,80 and over,Women,4
+2004,Motorcyclists,Under 15,Men,0
+2004,Motorcyclists,Under 15,Women,1
+2004,Motorcyclists,15-19,Men,2
+2004,Motorcyclists,15-19,Women,1
+2004,Motorcyclists,20-29,Men,29
+2004,Motorcyclists,20-29,Women,2
+2004,Motorcyclists,30-39,Men,21
+2004,Motorcyclists,30-39,Women,1
+2004,Motorcyclists,40-49,Men,18
+2004,Motorcyclists,40-49,Women,1
+2004,Motorcyclists,50-59,Men,11
+2004,Motorcyclists,50-59,Women,2
+2004,Motorcyclists,60-69,Men,2
+2004,Motorcyclists,60-69,Women,0
+2004,Motorcyclists,70-79,Men,0
+2004,Motorcyclists,70-79,Women,0
+2004,Motorcyclists,80 and over,Men,0
+2004,Motorcyclists,80 and over,Women,0
+2004,Moped riders,Under 15,Men,0
+2004,Moped riders,Under 15,Women,0
+2004,Moped riders,15-19,Men,16
+2004,Moped riders,15-19,Women,5
+2004,Moped riders,20-29,Men,6
+2004,Moped riders,20-29,Women,1
+2004,Moped riders,30-39,Men,1
+2004,Moped riders,30-39,Women,0
+2004,Moped riders,40-49,Men,5
+2004,Moped riders,40-49,Women,1
+2004,Moped riders,50-59,Men,4
+2004,Moped riders,50-59,Women,0
+2004,Moped riders,60-69,Men,4
+2004,Moped riders,60-69,Women,1
+2004,Moped riders,70-79,Men,8
+2004,Moped riders,70-79,Women,2
+2004,Moped riders,80 and over,Men,4
+2004,Moped riders,80 and over,Women,0
+2004,People in vans and lorries,Under 15,Men,0
+2004,People in vans and lorries,Under 15,Women,0
+2004,People in vans and lorries,15-19,Men,0
+2004,People in vans and lorries,15-19,Women,2
+2004,People in vans and lorries,20-29,Men,4
+2004,People in vans and lorries,20-29,Women,0
+2004,People in vans and lorries,30-39,Men,4
+2004,People in vans and lorries,30-39,Women,1
+2004,People in vans and lorries,40-49,Men,5
+2004,People in vans and lorries,40-49,Women,1
+2004,People in vans and lorries,50-59,Men,3
+2004,People in vans and lorries,50-59,Women,0
+2004,People in vans and lorries,60-69,Men,1
+2004,People in vans and lorries,60-69,Women,0
+2004,People in vans and lorries,70-79,Men,0
+2004,People in vans and lorries,70-79,Women,1
+2004,People in vans and lorries,80 and over,Men,0
+2004,People in vans and lorries,80 and over,Women,0
+2004,Other,Under 15,Men,0
+2004,Other,Under 15,Women,1
+2004,Other,15-19,Men,1
+2004,Other,15-19,Women,0
+2004,Other,20-29,Men,1
+2004,Other,20-29,Women,0
+2004,Other,30-39,Men,0
+2004,Other,30-39,Women,0
+2004,Other,40-49,Men,0
+2004,Other,40-49,Women,0
+2004,Other,50-59,Men,0
+2004,Other,50-59,Women,0
+2004,Other,60-69,Men,1
+2004,Other,60-69,Women,0
+2004,Other,70-79,Men,0
+2004,Other,70-79,Women,0
+2004,Other,80 and over,Men,0
+2004,Other,80 and over,Women,0
+2004,Unknown,Under 15,Men,0
+2004,Unknown,Under 15,Women,0
+2004,Unknown,15-19,Men,0
+2004,Unknown,15-19,Women,0
+2004,Unknown,20-29,Men,0
+2004,Unknown,20-29,Women,0
+2004,Unknown,30-39,Men,0
+2004,Unknown,30-39,Women,0
+2004,Unknown,40-49,Men,0
+2004,Unknown,40-49,Women,0
+2004,Unknown,50-59,Men,0
+2004,Unknown,50-59,Women,0
+2004,Unknown,60-69,Men,0
+2004,Unknown,60-69,Women,0
+2004,Unknown,70-79,Men,0
+2004,Unknown,70-79,Women,0
+2004,Unknown,80 and over,Men,0
+2004,Unknown,80 and over,Women,0
+2005,Cyclists,Under 15,Men,6
+2005,Cyclists,Under 15,Women,8
+2005,Cyclists,15-19,Men,4
+2005,Cyclists,15-19,Women,8
+2005,Cyclists,20-29,Men,6
+2005,Cyclists,20-29,Women,6
+2005,Cyclists,30-39,Men,3
+2005,Cyclists,30-39,Women,6
+2005,Cyclists,40-49,Men,7
+2005,Cyclists,40-49,Women,9
+2005,Cyclists,50-59,Men,15
+2005,Cyclists,50-59,Women,7
+2005,Cyclists,60-69,Men,13
+2005,Cyclists,60-69,Women,10
+2005,Cyclists,70-79,Men,31
+2005,Cyclists,70-79,Women,13
+2005,Cyclists,80 and over,Men,20
+2005,Cyclists,80 and over,Women,9
+2005,People in cars,Under 15,Men,3
+2005,People in cars,Under 15,Women,5
+2005,People in cars,15-19,Men,24
+2005,People in cars,15-19,Women,8
+2005,People in cars,20-29,Men,77
+2005,People in cars,20-29,Women,20
+2005,People in cars,30-39,Men,49
+2005,People in cars,30-39,Women,11
+2005,People in cars,40-49,Men,32
+2005,People in cars,40-49,Women,10
+2005,People in cars,50-59,Men,26
+2005,People in cars,50-59,Women,10
+2005,People in cars,60-69,Men,16
+2005,People in cars,60-69,Women,10
+2005,People in cars,70-79,Men,19
+2005,People in cars,70-79,Women,15
+2005,People in cars,80 and over,Men,14
+2005,People in cars,80 and over,Women,7
+2005,Pedestrians,Under 15,Men,5
+2005,Pedestrians,Under 15,Women,4
+2005,Pedestrians,15-19,Men,3
+2005,Pedestrians,15-19,Women,1
+2005,Pedestrians,20-29,Men,5
+2005,Pedestrians,20-29,Women,2
+2005,Pedestrians,30-39,Men,7
+2005,Pedestrians,30-39,Women,0
+2005,Pedestrians,40-49,Men,4
+2005,Pedestrians,40-49,Women,1
+2005,Pedestrians,50-59,Men,9
+2005,Pedestrians,50-59,Women,5
+2005,Pedestrians,60-69,Men,5
+2005,Pedestrians,60-69,Women,2
+2005,Pedestrians,70-79,Men,5
+2005,Pedestrians,70-79,Women,12
+2005,Pedestrians,80 and over,Men,10
+2005,Pedestrians,80 and over,Women,9
+2005,Mobility scooter users,Under 15,Men,0
+2005,Mobility scooter users,Under 15,Women,0
+2005,Mobility scooter users,15-19,Men,0
+2005,Mobility scooter users,15-19,Women,0
+2005,Mobility scooter users,20-29,Men,0
+2005,Mobility scooter users,20-29,Women,0
+2005,Mobility scooter users,30-39,Men,0
+2005,Mobility scooter users,30-39,Women,0
+2005,Mobility scooter users,40-49,Men,1
+2005,Mobility scooter users,40-49,Women,0
+2005,Mobility scooter users,50-59,Men,1
+2005,Mobility scooter users,50-59,Women,0
+2005,Mobility scooter users,60-69,Men,4
+2005,Mobility scooter users,60-69,Women,0
+2005,Mobility scooter users,70-79,Men,5
+2005,Mobility scooter users,70-79,Women,0
+2005,Mobility scooter users,80 and over,Men,3
+2005,Mobility scooter users,80 and over,Women,2
+2005,Motorcyclists,Under 15,Men,0
+2005,Motorcyclists,Under 15,Women,0
+2005,Motorcyclists,15-19,Men,1
+2005,Motorcyclists,15-19,Women,0
+2005,Motorcyclists,20-29,Men,12
+2005,Motorcyclists,20-29,Women,0
+2005,Motorcyclists,30-39,Men,28
+2005,Motorcyclists,30-39,Women,1
+2005,Motorcyclists,40-49,Men,20
+2005,Motorcyclists,40-49,Women,1
+2005,Motorcyclists,50-59,Men,11
+2005,Motorcyclists,50-59,Women,0
+2005,Motorcyclists,60-69,Men,3
+2005,Motorcyclists,60-69,Women,0
+2005,Motorcyclists,70-79,Men,0
+2005,Motorcyclists,70-79,Women,1
+2005,Motorcyclists,80 and over,Men,0
+2005,Motorcyclists,80 and over,Women,0
+2005,Moped riders,Under 15,Men,0
+2005,Moped riders,Under 15,Women,0
+2005,Moped riders,15-19,Men,21
+2005,Moped riders,15-19,Women,1
+2005,Moped riders,20-29,Men,6
+2005,Moped riders,20-29,Women,0
+2005,Moped riders,30-39,Men,2
+2005,Moped riders,30-39,Women,3
+2005,Moped riders,40-49,Men,4
+2005,Moped riders,40-49,Women,1
+2005,Moped riders,50-59,Men,4
+2005,Moped riders,50-59,Women,3
+2005,Moped riders,60-69,Men,2
+2005,Moped riders,60-69,Women,0
+2005,Moped riders,70-79,Men,8
+2005,Moped riders,70-79,Women,0
+2005,Moped riders,80 and over,Men,7
+2005,Moped riders,80 and over,Women,0
+2005,People in vans and lorries,Under 15,Men,0
+2005,People in vans and lorries,Under 15,Women,0
+2005,People in vans and lorries,15-19,Men,0
+2005,People in vans and lorries,15-19,Women,0
+2005,People in vans and lorries,20-29,Men,5
+2005,People in vans and lorries,20-29,Women,0
+2005,People in vans and lorries,30-39,Men,5
+2005,People in vans and lorries,30-39,Women,0
+2005,People in vans and lorries,40-49,Men,7
+2005,People in vans and lorries,40-49,Women,0
+2005,People in vans and lorries,50-59,Men,6
+2005,People in vans and lorries,50-59,Women,1
+2005,People in vans and lorries,60-69,Men,1
+2005,People in vans and lorries,60-69,Women,0
+2005,People in vans and lorries,70-79,Men,0
+2005,People in vans and lorries,70-79,Women,0
+2005,People in vans and lorries,80 and over,Men,0
+2005,People in vans and lorries,80 and over,Women,1
+2005,Other,Under 15,Men,0
+2005,Other,Under 15,Women,0
+2005,Other,15-19,Men,0
+2005,Other,15-19,Women,0
+2005,Other,20-29,Men,1
+2005,Other,20-29,Women,0
+2005,Other,30-39,Men,0
+2005,Other,30-39,Women,0
+2005,Other,40-49,Men,4
+2005,Other,40-49,Women,0
+2005,Other,50-59,Men,1
+2005,Other,50-59,Women,0
+2005,Other,60-69,Men,0
+2005,Other,60-69,Women,0
+2005,Other,70-79,Men,0
+2005,Other,70-79,Women,0
+2005,Other,80 and over,Men,0
+2005,Other,80 and over,Women,0
+2005,Unknown,Under 15,Men,0
+2005,Unknown,Under 15,Women,0
+2005,Unknown,15-19,Men,0
+2005,Unknown,15-19,Women,0
+2005,Unknown,20-29,Men,0
+2005,Unknown,20-29,Women,0
+2005,Unknown,30-39,Men,0
+2005,Unknown,30-39,Women,0
+2005,Unknown,40-49,Men,1
+2005,Unknown,40-49,Women,0
+2005,Unknown,50-59,Men,0
+2005,Unknown,50-59,Women,0
+2005,Unknown,60-69,Men,0
+2005,Unknown,60-69,Women,0
+2005,Unknown,70-79,Men,1
+2005,Unknown,70-79,Women,0
+2005,Unknown,80 and over,Men,1
+2005,Unknown,80 and over,Women,0
+2006,Cyclists,Under 15,Men,10
+2006,Cyclists,Under 15,Women,7
+2006,Cyclists,15-19,Men,11
+2006,Cyclists,15-19,Women,5
+2006,Cyclists,20-29,Men,2
+2006,Cyclists,20-29,Women,1
+2006,Cyclists,30-39,Men,8
+2006,Cyclists,30-39,Women,0
+2006,Cyclists,40-49,Men,10
+2006,Cyclists,40-49,Women,12
+2006,Cyclists,50-59,Men,10
+2006,Cyclists,50-59,Women,12
+2006,Cyclists,60-69,Men,24
+2006,Cyclists,60-69,Women,15
+2006,Cyclists,70-79,Men,28
+2006,Cyclists,70-79,Women,16
+2006,Cyclists,80 and over,Men,27
+2006,Cyclists,80 and over,Women,18
+2006,People in cars,Under 15,Men,3
+2006,People in cars,Under 15,Women,10
+2006,People in cars,15-19,Men,23
+2006,People in cars,15-19,Women,3
+2006,People in cars,20-29,Men,80
+2006,People in cars,20-29,Women,12
+2006,People in cars,30-39,Men,38
+2006,People in cars,30-39,Women,16
+2006,People in cars,40-49,Men,28
+2006,People in cars,40-49,Women,20
+2006,People in cars,50-59,Men,18
+2006,People in cars,50-59,Women,11
+2006,People in cars,60-69,Men,18
+2006,People in cars,60-69,Women,9
+2006,People in cars,70-79,Men,17
+2006,People in cars,70-79,Women,12
+2006,People in cars,80 and over,Men,17
+2006,People in cars,80 and over,Women,5
+2006,Pedestrians,Under 15,Men,4
+2006,Pedestrians,Under 15,Women,3
+2006,Pedestrians,15-19,Men,0
+2006,Pedestrians,15-19,Women,2
+2006,Pedestrians,20-29,Men,7
+2006,Pedestrians,20-29,Women,0
+2006,Pedestrians,30-39,Men,3
+2006,Pedestrians,30-39,Women,1
+2006,Pedestrians,40-49,Men,7
+2006,Pedestrians,40-49,Women,3
+2006,Pedestrians,50-59,Men,6
+2006,Pedestrians,50-59,Women,2
+2006,Pedestrians,60-69,Men,5
+2006,Pedestrians,60-69,Women,4
+2006,Pedestrians,70-79,Men,6
+2006,Pedestrians,70-79,Women,5
+2006,Pedestrians,80 and over,Men,8
+2006,Pedestrians,80 and over,Women,7
+2006,Mobility scooter users,Under 15,Men,0
+2006,Mobility scooter users,Under 15,Women,0
+2006,Mobility scooter users,15-19,Men,0
+2006,Mobility scooter users,15-19,Women,0
+2006,Mobility scooter users,20-29,Men,0
+2006,Mobility scooter users,20-29,Women,0
+2006,Mobility scooter users,30-39,Men,0
+2006,Mobility scooter users,30-39,Women,0
+2006,Mobility scooter users,40-49,Men,2
+2006,Mobility scooter users,40-49,Women,1
+2006,Mobility scooter users,50-59,Men,0
+2006,Mobility scooter users,50-59,Women,1
+2006,Mobility scooter users,60-69,Men,0
+2006,Mobility scooter users,60-69,Women,0
+2006,Mobility scooter users,70-79,Men,4
+2006,Mobility scooter users,70-79,Women,2
+2006,Mobility scooter users,80 and over,Men,8
+2006,Mobility scooter users,80 and over,Women,3
+2006,Motorcyclists,Under 15,Men,0
+2006,Motorcyclists,Under 15,Women,0
+2006,Motorcyclists,15-19,Men,1
+2006,Motorcyclists,15-19,Women,0
+2006,Motorcyclists,20-29,Men,13
+2006,Motorcyclists,20-29,Women,2
+2006,Motorcyclists,30-39,Men,15
+2006,Motorcyclists,30-39,Women,0
+2006,Motorcyclists,40-49,Men,13
+2006,Motorcyclists,40-49,Women,2
+2006,Motorcyclists,50-59,Men,6
+2006,Motorcyclists,50-59,Women,1
+2006,Motorcyclists,60-69,Men,5
+2006,Motorcyclists,60-69,Women,0
+2006,Motorcyclists,70-79,Men,1
+2006,Motorcyclists,70-79,Women,0
+2006,Motorcyclists,80 and over,Men,0
+2006,Motorcyclists,80 and over,Women,0
+2006,Moped riders,Under 15,Men,0
+2006,Moped riders,Under 15,Women,0
+2006,Moped riders,15-19,Men,15
+2006,Moped riders,15-19,Women,0
+2006,Moped riders,20-29,Men,14
+2006,Moped riders,20-29,Women,0
+2006,Moped riders,30-39,Men,5
+2006,Moped riders,30-39,Women,2
+2006,Moped riders,40-49,Men,5
+2006,Moped riders,40-49,Women,0
+2006,Moped riders,50-59,Men,2
+2006,Moped riders,50-59,Women,1
+2006,Moped riders,60-69,Men,6
+2006,Moped riders,60-69,Women,3
+2006,Moped riders,70-79,Men,8
+2006,Moped riders,70-79,Women,1
+2006,Moped riders,80 and over,Men,4
+2006,Moped riders,80 and over,Women,0
+2006,People in vans and lorries,Under 15,Men,0
+2006,People in vans and lorries,Under 15,Women,0
+2006,People in vans and lorries,15-19,Men,1
+2006,People in vans and lorries,15-19,Women,1
+2006,People in vans and lorries,20-29,Men,6
+2006,People in vans and lorries,20-29,Women,0
+2006,People in vans and lorries,30-39,Men,2
+2006,People in vans and lorries,30-39,Women,1
+2006,People in vans and lorries,40-49,Men,6
+2006,People in vans and lorries,40-49,Women,1
+2006,People in vans and lorries,50-59,Men,9
+2006,People in vans and lorries,50-59,Women,1
+2006,People in vans and lorries,60-69,Men,1
+2006,People in vans and lorries,60-69,Women,0
+2006,People in vans and lorries,70-79,Men,1
+2006,People in vans and lorries,70-79,Women,0
+2006,People in vans and lorries,80 and over,Men,0
+2006,People in vans and lorries,80 and over,Women,0
+2006,Other,Under 15,Men,0
+2006,Other,Under 15,Women,0
+2006,Other,15-19,Men,2
+2006,Other,15-19,Women,0
+2006,Other,20-29,Men,0
+2006,Other,20-29,Women,0
+2006,Other,30-39,Men,0
+2006,Other,30-39,Women,0
+2006,Other,40-49,Men,2
+2006,Other,40-49,Women,1
+2006,Other,50-59,Men,0
+2006,Other,50-59,Women,0
+2006,Other,60-69,Men,0
+2006,Other,60-69,Women,0
+2006,Other,70-79,Men,0
+2006,Other,70-79,Women,0
+2006,Other,80 and over,Men,1
+2006,Other,80 and over,Women,0
+2006,Unknown,Under 15,Men,0
+2006,Unknown,Under 15,Women,0
+2006,Unknown,15-19,Men,0
+2006,Unknown,15-19,Women,0
+2006,Unknown,20-29,Men,0
+2006,Unknown,20-29,Women,0
+2006,Unknown,30-39,Men,0
+2006,Unknown,30-39,Women,0
+2006,Unknown,40-49,Men,0
+2006,Unknown,40-49,Women,0
+2006,Unknown,50-59,Men,0
+2006,Unknown,50-59,Women,0
+2006,Unknown,60-69,Men,0
+2006,Unknown,60-69,Women,0
+2006,Unknown,70-79,Men,0
+2006,Unknown,70-79,Women,0
+2006,Unknown,80 and over,Men,0
+2006,Unknown,80 and over,Women,0
+2007,Cyclists,Under 15,Men,6
+2007,Cyclists,Under 15,Women,10
+2007,Cyclists,15-19,Men,8
+2007,Cyclists,15-19,Women,7
+2007,Cyclists,20-29,Men,6
+2007,Cyclists,20-29,Women,6
+2007,Cyclists,30-39,Men,2
+2007,Cyclists,30-39,Women,3
+2007,Cyclists,40-49,Men,13
+2007,Cyclists,40-49,Women,4
+2007,Cyclists,50-59,Men,12
+2007,Cyclists,50-59,Women,5
+2007,Cyclists,60-69,Men,11
+2007,Cyclists,60-69,Women,8
+2007,Cyclists,70-79,Men,29
+2007,Cyclists,70-79,Women,16
+2007,Cyclists,80 and over,Men,33
+2007,Cyclists,80 and over,Women,10
+2007,People in cars,Under 15,Men,1
+2007,People in cars,Under 15,Women,5
+2007,People in cars,15-19,Men,21
+2007,People in cars,15-19,Women,7
+2007,People in cars,20-29,Men,75
+2007,People in cars,20-29,Women,14
+2007,People in cars,30-39,Men,40
+2007,People in cars,30-39,Women,12
+2007,People in cars,40-49,Men,22
+2007,People in cars,40-49,Women,13
+2007,People in cars,50-59,Men,28
+2007,People in cars,50-59,Women,9
+2007,People in cars,60-69,Men,16
+2007,People in cars,60-69,Women,9
+2007,People in cars,70-79,Men,15
+2007,People in cars,70-79,Women,13
+2007,People in cars,80 and over,Men,10
+2007,People in cars,80 and over,Women,7
+2007,Pedestrians,Under 15,Men,6
+2007,Pedestrians,Under 15,Women,2
+2007,Pedestrians,15-19,Men,3
+2007,Pedestrians,15-19,Women,2
+2007,Pedestrians,20-29,Men,4
+2007,Pedestrians,20-29,Women,5
+2007,Pedestrians,30-39,Men,6
+2007,Pedestrians,30-39,Women,5
+2007,Pedestrians,40-49,Men,4
+2007,Pedestrians,40-49,Women,0
+2007,Pedestrians,50-59,Men,12
+2007,Pedestrians,50-59,Women,2
+2007,Pedestrians,60-69,Men,7
+2007,Pedestrians,60-69,Women,6
+2007,Pedestrians,70-79,Men,9
+2007,Pedestrians,70-79,Women,6
+2007,Pedestrians,80 and over,Men,5
+2007,Pedestrians,80 and over,Women,7
+2007,Mobility scooter users,Under 15,Men,0
+2007,Mobility scooter users,Under 15,Women,0
+2007,Mobility scooter users,15-19,Men,0
+2007,Mobility scooter users,15-19,Women,0
+2007,Mobility scooter users,20-29,Men,0
+2007,Mobility scooter users,20-29,Women,0
+2007,Mobility scooter users,30-39,Men,0
+2007,Mobility scooter users,30-39,Women,0
+2007,Mobility scooter users,40-49,Men,2
+2007,Mobility scooter users,40-49,Women,0
+2007,Mobility scooter users,50-59,Men,0
+2007,Mobility scooter users,50-59,Women,0
+2007,Mobility scooter users,60-69,Men,1
+2007,Mobility scooter users,60-69,Women,0
+2007,Mobility scooter users,70-79,Men,1
+2007,Mobility scooter users,70-79,Women,2
+2007,Mobility scooter users,80 and over,Men,5
+2007,Mobility scooter users,80 and over,Women,2
+2007,Motorcyclists,Under 15,Men,0
+2007,Motorcyclists,Under 15,Women,0
+2007,Motorcyclists,15-19,Men,2
+2007,Motorcyclists,15-19,Women,0
+2007,Motorcyclists,20-29,Men,21
+2007,Motorcyclists,20-29,Women,0
+2007,Motorcyclists,30-39,Men,11
+2007,Motorcyclists,30-39,Women,2
+2007,Motorcyclists,40-49,Men,17
+2007,Motorcyclists,40-49,Women,0
+2007,Motorcyclists,50-59,Men,10
+2007,Motorcyclists,50-59,Women,1
+2007,Motorcyclists,60-69,Men,1
+2007,Motorcyclists,60-69,Women,0
+2007,Motorcyclists,70-79,Men,0
+2007,Motorcyclists,70-79,Women,0
+2007,Motorcyclists,80 and over,Men,0
+2007,Motorcyclists,80 and over,Women,0
+2007,Moped riders,Under 15,Men,3
+2007,Moped riders,Under 15,Women,0
+2007,Moped riders,15-19,Men,21
+2007,Moped riders,15-19,Women,4
+2007,Moped riders,20-29,Men,7
+2007,Moped riders,20-29,Women,1
+2007,Moped riders,30-39,Men,4
+2007,Moped riders,30-39,Women,0
+2007,Moped riders,40-49,Men,2
+2007,Moped riders,40-49,Women,1
+2007,Moped riders,50-59,Men,4
+2007,Moped riders,50-59,Women,2
+2007,Moped riders,60-69,Men,4
+2007,Moped riders,60-69,Women,2
+2007,Moped riders,70-79,Men,4
+2007,Moped riders,70-79,Women,0
+2007,Moped riders,80 and over,Men,8
+2007,Moped riders,80 and over,Women,0
+2007,People in vans and lorries,Under 15,Men,1
+2007,People in vans and lorries,Under 15,Women,0
+2007,People in vans and lorries,15-19,Men,2
+2007,People in vans and lorries,15-19,Women,1
+2007,People in vans and lorries,20-29,Men,9
+2007,People in vans and lorries,20-29,Women,1
+2007,People in vans and lorries,30-39,Men,9
+2007,People in vans and lorries,30-39,Women,1
+2007,People in vans and lorries,40-49,Men,6
+2007,People in vans and lorries,40-49,Women,1
+2007,People in vans and lorries,50-59,Men,3
+2007,People in vans and lorries,50-59,Women,0
+2007,People in vans and lorries,60-69,Men,3
+2007,People in vans and lorries,60-69,Women,1
+2007,People in vans and lorries,70-79,Men,3
+2007,People in vans and lorries,70-79,Women,0
+2007,People in vans and lorries,80 and over,Men,2
+2007,People in vans and lorries,80 and over,Women,0
+2007,Other,Under 15,Men,1
+2007,Other,Under 15,Women,1
+2007,Other,15-19,Men,1
+2007,Other,15-19,Women,0
+2007,Other,20-29,Men,0
+2007,Other,20-29,Women,0
+2007,Other,30-39,Men,0
+2007,Other,30-39,Women,0
+2007,Other,40-49,Men,0
+2007,Other,40-49,Women,0
+2007,Other,50-59,Men,0
+2007,Other,50-59,Women,0
+2007,Other,60-69,Men,1
+2007,Other,60-69,Women,0
+2007,Other,70-79,Men,1
+2007,Other,70-79,Women,0
+2007,Other,80 and over,Men,0
+2007,Other,80 and over,Women,0
+2007,Unknown,Under 15,Men,0
+2007,Unknown,Under 15,Women,0
+2007,Unknown,15-19,Men,0
+2007,Unknown,15-19,Women,0
+2007,Unknown,20-29,Men,0
+2007,Unknown,20-29,Women,0
+2007,Unknown,30-39,Men,0
+2007,Unknown,30-39,Women,0
+2007,Unknown,40-49,Men,0
+2007,Unknown,40-49,Women,0
+2007,Unknown,50-59,Men,0
+2007,Unknown,50-59,Women,0
+2007,Unknown,60-69,Men,0
+2007,Unknown,60-69,Women,1
+2007,Unknown,70-79,Men,0
+2007,Unknown,70-79,Women,0
+2007,Unknown,80 and over,Men,0
+2007,Unknown,80 and over,Women,0
+2008,Cyclists,Under 15,Men,8
+2008,Cyclists,Under 15,Women,5
+2008,Cyclists,15-19,Men,3
+2008,Cyclists,15-19,Women,9
+2008,Cyclists,20-29,Men,4
+2008,Cyclists,20-29,Women,3
+2008,Cyclists,30-39,Men,5
+2008,Cyclists,30-39,Women,2
+2008,Cyclists,40-49,Men,12
+2008,Cyclists,40-49,Women,3
+2008,Cyclists,50-59,Men,14
+2008,Cyclists,50-59,Women,6
+2008,Cyclists,60-69,Men,17
+2008,Cyclists,60-69,Women,11
+2008,Cyclists,70-79,Men,28
+2008,Cyclists,70-79,Women,19
+2008,Cyclists,80 and over,Men,22
+2008,Cyclists,80 and over,Women,10
+2008,People in cars,Under 15,Men,4
+2008,People in cars,Under 15,Women,3
+2008,People in cars,15-19,Men,25
+2008,People in cars,15-19,Women,5
+2008,People in cars,20-29,Men,69
+2008,People in cars,20-29,Women,19
+2008,People in cars,30-39,Men,50
+2008,People in cars,30-39,Women,8
+2008,People in cars,40-49,Men,22
+2008,People in cars,40-49,Women,8
+2008,People in cars,50-59,Men,24
+2008,People in cars,50-59,Women,8
+2008,People in cars,60-69,Men,17
+2008,People in cars,60-69,Women,5
+2008,People in cars,70-79,Men,16
+2008,People in cars,70-79,Women,15
+2008,People in cars,80 and over,Men,9
+2008,People in cars,80 and over,Women,10
+2008,Pedestrians,Under 15,Men,1
+2008,Pedestrians,Under 15,Women,2
+2008,Pedestrians,15-19,Men,2
+2008,Pedestrians,15-19,Women,2
+2008,Pedestrians,20-29,Men,3
+2008,Pedestrians,20-29,Women,1
+2008,Pedestrians,30-39,Men,3
+2008,Pedestrians,30-39,Women,1
+2008,Pedestrians,40-49,Men,5
+2008,Pedestrians,40-49,Women,4
+2008,Pedestrians,50-59,Men,6
+2008,Pedestrians,50-59,Women,2
+2008,Pedestrians,60-69,Men,2
+2008,Pedestrians,60-69,Women,4
+2008,Pedestrians,70-79,Men,6
+2008,Pedestrians,70-79,Women,5
+2008,Pedestrians,80 and over,Men,3
+2008,Pedestrians,80 and over,Women,10
+2008,Mobility scooter users,Under 15,Men,0
+2008,Mobility scooter users,Under 15,Women,1
+2008,Mobility scooter users,15-19,Men,0
+2008,Mobility scooter users,15-19,Women,0
+2008,Mobility scooter users,20-29,Men,0
+2008,Mobility scooter users,20-29,Women,0
+2008,Mobility scooter users,30-39,Men,0
+2008,Mobility scooter users,30-39,Women,0
+2008,Mobility scooter users,40-49,Men,1
+2008,Mobility scooter users,40-49,Women,0
+2008,Mobility scooter users,50-59,Men,2
+2008,Mobility scooter users,50-59,Women,2
+2008,Mobility scooter users,60-69,Men,0
+2008,Mobility scooter users,60-69,Women,0
+2008,Mobility scooter users,70-79,Men,3
+2008,Mobility scooter users,70-79,Women,2
+2008,Mobility scooter users,80 and over,Men,10
+2008,Mobility scooter users,80 and over,Women,1
+2008,Motorcyclists,Under 15,Men,0
+2008,Motorcyclists,Under 15,Women,0
+2008,Motorcyclists,15-19,Men,2
+2008,Motorcyclists,15-19,Women,0
+2008,Motorcyclists,20-29,Men,17
+2008,Motorcyclists,20-29,Women,0
+2008,Motorcyclists,30-39,Men,13
+2008,Motorcyclists,30-39,Women,0
+2008,Motorcyclists,40-49,Men,18
+2008,Motorcyclists,40-49,Women,1
+2008,Motorcyclists,50-59,Men,12
+2008,Motorcyclists,50-59,Women,2
+2008,Motorcyclists,60-69,Men,2
+2008,Motorcyclists,60-69,Women,0
+2008,Motorcyclists,70-79,Men,0
+2008,Motorcyclists,70-79,Women,0
+2008,Motorcyclists,80 and over,Men,0
+2008,Motorcyclists,80 and over,Women,0
+2008,Moped riders,Under 15,Men,0
+2008,Moped riders,Under 15,Women,0
+2008,Moped riders,15-19,Men,14
+2008,Moped riders,15-19,Women,4
+2008,Moped riders,20-29,Men,6
+2008,Moped riders,20-29,Women,0
+2008,Moped riders,30-39,Men,5
+2008,Moped riders,30-39,Women,0
+2008,Moped riders,40-49,Men,3
+2008,Moped riders,40-49,Women,1
+2008,Moped riders,50-59,Men,5
+2008,Moped riders,50-59,Women,1
+2008,Moped riders,60-69,Men,3
+2008,Moped riders,60-69,Women,1
+2008,Moped riders,70-79,Men,6
+2008,Moped riders,70-79,Women,0
+2008,Moped riders,80 and over,Men,5
+2008,Moped riders,80 and over,Women,0
+2008,People in vans and lorries,Under 15,Men,1
+2008,People in vans and lorries,Under 15,Women,0
+2008,People in vans and lorries,15-19,Men,0
+2008,People in vans and lorries,15-19,Women,0
+2008,People in vans and lorries,20-29,Men,7
+2008,People in vans and lorries,20-29,Women,0
+2008,People in vans and lorries,30-39,Men,7
+2008,People in vans and lorries,30-39,Women,0
+2008,People in vans and lorries,40-49,Men,10
+2008,People in vans and lorries,40-49,Women,0
+2008,People in vans and lorries,50-59,Men,9
+2008,People in vans and lorries,50-59,Women,1
+2008,People in vans and lorries,60-69,Men,3
+2008,People in vans and lorries,60-69,Women,0
+2008,People in vans and lorries,70-79,Men,0
+2008,People in vans and lorries,70-79,Women,0
+2008,People in vans and lorries,80 and over,Men,1
+2008,People in vans and lorries,80 and over,Women,0
+2008,Other,Under 15,Men,0
+2008,Other,Under 15,Women,0
+2008,Other,15-19,Men,0
+2008,Other,15-19,Women,0
+2008,Other,20-29,Men,0
+2008,Other,20-29,Women,0
+2008,Other,30-39,Men,1
+2008,Other,30-39,Women,1
+2008,Other,40-49,Men,0
+2008,Other,40-49,Women,0
+2008,Other,50-59,Men,1
+2008,Other,50-59,Women,0
+2008,Other,60-69,Men,2
+2008,Other,60-69,Women,0
+2008,Other,70-79,Men,1
+2008,Other,70-79,Women,0
+2008,Other,80 and over,Men,0
+2008,Other,80 and over,Women,0
+2008,Unknown,Under 15,Men,0
+2008,Unknown,Under 15,Women,0
+2008,Unknown,15-19,Men,0
+2008,Unknown,15-19,Women,0
+2008,Unknown,20-29,Men,0
+2008,Unknown,20-29,Women,0
+2008,Unknown,30-39,Men,0
+2008,Unknown,30-39,Women,0
+2008,Unknown,40-49,Men,1
+2008,Unknown,40-49,Women,0
+2008,Unknown,50-59,Men,0
+2008,Unknown,50-59,Women,0
+2008,Unknown,60-69,Men,1
+2008,Unknown,60-69,Women,0
+2008,Unknown,70-79,Men,0
+2008,Unknown,70-79,Women,0
+2008,Unknown,80 and over,Men,0
+2008,Unknown,80 and over,Women,0
+2009,Cyclists,Under 15,Men,9
+2009,Cyclists,Under 15,Women,7
+2009,Cyclists,15-19,Men,8
+2009,Cyclists,15-19,Women,2
+2009,Cyclists,20-29,Men,3
+2009,Cyclists,20-29,Women,5
+2009,Cyclists,30-39,Men,5
+2009,Cyclists,30-39,Women,2
+2009,Cyclists,40-49,Men,9
+2009,Cyclists,40-49,Women,1
+2009,Cyclists,50-59,Men,12
+2009,Cyclists,50-59,Women,7
+2009,Cyclists,60-69,Men,25
+2009,Cyclists,60-69,Women,8
+2009,Cyclists,70-79,Men,32
+2009,Cyclists,70-79,Women,12
+2009,Cyclists,80 and over,Men,26
+2009,Cyclists,80 and over,Women,12
+2009,People in cars,Under 15,Men,0
+2009,People in cars,Under 15,Women,1
+2009,People in cars,15-19,Men,25
+2009,People in cars,15-19,Women,11
+2009,People in cars,20-29,Men,66
+2009,People in cars,20-29,Women,16
+2009,People in cars,30-39,Men,35
+2009,People in cars,30-39,Women,5
+2009,People in cars,40-49,Men,21
+2009,People in cars,40-49,Women,10
+2009,People in cars,50-59,Men,18
+2009,People in cars,50-59,Women,7
+2009,People in cars,60-69,Men,12
+2009,People in cars,60-69,Women,9
+2009,People in cars,70-79,Men,17
+2009,People in cars,70-79,Women,10
+2009,People in cars,80 and over,Men,22
+2009,People in cars,80 and over,Women,11
+2009,Pedestrians,Under 15,Men,4
+2009,Pedestrians,Under 15,Women,3
+2009,Pedestrians,15-19,Men,2
+2009,Pedestrians,15-19,Women,3
+2009,Pedestrians,20-29,Men,5
+2009,Pedestrians,20-29,Women,2
+2009,Pedestrians,30-39,Men,3
+2009,Pedestrians,30-39,Women,2
+2009,Pedestrians,40-49,Men,4
+2009,Pedestrians,40-49,Women,4
+2009,Pedestrians,50-59,Men,4
+2009,Pedestrians,50-59,Women,1
+2009,Pedestrians,60-69,Men,3
+2009,Pedestrians,60-69,Women,3
+2009,Pedestrians,70-79,Men,5
+2009,Pedestrians,70-79,Women,5
+2009,Pedestrians,80 and over,Men,4
+2009,Pedestrians,80 and over,Women,11
+2009,Mobility scooter users,Under 15,Men,0
+2009,Mobility scooter users,Under 15,Women,0
+2009,Mobility scooter users,15-19,Men,0
+2009,Mobility scooter users,15-19,Women,0
+2009,Mobility scooter users,20-29,Men,0
+2009,Mobility scooter users,20-29,Women,0
+2009,Mobility scooter users,30-39,Men,0
+2009,Mobility scooter users,30-39,Women,0
+2009,Mobility scooter users,40-49,Men,0
+2009,Mobility scooter users,40-49,Women,0
+2009,Mobility scooter users,50-59,Men,1
+2009,Mobility scooter users,50-59,Women,0
+2009,Mobility scooter users,60-69,Men,1
+2009,Mobility scooter users,60-69,Women,1
+2009,Mobility scooter users,70-79,Men,2
+2009,Mobility scooter users,70-79,Women,0
+2009,Mobility scooter users,80 and over,Men,5
+2009,Mobility scooter users,80 and over,Women,2
+2009,Motorcyclists,Under 15,Men,0
+2009,Motorcyclists,Under 15,Women,0
+2009,Motorcyclists,15-19,Men,1
+2009,Motorcyclists,15-19,Women,0
+2009,Motorcyclists,20-29,Men,22
+2009,Motorcyclists,20-29,Women,1
+2009,Motorcyclists,30-39,Men,19
+2009,Motorcyclists,30-39,Women,3
+2009,Motorcyclists,40-49,Men,9
+2009,Motorcyclists,40-49,Women,0
+2009,Motorcyclists,50-59,Men,8
+2009,Motorcyclists,50-59,Women,1
+2009,Motorcyclists,60-69,Men,5
+2009,Motorcyclists,60-69,Women,0
+2009,Motorcyclists,70-79,Men,1
+2009,Motorcyclists,70-79,Women,0
+2009,Motorcyclists,80 and over,Men,0
+2009,Motorcyclists,80 and over,Women,0
+2009,Moped riders,Under 15,Men,0
+2009,Moped riders,Under 15,Women,0
+2009,Moped riders,15-19,Men,7
+2009,Moped riders,15-19,Women,7
+2009,Moped riders,20-29,Men,7
+2009,Moped riders,20-29,Women,0
+2009,Moped riders,30-39,Men,2
+2009,Moped riders,30-39,Women,0
+2009,Moped riders,40-49,Men,6
+2009,Moped riders,40-49,Women,1
+2009,Moped riders,50-59,Men,1
+2009,Moped riders,50-59,Women,2
+2009,Moped riders,60-69,Men,2
+2009,Moped riders,60-69,Women,2
+2009,Moped riders,70-79,Men,4
+2009,Moped riders,70-79,Women,3
+2009,Moped riders,80 and over,Men,11
+2009,Moped riders,80 and over,Women,0
+2009,People in vans and lorries,Under 15,Men,0
+2009,People in vans and lorries,Under 15,Women,0
+2009,People in vans and lorries,15-19,Men,3
+2009,People in vans and lorries,15-19,Women,0
+2009,People in vans and lorries,20-29,Men,5
+2009,People in vans and lorries,20-29,Women,2
+2009,People in vans and lorries,30-39,Men,6
+2009,People in vans and lorries,30-39,Women,0
+2009,People in vans and lorries,40-49,Men,3
+2009,People in vans and lorries,40-49,Women,0
+2009,People in vans and lorries,50-59,Men,5
+2009,People in vans and lorries,50-59,Women,0
+2009,People in vans and lorries,60-69,Men,3
+2009,People in vans and lorries,60-69,Women,0
+2009,People in vans and lorries,70-79,Men,0
+2009,People in vans and lorries,70-79,Women,0
+2009,People in vans and lorries,80 and over,Men,1
+2009,People in vans and lorries,80 and over,Women,0
+2009,Other,Under 15,Men,0
+2009,Other,Under 15,Women,0
+2009,Other,15-19,Men,0
+2009,Other,15-19,Women,0
+2009,Other,20-29,Men,0
+2009,Other,20-29,Women,0
+2009,Other,30-39,Men,0
+2009,Other,30-39,Women,0
+2009,Other,40-49,Men,0
+2009,Other,40-49,Women,0
+2009,Other,50-59,Men,1
+2009,Other,50-59,Women,0
+2009,Other,60-69,Men,0
+2009,Other,60-69,Women,0
+2009,Other,70-79,Men,0
+2009,Other,70-79,Women,0
+2009,Other,80 and over,Men,0
+2009,Other,80 and over,Women,0
+2009,Unknown,Under 15,Men,0
+2009,Unknown,Under 15,Women,0
+2009,Unknown,15-19,Men,0
+2009,Unknown,15-19,Women,0
+2009,Unknown,20-29,Men,0
+2009,Unknown,20-29,Women,0
+2009,Unknown,30-39,Men,1
+2009,Unknown,30-39,Women,0
+2009,Unknown,40-49,Men,1
+2009,Unknown,40-49,Women,0
+2009,Unknown,50-59,Men,0
+2009,Unknown,50-59,Women,0
+2009,Unknown,60-69,Men,1
+2009,Unknown,60-69,Women,0
+2009,Unknown,70-79,Men,0
+2009,Unknown,70-79,Women,0
+2009,Unknown,80 and over,Men,1
+2009,Unknown,80 and over,Women,1
+2010,Cyclists,Under 15,Men,4
+2010,Cyclists,Under 15,Women,5
+2010,Cyclists,15-19,Men,7
+2010,Cyclists,15-19,Women,3
+2010,Cyclists,20-29,Men,4
+2010,Cyclists,20-29,Women,4
+2010,Cyclists,30-39,Men,4
+2010,Cyclists,30-39,Women,1
+2010,Cyclists,40-49,Men,7
+2010,Cyclists,40-49,Women,4
+2010,Cyclists,50-59,Men,12
+2010,Cyclists,50-59,Women,4
+2010,Cyclists,60-69,Men,15
+2010,Cyclists,60-69,Women,8
+2010,Cyclists,70-79,Men,25
+2010,Cyclists,70-79,Women,17
+2010,Cyclists,80 and over,Men,32
+2010,Cyclists,80 and over,Women,6
+2010,People in cars,Under 15,Men,3
+2010,People in cars,Under 15,Women,2
+2010,People in cars,15-19,Men,17
+2010,People in cars,15-19,Women,2
+2010,People in cars,20-29,Men,56
+2010,People in cars,20-29,Women,12
+2010,People in cars,30-39,Men,34
+2010,People in cars,30-39,Women,7
+2010,People in cars,40-49,Men,25
+2010,People in cars,40-49,Women,9
+2010,People in cars,50-59,Men,13
+2010,People in cars,50-59,Women,5
+2010,People in cars,60-69,Men,11
+2010,People in cars,60-69,Women,6
+2010,People in cars,70-79,Men,16
+2010,People in cars,70-79,Women,5
+2010,People in cars,80 and over,Men,16
+2010,People in cars,80 and over,Women,7
+2010,Pedestrians,Under 15,Men,1
+2010,Pedestrians,Under 15,Women,3
+2010,Pedestrians,15-19,Men,0
+2010,Pedestrians,15-19,Women,1
+2010,Pedestrians,20-29,Men,8
+2010,Pedestrians,20-29,Women,1
+2010,Pedestrians,30-39,Men,5
+2010,Pedestrians,30-39,Women,1
+2010,Pedestrians,40-49,Men,6
+2010,Pedestrians,40-49,Women,1
+2010,Pedestrians,50-59,Men,6
+2010,Pedestrians,50-59,Women,6
+2010,Pedestrians,60-69,Men,2
+2010,Pedestrians,60-69,Women,3
+2010,Pedestrians,70-79,Men,5
+2010,Pedestrians,70-79,Women,5
+2010,Pedestrians,80 and over,Men,8
+2010,Pedestrians,80 and over,Women,10
+2010,Mobility scooter users,Under 15,Men,0
+2010,Mobility scooter users,Under 15,Women,0
+2010,Mobility scooter users,15-19,Men,0
+2010,Mobility scooter users,15-19,Women,0
+2010,Mobility scooter users,20-29,Men,0
+2010,Mobility scooter users,20-29,Women,0
+2010,Mobility scooter users,30-39,Men,0
+2010,Mobility scooter users,30-39,Women,0
+2010,Mobility scooter users,40-49,Men,0
+2010,Mobility scooter users,40-49,Women,0
+2010,Mobility scooter users,50-59,Men,3
+2010,Mobility scooter users,50-59,Women,1
+2010,Mobility scooter users,60-69,Men,2
+2010,Mobility scooter users,60-69,Women,3
+2010,Mobility scooter users,70-79,Men,0
+2010,Mobility scooter users,70-79,Women,1
+2010,Mobility scooter users,80 and over,Men,8
+2010,Mobility scooter users,80 and over,Women,1
+2010,Motorcyclists,Under 15,Men,0
+2010,Motorcyclists,Under 15,Women,0
+2010,Motorcyclists,15-19,Men,2
+2010,Motorcyclists,15-19,Women,0
+2010,Motorcyclists,20-29,Men,13
+2010,Motorcyclists,20-29,Women,2
+2010,Motorcyclists,30-39,Men,11
+2010,Motorcyclists,30-39,Women,0
+2010,Motorcyclists,40-49,Men,14
+2010,Motorcyclists,40-49,Women,2
+2010,Motorcyclists,50-59,Men,13
+2010,Motorcyclists,50-59,Women,3
+2010,Motorcyclists,60-69,Men,2
+2010,Motorcyclists,60-69,Women,0
+2010,Motorcyclists,70-79,Men,1
+2010,Motorcyclists,70-79,Women,0
+2010,Motorcyclists,80 and over,Men,0
+2010,Motorcyclists,80 and over,Women,0
+2010,Moped riders,Under 15,Men,0
+2010,Moped riders,Under 15,Women,0
+2010,Moped riders,15-19,Men,8
+2010,Moped riders,15-19,Women,2
+2010,Moped riders,20-29,Men,6
+2010,Moped riders,20-29,Women,0
+2010,Moped riders,30-39,Men,2
+2010,Moped riders,30-39,Women,1
+2010,Moped riders,40-49,Men,3
+2010,Moped riders,40-49,Women,1
+2010,Moped riders,50-59,Men,0
+2010,Moped riders,50-59,Women,1
+2010,Moped riders,60-69,Men,9
+2010,Moped riders,60-69,Women,0
+2010,Moped riders,70-79,Men,2
+2010,Moped riders,70-79,Women,2
+2010,Moped riders,80 and over,Men,3
+2010,Moped riders,80 and over,Women,3
+2010,People in vans and lorries,Under 15,Men,0
+2010,People in vans and lorries,Under 15,Women,0
+2010,People in vans and lorries,15-19,Men,2
+2010,People in vans and lorries,15-19,Women,1
+2010,People in vans and lorries,20-29,Men,6
+2010,People in vans and lorries,20-29,Women,0
+2010,People in vans and lorries,30-39,Men,3
+2010,People in vans and lorries,30-39,Women,0
+2010,People in vans and lorries,40-49,Men,5
+2010,People in vans and lorries,40-49,Women,0
+2010,People in vans and lorries,50-59,Men,4
+2010,People in vans and lorries,50-59,Women,1
+2010,People in vans and lorries,60-69,Men,3
+2010,People in vans and lorries,60-69,Women,1
+2010,People in vans and lorries,70-79,Men,1
+2010,People in vans and lorries,70-79,Women,0
+2010,People in vans and lorries,80 and over,Men,0
+2010,People in vans and lorries,80 and over,Women,0
+2010,Other,Under 15,Men,0
+2010,Other,Under 15,Women,0
+2010,Other,15-19,Men,1
+2010,Other,15-19,Women,0
+2010,Other,20-29,Men,0
+2010,Other,20-29,Women,1
+2010,Other,30-39,Men,0
+2010,Other,30-39,Women,0
+2010,Other,40-49,Men,1
+2010,Other,40-49,Women,0
+2010,Other,50-59,Men,0
+2010,Other,50-59,Women,0
+2010,Other,60-69,Men,1
+2010,Other,60-69,Women,0
+2010,Other,70-79,Men,3
+2010,Other,70-79,Women,0
+2010,Other,80 and over,Men,0
+2010,Other,80 and over,Women,0
+2010,Unknown,Under 15,Men,0
+2010,Unknown,Under 15,Women,0
+2010,Unknown,15-19,Men,0
+2010,Unknown,15-19,Women,0
+2010,Unknown,20-29,Men,1
+2010,Unknown,20-29,Women,0
+2010,Unknown,30-39,Men,0
+2010,Unknown,30-39,Women,0
+2010,Unknown,40-49,Men,0
+2010,Unknown,40-49,Women,0
+2010,Unknown,50-59,Men,0
+2010,Unknown,50-59,Women,0
+2010,Unknown,60-69,Men,0
+2010,Unknown,60-69,Women,0
+2010,Unknown,70-79,Men,0
+2010,Unknown,70-79,Women,0
+2010,Unknown,80 and over,Men,0
+2010,Unknown,80 and over,Women,0
+2011,Cyclists,Under 15,Men,7
+2011,Cyclists,Under 15,Women,3
+2011,Cyclists,15-19,Men,7
+2011,Cyclists,15-19,Women,4
+2011,Cyclists,20-29,Men,5
+2011,Cyclists,20-29,Women,4
+2011,Cyclists,30-39,Men,1
+2011,Cyclists,30-39,Women,1
+2011,Cyclists,40-49,Men,8
+2011,Cyclists,40-49,Women,6
+2011,Cyclists,50-59,Men,12
+2011,Cyclists,50-59,Women,5
+2011,Cyclists,60-69,Men,25
+2011,Cyclists,60-69,Women,7
+2011,Cyclists,70-79,Men,30
+2011,Cyclists,70-79,Women,16
+2011,Cyclists,80 and over,Men,46
+2011,Cyclists,80 and over,Women,13
+2011,People in cars,Under 15,Men,4
+2011,People in cars,Under 15,Women,0
+2011,People in cars,15-19,Men,11
+2011,People in cars,15-19,Women,6
+2011,People in cars,20-29,Men,47
+2011,People in cars,20-29,Women,9
+2011,People in cars,30-39,Men,23
+2011,People in cars,30-39,Women,8
+2011,People in cars,40-49,Men,23
+2011,People in cars,40-49,Women,7
+2011,People in cars,50-59,Men,14
+2011,People in cars,50-59,Women,6
+2011,People in cars,60-69,Men,12
+2011,People in cars,60-69,Women,8
+2011,People in cars,70-79,Men,11
+2011,People in cars,70-79,Women,14
+2011,People in cars,80 and over,Men,14
+2011,People in cars,80 and over,Women,14
+2011,Pedestrians,Under 15,Men,1
+2011,Pedestrians,Under 15,Women,2
+2011,Pedestrians,15-19,Men,2
+2011,Pedestrians,15-19,Women,2
+2011,Pedestrians,20-29,Men,7
+2011,Pedestrians,20-29,Women,1
+2011,Pedestrians,30-39,Men,6
+2011,Pedestrians,30-39,Women,1
+2011,Pedestrians,40-49,Men,3
+2011,Pedestrians,40-49,Women,1
+2011,Pedestrians,50-59,Men,5
+2011,Pedestrians,50-59,Women,3
+2011,Pedestrians,60-69,Men,5
+2011,Pedestrians,60-69,Women,1
+2011,Pedestrians,70-79,Men,7
+2011,Pedestrians,70-79,Women,7
+2011,Pedestrians,80 and over,Men,10
+2011,Pedestrians,80 and over,Women,10
+2011,Mobility scooter users,Under 15,Men,0
+2011,Mobility scooter users,Under 15,Women,0
+2011,Mobility scooter users,15-19,Men,0
+2011,Mobility scooter users,15-19,Women,0
+2011,Mobility scooter users,20-29,Men,0
+2011,Mobility scooter users,20-29,Women,0
+2011,Mobility scooter users,30-39,Men,0
+2011,Mobility scooter users,30-39,Women,0
+2011,Mobility scooter users,40-49,Men,0
+2011,Mobility scooter users,40-49,Women,0
+2011,Mobility scooter users,50-59,Men,1
+2011,Mobility scooter users,50-59,Women,1
+2011,Mobility scooter users,60-69,Men,3
+2011,Mobility scooter users,60-69,Women,0
+2011,Mobility scooter users,70-79,Men,4
+2011,Mobility scooter users,70-79,Women,5
+2011,Mobility scooter users,80 and over,Men,9
+2011,Mobility scooter users,80 and over,Women,6
+2011,Motorcyclists,Under 15,Men,0
+2011,Motorcyclists,Under 15,Women,0
+2011,Motorcyclists,15-19,Men,0
+2011,Motorcyclists,15-19,Women,0
+2011,Motorcyclists,20-29,Men,19
+2011,Motorcyclists,20-29,Women,0
+2011,Motorcyclists,30-39,Men,8
+2011,Motorcyclists,30-39,Women,0
+2011,Motorcyclists,40-49,Men,12
+2011,Motorcyclists,40-49,Women,0
+2011,Motorcyclists,50-59,Men,11
+2011,Motorcyclists,50-59,Women,0
+2011,Motorcyclists,60-69,Men,2
+2011,Motorcyclists,60-69,Women,0
+2011,Motorcyclists,70-79,Men,0
+2011,Motorcyclists,70-79,Women,0
+2011,Motorcyclists,80 and over,Men,0
+2011,Motorcyclists,80 and over,Women,0
+2011,Moped riders,Under 15,Men,1
+2011,Moped riders,Under 15,Women,0
+2011,Moped riders,15-19,Men,9
+2011,Moped riders,15-19,Women,3
+2011,Moped riders,20-29,Men,3
+2011,Moped riders,20-29,Women,1
+2011,Moped riders,30-39,Men,2
+2011,Moped riders,30-39,Women,1
+2011,Moped riders,40-49,Men,5
+2011,Moped riders,40-49,Women,2
+2011,Moped riders,50-59,Men,4
+2011,Moped riders,50-59,Women,1
+2011,Moped riders,60-69,Men,3
+2011,Moped riders,60-69,Women,1
+2011,Moped riders,70-79,Men,5
+2011,Moped riders,70-79,Women,0
+2011,Moped riders,80 and over,Men,3
+2011,Moped riders,80 and over,Women,1
+2011,People in vans and lorries,Under 15,Men,0
+2011,People in vans and lorries,Under 15,Women,0
+2011,People in vans and lorries,15-19,Men,0
+2011,People in vans and lorries,15-19,Women,0
+2011,People in vans and lorries,20-29,Men,2
+2011,People in vans and lorries,20-29,Women,0
+2011,People in vans and lorries,30-39,Men,6
+2011,People in vans and lorries,30-39,Women,1
+2011,People in vans and lorries,40-49,Men,5
+2011,People in vans and lorries,40-49,Women,0
+2011,People in vans and lorries,50-59,Men,2
+2011,People in vans and lorries,50-59,Women,0
+2011,People in vans and lorries,60-69,Men,5
+2011,People in vans and lorries,60-69,Women,0
+2011,People in vans and lorries,70-79,Men,1
+2011,People in vans and lorries,70-79,Women,0
+2011,People in vans and lorries,80 and over,Men,0
+2011,People in vans and lorries,80 and over,Women,0
+2011,Other,Under 15,Men,0
+2011,Other,Under 15,Women,0
+2011,Other,15-19,Men,1
+2011,Other,15-19,Women,0
+2011,Other,20-29,Men,1
+2011,Other,20-29,Women,0
+2011,Other,30-39,Men,0
+2011,Other,30-39,Women,0
+2011,Other,40-49,Men,0
+2011,Other,40-49,Women,1
+2011,Other,50-59,Men,2
+2011,Other,50-59,Women,0
+2011,Other,60-69,Men,1
+2011,Other,60-69,Women,1
+2011,Other,70-79,Men,0
+2011,Other,70-79,Women,0
+2011,Other,80 and over,Men,0
+2011,Other,80 and over,Women,0
+2011,Unknown,Under 15,Men,1
+2011,Unknown,Under 15,Women,0
+2011,Unknown,15-19,Men,0
+2011,Unknown,15-19,Women,0
+2011,Unknown,20-29,Men,0
+2011,Unknown,20-29,Women,0
+2011,Unknown,30-39,Men,0
+2011,Unknown,30-39,Women,0
+2011,Unknown,40-49,Men,0
+2011,Unknown,40-49,Women,0
+2011,Unknown,50-59,Men,0
+2011,Unknown,50-59,Women,0
+2011,Unknown,60-69,Men,0
+2011,Unknown,60-69,Women,0
+2011,Unknown,70-79,Men,0
+2011,Unknown,70-79,Women,0
+2011,Unknown,80 and over,Men,0
+2011,Unknown,80 and over,Women,0
+2012,Cyclists,Under 15,Men,7
+2012,Cyclists,Under 15,Women,6
+2012,Cyclists,15-19,Men,5
+2012,Cyclists,15-19,Women,3
+2012,Cyclists,20-29,Men,5
+2012,Cyclists,20-29,Women,0
+2012,Cyclists,30-39,Men,4
+2012,Cyclists,30-39,Women,1
+2012,Cyclists,40-49,Men,12
+2012,Cyclists,40-49,Women,3
+2012,Cyclists,50-59,Men,10
+2012,Cyclists,50-59,Women,2
+2012,Cyclists,60-69,Men,25
+2012,Cyclists,60-69,Women,10
+2012,Cyclists,70-79,Men,30
+2012,Cyclists,70-79,Women,31
+2012,Cyclists,80 and over,Men,39
+2012,Cyclists,80 and over,Women,7
+2012,People in cars,Under 15,Men,4
+2012,People in cars,Under 15,Women,2
+2012,People in cars,15-19,Men,7
+2012,People in cars,15-19,Women,5
+2012,People in cars,20-29,Men,57
+2012,People in cars,20-29,Women,12
+2012,People in cars,30-39,Men,23
+2012,People in cars,30-39,Women,6
+2012,People in cars,40-49,Men,22
+2012,People in cars,40-49,Women,11
+2012,People in cars,50-59,Men,18
+2012,People in cars,50-59,Women,7
+2012,People in cars,60-69,Men,11
+2012,People in cars,60-69,Women,9
+2012,People in cars,70-79,Men,11
+2012,People in cars,70-79,Women,8
+2012,People in cars,80 and over,Men,12
+2012,People in cars,80 and over,Women,7
+2012,Pedestrians,Under 15,Men,5
+2012,Pedestrians,Under 15,Women,0
+2012,Pedestrians,15-19,Men,3
+2012,Pedestrians,15-19,Women,1
+2012,Pedestrians,20-29,Men,6
+2012,Pedestrians,20-29,Women,2
+2012,Pedestrians,30-39,Men,7
+2012,Pedestrians,30-39,Women,0
+2012,Pedestrians,40-49,Men,3
+2012,Pedestrians,40-49,Women,1
+2012,Pedestrians,50-59,Men,7
+2012,Pedestrians,50-59,Women,1
+2012,Pedestrians,60-69,Men,4
+2012,Pedestrians,60-69,Women,3
+2012,Pedestrians,70-79,Men,6
+2012,Pedestrians,70-79,Women,7
+2012,Pedestrians,80 and over,Men,3
+2012,Pedestrians,80 and over,Women,9
+2012,Mobility scooter users,Under 15,Men,0
+2012,Mobility scooter users,Under 15,Women,0
+2012,Mobility scooter users,15-19,Men,0
+2012,Mobility scooter users,15-19,Women,0
+2012,Mobility scooter users,20-29,Men,0
+2012,Mobility scooter users,20-29,Women,0
+2012,Mobility scooter users,30-39,Men,1
+2012,Mobility scooter users,30-39,Women,0
+2012,Mobility scooter users,40-49,Men,0
+2012,Mobility scooter users,40-49,Women,0
+2012,Mobility scooter users,50-59,Men,1
+2012,Mobility scooter users,50-59,Women,0
+2012,Mobility scooter users,60-69,Men,3
+2012,Mobility scooter users,60-69,Women,1
+2012,Mobility scooter users,70-79,Men,3
+2012,Mobility scooter users,70-79,Women,1
+2012,Mobility scooter users,80 and over,Men,11
+2012,Mobility scooter users,80 and over,Women,2
+2012,Motorcyclists,Under 15,Men,0
+2012,Motorcyclists,Under 15,Women,0
+2012,Motorcyclists,15-19,Men,0
+2012,Motorcyclists,15-19,Women,0
+2012,Motorcyclists,20-29,Men,10
+2012,Motorcyclists,20-29,Women,1
+2012,Motorcyclists,30-39,Men,13
+2012,Motorcyclists,30-39,Women,1
+2012,Motorcyclists,40-49,Men,15
+2012,Motorcyclists,40-49,Women,1
+2012,Motorcyclists,50-59,Men,10
+2012,Motorcyclists,50-59,Women,0
+2012,Motorcyclists,60-69,Men,1
+2012,Motorcyclists,60-69,Women,0
+2012,Motorcyclists,70-79,Men,2
+2012,Motorcyclists,70-79,Women,0
+2012,Motorcyclists,80 and over,Men,0
+2012,Motorcyclists,80 and over,Women,0
+2012,Moped riders,Under 15,Men,0
+2012,Moped riders,Under 15,Women,0
+2012,Moped riders,15-19,Men,4
+2012,Moped riders,15-19,Women,0
+2012,Moped riders,20-29,Men,5
+2012,Moped riders,20-29,Women,1
+2012,Moped riders,30-39,Men,4
+2012,Moped riders,30-39,Women,0
+2012,Moped riders,40-49,Men,4
+2012,Moped riders,40-49,Women,1
+2012,Moped riders,50-59,Men,9
+2012,Moped riders,50-59,Women,2
+2012,Moped riders,60-69,Men,5
+2012,Moped riders,60-69,Women,2
+2012,Moped riders,70-79,Men,7
+2012,Moped riders,70-79,Women,1
+2012,Moped riders,80 and over,Men,4
+2012,Moped riders,80 and over,Women,1
+2012,People in vans and lorries,Under 15,Men,1
+2012,People in vans and lorries,Under 15,Women,0
+2012,People in vans and lorries,15-19,Men,0
+2012,People in vans and lorries,15-19,Women,0
+2012,People in vans and lorries,20-29,Men,4
+2012,People in vans and lorries,20-29,Women,1
+2012,People in vans and lorries,30-39,Men,4
+2012,People in vans and lorries,30-39,Women,0
+2012,People in vans and lorries,40-49,Men,3
+2012,People in vans and lorries,40-49,Women,0
+2012,People in vans and lorries,50-59,Men,3
+2012,People in vans and lorries,50-59,Women,0
+2012,People in vans and lorries,60-69,Men,3
+2012,People in vans and lorries,60-69,Women,0
+2012,People in vans and lorries,70-79,Men,0
+2012,People in vans and lorries,70-79,Women,0
+2012,People in vans and lorries,80 and over,Men,0
+2012,People in vans and lorries,80 and over,Women,0
+2012,Other,Under 15,Men,0
+2012,Other,Under 15,Women,0
+2012,Other,15-19,Men,1
+2012,Other,15-19,Women,0
+2012,Other,20-29,Men,1
+2012,Other,20-29,Women,1
+2012,Other,30-39,Men,0
+2012,Other,30-39,Women,0
+2012,Other,40-49,Men,0
+2012,Other,40-49,Women,0
+2012,Other,50-59,Men,0
+2012,Other,50-59,Women,0
+2012,Other,60-69,Men,0
+2012,Other,60-69,Women,0
+2012,Other,70-79,Men,0
+2012,Other,70-79,Women,0
+2012,Other,80 and over,Men,0
+2012,Other,80 and over,Women,0
+2012,Unknown,Under 15,Men,0
+2012,Unknown,Under 15,Women,0
+2012,Unknown,15-19,Men,0
+2012,Unknown,15-19,Women,0
+2012,Unknown,20-29,Men,0
+2012,Unknown,20-29,Women,0
+2012,Unknown,30-39,Men,0
+2012,Unknown,30-39,Women,0
+2012,Unknown,40-49,Men,1
+2012,Unknown,40-49,Women,0
+2012,Unknown,50-59,Men,0
+2012,Unknown,50-59,Women,0
+2012,Unknown,60-69,Men,0
+2012,Unknown,60-69,Women,0
+2012,Unknown,70-79,Men,0
+2012,Unknown,70-79,Women,0
+2012,Unknown,80 and over,Men,0
+2012,Unknown,80 and over,Women,0
+2013,Cyclists,Under 15,Men,2
+2013,Cyclists,Under 15,Women,3
+2013,Cyclists,15-19,Men,5
+2013,Cyclists,15-19,Women,3
+2013,Cyclists,20-29,Men,9
+2013,Cyclists,20-29,Women,1
+2013,Cyclists,30-39,Men,3
+2013,Cyclists,30-39,Women,1
+2013,Cyclists,40-49,Men,10
+2013,Cyclists,40-49,Women,3
+2013,Cyclists,50-59,Men,11
+2013,Cyclists,50-59,Women,9
+2013,Cyclists,60-69,Men,15
+2013,Cyclists,60-69,Women,13
+2013,Cyclists,70-79,Men,37
+2013,Cyclists,70-79,Women,16
+2013,Cyclists,80 and over,Men,28
+2013,Cyclists,80 and over,Women,15
+2013,People in cars,Under 15,Men,0
+2013,People in cars,Under 15,Women,0
+2013,People in cars,15-19,Men,18
+2013,People in cars,15-19,Women,3
+2013,People in cars,20-29,Men,56
+2013,People in cars,20-29,Women,5
+2013,People in cars,30-39,Men,15
+2013,People in cars,30-39,Women,6
+2013,People in cars,40-49,Men,19
+2013,People in cars,40-49,Women,7
+2013,People in cars,50-59,Men,14
+2013,People in cars,50-59,Women,3
+2013,People in cars,60-69,Men,7
+2013,People in cars,60-69,Women,4
+2013,People in cars,70-79,Men,9
+2013,People in cars,70-79,Women,8
+2013,People in cars,80 and over,Men,12
+2013,People in cars,80 and over,Women,7
+2013,Pedestrians,Under 15,Men,4
+2013,Pedestrians,Under 15,Women,0
+2013,Pedestrians,15-19,Men,0
+2013,Pedestrians,15-19,Women,1
+2013,Pedestrians,20-29,Men,3
+2013,Pedestrians,20-29,Women,0
+2013,Pedestrians,30-39,Men,4
+2013,Pedestrians,30-39,Women,1
+2013,Pedestrians,40-49,Men,3
+2013,Pedestrians,40-49,Women,0
+2013,Pedestrians,50-59,Men,4
+2013,Pedestrians,50-59,Women,2
+2013,Pedestrians,60-69,Men,3
+2013,Pedestrians,60-69,Women,2
+2013,Pedestrians,70-79,Men,5
+2013,Pedestrians,70-79,Women,9
+2013,Pedestrians,80 and over,Men,7
+2013,Pedestrians,80 and over,Women,8
+2013,Mobility scooter users,Under 15,Men,0
+2013,Mobility scooter users,Under 15,Women,0
+2013,Mobility scooter users,15-19,Men,0
+2013,Mobility scooter users,15-19,Women,0
+2013,Mobility scooter users,20-29,Men,0
+2013,Mobility scooter users,20-29,Women,0
+2013,Mobility scooter users,30-39,Men,0
+2013,Mobility scooter users,30-39,Women,0
+2013,Mobility scooter users,40-49,Men,0
+2013,Mobility scooter users,40-49,Women,0
+2013,Mobility scooter users,50-59,Men,1
+2013,Mobility scooter users,50-59,Women,1
+2013,Mobility scooter users,60-69,Men,2
+2013,Mobility scooter users,60-69,Women,1
+2013,Mobility scooter users,70-79,Men,8
+2013,Mobility scooter users,70-79,Women,0
+2013,Mobility scooter users,80 and over,Men,16
+2013,Mobility scooter users,80 and over,Women,3
+2013,Motorcyclists,Under 15,Men,0
+2013,Motorcyclists,Under 15,Women,0
+2013,Motorcyclists,15-19,Men,2
+2013,Motorcyclists,15-19,Women,0
+2013,Motorcyclists,20-29,Men,11
+2013,Motorcyclists,20-29,Women,0
+2013,Motorcyclists,30-39,Men,4
+2013,Motorcyclists,30-39,Women,0
+2013,Motorcyclists,40-49,Men,4
+2013,Motorcyclists,40-49,Women,0
+2013,Motorcyclists,50-59,Men,7
+2013,Motorcyclists,50-59,Women,0
+2013,Motorcyclists,60-69,Men,1
+2013,Motorcyclists,60-69,Women,0
+2013,Motorcyclists,70-79,Men,0
+2013,Motorcyclists,70-79,Women,0
+2013,Motorcyclists,80 and over,Men,0
+2013,Motorcyclists,80 and over,Women,0
+2013,Moped riders,Under 15,Men,0
+2013,Moped riders,Under 15,Women,0
+2013,Moped riders,15-19,Men,5
+2013,Moped riders,15-19,Women,3
+2013,Moped riders,20-29,Men,8
+2013,Moped riders,20-29,Women,3
+2013,Moped riders,30-39,Men,1
+2013,Moped riders,30-39,Women,2
+2013,Moped riders,40-49,Men,5
+2013,Moped riders,40-49,Women,0
+2013,Moped riders,50-59,Men,6
+2013,Moped riders,50-59,Women,3
+2013,Moped riders,60-69,Men,5
+2013,Moped riders,60-69,Women,1
+2013,Moped riders,70-79,Men,3
+2013,Moped riders,70-79,Women,3
+2013,Moped riders,80 and over,Men,4
+2013,Moped riders,80 and over,Women,1
+2013,People in vans and lorries,Under 15,Men,0
+2013,People in vans and lorries,Under 15,Women,0
+2013,People in vans and lorries,15-19,Men,1
+2013,People in vans and lorries,15-19,Women,0
+2013,People in vans and lorries,20-29,Men,7
+2013,People in vans and lorries,20-29,Women,0
+2013,People in vans and lorries,30-39,Men,1
+2013,People in vans and lorries,30-39,Women,0
+2013,People in vans and lorries,40-49,Men,5
+2013,People in vans and lorries,40-49,Women,0
+2013,People in vans and lorries,50-59,Men,6
+2013,People in vans and lorries,50-59,Women,0
+2013,People in vans and lorries,60-69,Men,1
+2013,People in vans and lorries,60-69,Women,0
+2013,People in vans and lorries,70-79,Men,1
+2013,People in vans and lorries,70-79,Women,0
+2013,People in vans and lorries,80 and over,Men,0
+2013,People in vans and lorries,80 and over,Women,0
+2013,Other,Under 15,Men,0
+2013,Other,Under 15,Women,0
+2013,Other,15-19,Men,0
+2013,Other,15-19,Women,0
+2013,Other,20-29,Men,0
+2013,Other,20-29,Women,0
+2013,Other,30-39,Men,0
+2013,Other,30-39,Women,0
+2013,Other,40-49,Men,0
+2013,Other,40-49,Women,0
+2013,Other,50-59,Men,1
+2013,Other,50-59,Women,0
+2013,Other,60-69,Men,0
+2013,Other,60-69,Women,0
+2013,Other,70-79,Men,0
+2013,Other,70-79,Women,0
+2013,Other,80 and over,Men,0
+2013,Other,80 and over,Women,0
+2013,Unknown,Under 15,Men,0
+2013,Unknown,Under 15,Women,0
+2013,Unknown,15-19,Men,0
+2013,Unknown,15-19,Women,0
+2013,Unknown,20-29,Men,0
+2013,Unknown,20-29,Women,0
+2013,Unknown,30-39,Men,0
+2013,Unknown,30-39,Women,0
+2013,Unknown,40-49,Men,0
+2013,Unknown,40-49,Women,0
+2013,Unknown,50-59,Men,0
+2013,Unknown,50-59,Women,0
+2013,Unknown,60-69,Men,0
+2013,Unknown,60-69,Women,0
+2013,Unknown,70-79,Men,0
+2013,Unknown,70-79,Women,0
+2013,Unknown,80 and over,Men,0
+2013,Unknown,80 and over,Women,0
+2014,Cyclists,Under 15,Men,8
+2014,Cyclists,Under 15,Women,5
+2014,Cyclists,15-19,Men,3
+2014,Cyclists,15-19,Women,5
+2014,Cyclists,20-29,Men,2
+2014,Cyclists,20-29,Women,4
+2014,Cyclists,30-39,Men,4
+2014,Cyclists,30-39,Women,1
+2014,Cyclists,40-49,Men,14
+2014,Cyclists,40-49,Women,2
+2014,Cyclists,50-59,Men,10
+2014,Cyclists,50-59,Women,6
+2014,Cyclists,60-69,Men,20
+2014,Cyclists,60-69,Women,7
+2014,Cyclists,70-79,Men,34
+2014,Cyclists,70-79,Women,22
+2014,Cyclists,80 and over,Men,28
+2014,Cyclists,80 and over,Women,10
+2014,People in cars,Under 15,Men,3
+2014,People in cars,Under 15,Women,0
+2014,People in cars,15-19,Men,15
+2014,People in cars,15-19,Women,3
+2014,People in cars,20-29,Men,32
+2014,People in cars,20-29,Women,10
+2014,People in cars,30-39,Men,15
+2014,People in cars,30-39,Women,8
+2014,People in cars,40-49,Men,7
+2014,People in cars,40-49,Women,5
+2014,People in cars,50-59,Men,14
+2014,People in cars,50-59,Women,5
+2014,People in cars,60-69,Men,12
+2014,People in cars,60-69,Women,3
+2014,People in cars,70-79,Men,15
+2014,People in cars,70-79,Women,16
+2014,People in cars,80 and over,Men,11
+2014,People in cars,80 and over,Women,13
+2014,Pedestrians,Under 15,Men,2
+2014,Pedestrians,Under 15,Women,1
+2014,Pedestrians,15-19,Men,3
+2014,Pedestrians,15-19,Women,0
+2014,Pedestrians,20-29,Men,5
+2014,Pedestrians,20-29,Women,3
+2014,Pedestrians,30-39,Men,1
+2014,Pedestrians,30-39,Women,0
+2014,Pedestrians,40-49,Men,5
+2014,Pedestrians,40-49,Women,1
+2014,Pedestrians,50-59,Men,4
+2014,Pedestrians,50-59,Women,0
+2014,Pedestrians,60-69,Men,2
+2014,Pedestrians,60-69,Women,2
+2014,Pedestrians,70-79,Men,4
+2014,Pedestrians,70-79,Women,1
+2014,Pedestrians,80 and over,Men,8
+2014,Pedestrians,80 and over,Women,7
+2014,Mobility scooter users,Under 15,Men,0
+2014,Mobility scooter users,Under 15,Women,0
+2014,Mobility scooter users,15-19,Men,0
+2014,Mobility scooter users,15-19,Women,0
+2014,Mobility scooter users,20-29,Men,0
+2014,Mobility scooter users,20-29,Women,0
+2014,Mobility scooter users,30-39,Men,0
+2014,Mobility scooter users,30-39,Women,0
+2014,Mobility scooter users,40-49,Men,0
+2014,Mobility scooter users,40-49,Women,0
+2014,Mobility scooter users,50-59,Men,0
+2014,Mobility scooter users,50-59,Women,0
+2014,Mobility scooter users,60-69,Men,1
+2014,Mobility scooter users,60-69,Women,1
+2014,Mobility scooter users,70-79,Men,6
+2014,Mobility scooter users,70-79,Women,0
+2014,Mobility scooter users,80 and over,Men,14
+2014,Mobility scooter users,80 and over,Women,5
+2014,Motorcyclists,Under 15,Men,0
+2014,Motorcyclists,Under 15,Women,0
+2014,Motorcyclists,15-19,Men,0
+2014,Motorcyclists,15-19,Women,1
+2014,Motorcyclists,20-29,Men,17
+2014,Motorcyclists,20-29,Women,1
+2014,Motorcyclists,30-39,Men,9
+2014,Motorcyclists,30-39,Women,0
+2014,Motorcyclists,40-49,Men,14
+2014,Motorcyclists,40-49,Women,0
+2014,Motorcyclists,50-59,Men,8
+2014,Motorcyclists,50-59,Women,0
+2014,Motorcyclists,60-69,Men,3
+2014,Motorcyclists,60-69,Women,0
+2014,Motorcyclists,70-79,Men,2
+2014,Motorcyclists,70-79,Women,0
+2014,Motorcyclists,80 and over,Men,0
+2014,Motorcyclists,80 and over,Women,0
+2014,Moped riders,Under 15,Men,0
+2014,Moped riders,Under 15,Women,0
+2014,Moped riders,15-19,Men,8
+2014,Moped riders,15-19,Women,2
+2014,Moped riders,20-29,Men,4
+2014,Moped riders,20-29,Women,1
+2014,Moped riders,30-39,Men,2
+2014,Moped riders,30-39,Women,0
+2014,Moped riders,40-49,Men,5
+2014,Moped riders,40-49,Women,2
+2014,Moped riders,50-59,Men,5
+2014,Moped riders,50-59,Women,1
+2014,Moped riders,60-69,Men,6
+2014,Moped riders,60-69,Women,0
+2014,Moped riders,70-79,Men,3
+2014,Moped riders,70-79,Women,3
+2014,Moped riders,80 and over,Men,4
+2014,Moped riders,80 and over,Women,1
+2014,People in vans and lorries,Under 15,Men,0
+2014,People in vans and lorries,Under 15,Women,0
+2014,People in vans and lorries,15-19,Men,0
+2014,People in vans and lorries,15-19,Women,0
+2014,People in vans and lorries,20-29,Men,4
+2014,People in vans and lorries,20-29,Women,0
+2014,People in vans and lorries,30-39,Men,2
+2014,People in vans and lorries,30-39,Women,0
+2014,People in vans and lorries,40-49,Men,2
+2014,People in vans and lorries,40-49,Women,1
+2014,People in vans and lorries,50-59,Men,3
+2014,People in vans and lorries,50-59,Women,0
+2014,People in vans and lorries,60-69,Men,2
+2014,People in vans and lorries,60-69,Women,0
+2014,People in vans and lorries,70-79,Men,0
+2014,People in vans and lorries,70-79,Women,0
+2014,People in vans and lorries,80 and over,Men,1
+2014,People in vans and lorries,80 and over,Women,0
+2014,Other,Under 15,Men,0
+2014,Other,Under 15,Women,0
+2014,Other,15-19,Men,1
+2014,Other,15-19,Women,0
+2014,Other,20-29,Men,0
+2014,Other,20-29,Women,0
+2014,Other,30-39,Men,0
+2014,Other,30-39,Women,0
+2014,Other,40-49,Men,0
+2014,Other,40-49,Women,0
+2014,Other,50-59,Men,1
+2014,Other,50-59,Women,0
+2014,Other,60-69,Men,0
+2014,Other,60-69,Women,0
+2014,Other,70-79,Men,0
+2014,Other,70-79,Women,0
+2014,Other,80 and over,Men,1
+2014,Other,80 and over,Women,0
+2014,Unknown,Under 15,Men,0
+2014,Unknown,Under 15,Women,0
+2014,Unknown,15-19,Men,2
+2014,Unknown,15-19,Women,0
+2014,Unknown,20-29,Men,0
+2014,Unknown,20-29,Women,0
+2014,Unknown,30-39,Men,0
+2014,Unknown,30-39,Women,0
+2014,Unknown,40-49,Men,0
+2014,Unknown,40-49,Women,0
+2014,Unknown,50-59,Men,0
+2014,Unknown,50-59,Women,0
+2014,Unknown,60-69,Men,0
+2014,Unknown,60-69,Women,0
+2014,Unknown,70-79,Men,0
+2014,Unknown,70-79,Women,0
+2014,Unknown,80 and over,Men,0
+2014,Unknown,80 and over,Women,0
+2015,Cyclists,Under 15,Men,7
+2015,Cyclists,Under 15,Women,2
+2015,Cyclists,15-19,Men,2
+2015,Cyclists,15-19,Women,6
+2015,Cyclists,20-29,Men,5
+2015,Cyclists,20-29,Women,3
+2015,Cyclists,30-39,Men,4
+2015,Cyclists,30-39,Women,0
+2015,Cyclists,40-49,Men,5
+2015,Cyclists,40-49,Women,3
+2015,Cyclists,50-59,Men,8
+2015,Cyclists,50-59,Women,5
+2015,Cyclists,60-69,Men,18
+2015,Cyclists,60-69,Women,18
+2015,Cyclists,70-79,Men,27
+2015,Cyclists,70-79,Women,21
+2015,Cyclists,80 and over,Men,39
+2015,Cyclists,80 and over,Women,12
+2015,People in cars,Under 15,Men,2
+2015,People in cars,Under 15,Women,2
+2015,People in cars,15-19,Men,18
+2015,People in cars,15-19,Women,4
+2015,People in cars,20-29,Men,38
+2015,People in cars,20-29,Women,9
+2015,People in cars,30-39,Men,25
+2015,People in cars,30-39,Women,5
+2015,People in cars,40-49,Men,17
+2015,People in cars,40-49,Women,5
+2015,People in cars,50-59,Men,16
+2015,People in cars,50-59,Women,7
+2015,People in cars,60-69,Men,18
+2015,People in cars,60-69,Women,5
+2015,People in cars,70-79,Men,13
+2015,People in cars,70-79,Women,9
+2015,People in cars,80 and over,Men,20
+2015,People in cars,80 and over,Women,11
+2015,Pedestrians,Under 15,Men,3
+2015,Pedestrians,Under 15,Women,0
+2015,Pedestrians,15-19,Men,1
+2015,Pedestrians,15-19,Women,0
+2015,Pedestrians,20-29,Men,3
+2015,Pedestrians,20-29,Women,3
+2015,Pedestrians,30-39,Men,4
+2015,Pedestrians,30-39,Women,1
+2015,Pedestrians,40-49,Men,3
+2015,Pedestrians,40-49,Women,1
+2015,Pedestrians,50-59,Men,10
+2015,Pedestrians,50-59,Women,4
+2015,Pedestrians,60-69,Men,4
+2015,Pedestrians,60-69,Women,2
+2015,Pedestrians,70-79,Men,2
+2015,Pedestrians,70-79,Women,6
+2015,Pedestrians,80 and over,Men,6
+2015,Pedestrians,80 and over,Women,4
+2015,Mobility scooter users,Under 15,Men,0
+2015,Mobility scooter users,Under 15,Women,0
+2015,Mobility scooter users,15-19,Men,0
+2015,Mobility scooter users,15-19,Women,0
+2015,Mobility scooter users,20-29,Men,0
+2015,Mobility scooter users,20-29,Women,0
+2015,Mobility scooter users,30-39,Men,0
+2015,Mobility scooter users,30-39,Women,0
+2015,Mobility scooter users,40-49,Men,1
+2015,Mobility scooter users,40-49,Women,0
+2015,Mobility scooter users,50-59,Men,3
+2015,Mobility scooter users,50-59,Women,0
+2015,Mobility scooter users,60-69,Men,3
+2015,Mobility scooter users,60-69,Women,1
+2015,Mobility scooter users,70-79,Men,9
+2015,Mobility scooter users,70-79,Women,2
+2015,Mobility scooter users,80 and over,Men,20
+2015,Mobility scooter users,80 and over,Women,2
+2015,Motorcyclists,Under 15,Men,0
+2015,Motorcyclists,Under 15,Women,0
+2015,Motorcyclists,15-19,Men,3
+2015,Motorcyclists,15-19,Women,0
+2015,Motorcyclists,20-29,Men,13
+2015,Motorcyclists,20-29,Women,0
+2015,Motorcyclists,30-39,Men,7
+2015,Motorcyclists,30-39,Women,1
+2015,Motorcyclists,40-49,Men,14
+2015,Motorcyclists,40-49,Women,0
+2015,Motorcyclists,50-59,Men,5
+2015,Motorcyclists,50-59,Women,0
+2015,Motorcyclists,60-69,Men,4
+2015,Motorcyclists,60-69,Women,0
+2015,Motorcyclists,70-79,Men,0
+2015,Motorcyclists,70-79,Women,0
+2015,Motorcyclists,80 and over,Men,0
+2015,Motorcyclists,80 and over,Women,0
+2015,Moped riders,Under 15,Men,2
+2015,Moped riders,Under 15,Women,0
+2015,Moped riders,15-19,Men,4
+2015,Moped riders,15-19,Women,2
+2015,Moped riders,20-29,Men,8
+2015,Moped riders,20-29,Women,0
+2015,Moped riders,30-39,Men,4
+2015,Moped riders,30-39,Women,1
+2015,Moped riders,40-49,Men,4
+2015,Moped riders,40-49,Women,0
+2015,Moped riders,50-59,Men,3
+2015,Moped riders,50-59,Women,4
+2015,Moped riders,60-69,Men,4
+2015,Moped riders,60-69,Women,1
+2015,Moped riders,70-79,Men,3
+2015,Moped riders,70-79,Women,0
+2015,Moped riders,80 and over,Men,4
+2015,Moped riders,80 and over,Women,1
+2015,People in vans and lorries,Under 15,Men,0
+2015,People in vans and lorries,Under 15,Women,0
+2015,People in vans and lorries,15-19,Men,3
+2015,People in vans and lorries,15-19,Women,0
+2015,People in vans and lorries,20-29,Men,4
+2015,People in vans and lorries,20-29,Women,0
+2015,People in vans and lorries,30-39,Men,2
+2015,People in vans and lorries,30-39,Women,0
+2015,People in vans and lorries,40-49,Men,2
+2015,People in vans and lorries,40-49,Women,0
+2015,People in vans and lorries,50-59,Men,8
+2015,People in vans and lorries,50-59,Women,0
+2015,People in vans and lorries,60-69,Men,0
+2015,People in vans and lorries,60-69,Women,0
+2015,People in vans and lorries,70-79,Men,0
+2015,People in vans and lorries,70-79,Women,0
+2015,People in vans and lorries,80 and over,Men,0
+2015,People in vans and lorries,80 and over,Women,0
+2015,Other,Under 15,Men,0
+2015,Other,Under 15,Women,0
+2015,Other,15-19,Men,1
+2015,Other,15-19,Women,0
+2015,Other,20-29,Men,0
+2015,Other,20-29,Women,0
+2015,Other,30-39,Men,0
+2015,Other,30-39,Women,0
+2015,Other,40-49,Men,0
+2015,Other,40-49,Women,0
+2015,Other,50-59,Men,0
+2015,Other,50-59,Women,0
+2015,Other,60-69,Men,0
+2015,Other,60-69,Women,0
+2015,Other,70-79,Men,1
+2015,Other,70-79,Women,0
+2015,Other,80 and over,Men,0
+2015,Other,80 and over,Women,0
+2015,Unknown,Under 15,Men,0
+2015,Unknown,Under 15,Women,0
+2015,Unknown,15-19,Men,0
+2015,Unknown,15-19,Women,0
+2015,Unknown,20-29,Men,1
+2015,Unknown,20-29,Women,0
+2015,Unknown,30-39,Men,0
+2015,Unknown,30-39,Women,0
+2015,Unknown,40-49,Men,0
+2015,Unknown,40-49,Women,0
+2015,Unknown,50-59,Men,0
+2015,Unknown,50-59,Women,0
+2015,Unknown,60-69,Men,0
+2015,Unknown,60-69,Women,0
+2015,Unknown,70-79,Men,0
+2015,Unknown,70-79,Women,0
+2015,Unknown,80 and over,Men,0
+2015,Unknown,80 and over,Women,0
+2016,Cyclists,Under 15,Men,2
+2016,Cyclists,Under 15,Women,4
+2016,Cyclists,15-19,Men,4
+2016,Cyclists,15-19,Women,1
+2016,Cyclists,20-29,Men,4
+2016,Cyclists,20-29,Women,6
+2016,Cyclists,30-39,Men,3
+2016,Cyclists,30-39,Women,0
+2016,Cyclists,40-49,Men,12
+2016,Cyclists,40-49,Women,1
+2016,Cyclists,50-59,Men,8
+2016,Cyclists,50-59,Women,9
+2016,Cyclists,60-69,Men,18
+2016,Cyclists,60-69,Women,9
+2016,Cyclists,70-79,Men,30
+2016,Cyclists,70-79,Women,17
+2016,Cyclists,80 and over,Men,44
+2016,Cyclists,80 and over,Women,17
+2016,People in cars,Under 15,Men,3
+2016,People in cars,Under 15,Women,1
+2016,People in cars,15-19,Men,11
+2016,People in cars,15-19,Women,4
+2016,People in cars,20-29,Men,44
+2016,People in cars,20-29,Women,12
+2016,People in cars,30-39,Men,15
+2016,People in cars,30-39,Women,9
+2016,People in cars,40-49,Men,15
+2016,People in cars,40-49,Women,7
+2016,People in cars,50-59,Men,24
+2016,People in cars,50-59,Women,8
+2016,People in cars,60-69,Men,18
+2016,People in cars,60-69,Women,10
+2016,People in cars,70-79,Men,17
+2016,People in cars,70-79,Women,6
+2016,People in cars,80 and over,Men,20
+2016,People in cars,80 and over,Women,7
+2016,Pedestrians,Under 15,Men,1
+2016,Pedestrians,Under 15,Women,1
+2016,Pedestrians,15-19,Men,4
+2016,Pedestrians,15-19,Women,0
+2016,Pedestrians,20-29,Men,3
+2016,Pedestrians,20-29,Women,0
+2016,Pedestrians,30-39,Men,3
+2016,Pedestrians,30-39,Women,0
+2016,Pedestrians,40-49,Men,3
+2016,Pedestrians,40-49,Women,0
+2016,Pedestrians,50-59,Men,0
+2016,Pedestrians,50-59,Women,5
+2016,Pedestrians,60-69,Men,2
+2016,Pedestrians,60-69,Women,1
+2016,Pedestrians,70-79,Men,4
+2016,Pedestrians,70-79,Women,6
+2016,Pedestrians,80 and over,Men,7
+2016,Pedestrians,80 and over,Women,11
+2016,Mobility scooter users,Under 15,Men,0
+2016,Mobility scooter users,Under 15,Women,0
+2016,Mobility scooter users,15-19,Men,0
+2016,Mobility scooter users,15-19,Women,0
+2016,Mobility scooter users,20-29,Men,0
+2016,Mobility scooter users,20-29,Women,0
+2016,Mobility scooter users,30-39,Men,0
+2016,Mobility scooter users,30-39,Women,0
+2016,Mobility scooter users,40-49,Men,0
+2016,Mobility scooter users,40-49,Women,1
+2016,Mobility scooter users,50-59,Men,0
+2016,Mobility scooter users,50-59,Women,1
+2016,Mobility scooter users,60-69,Men,5
+2016,Mobility scooter users,60-69,Women,2
+2016,Mobility scooter users,70-79,Men,3
+2016,Mobility scooter users,70-79,Women,3
+2016,Mobility scooter users,80 and over,Men,22
+2016,Mobility scooter users,80 and over,Women,1
+2016,Motorcyclists,Under 15,Men,0
+2016,Motorcyclists,Under 15,Women,0
+2016,Motorcyclists,15-19,Men,1
+2016,Motorcyclists,15-19,Women,0
+2016,Motorcyclists,20-29,Men,14
+2016,Motorcyclists,20-29,Women,1
+2016,Motorcyclists,30-39,Men,8
+2016,Motorcyclists,30-39,Women,0
+2016,Motorcyclists,40-49,Men,8
+2016,Motorcyclists,40-49,Women,0
+2016,Motorcyclists,50-59,Men,8
+2016,Motorcyclists,50-59,Women,0
+2016,Motorcyclists,60-69,Men,5
+2016,Motorcyclists,60-69,Women,0
+2016,Motorcyclists,70-79,Men,0
+2016,Motorcyclists,70-79,Women,0
+2016,Motorcyclists,80 and over,Men,0
+2016,Motorcyclists,80 and over,Women,0
+2016,Moped riders,Under 15,Men,0
+2016,Moped riders,Under 15,Women,0
+2016,Moped riders,15-19,Men,6
+2016,Moped riders,15-19,Women,0
+2016,Moped riders,20-29,Men,4
+2016,Moped riders,20-29,Women,3
+2016,Moped riders,30-39,Men,4
+2016,Moped riders,30-39,Women,0
+2016,Moped riders,40-49,Men,3
+2016,Moped riders,40-49,Women,1
+2016,Moped riders,50-59,Men,9
+2016,Moped riders,50-59,Women,1
+2016,Moped riders,60-69,Men,1
+2016,Moped riders,60-69,Women,1
+2016,Moped riders,70-79,Men,5
+2016,Moped riders,70-79,Women,1
+2016,Moped riders,80 and over,Men,4
+2016,Moped riders,80 and over,Women,1
+2016,People in vans and lorries,Under 15,Men,0
+2016,People in vans and lorries,Under 15,Women,0
+2016,People in vans and lorries,15-19,Men,0
+2016,People in vans and lorries,15-19,Women,0
+2016,People in vans and lorries,20-29,Men,7
+2016,People in vans and lorries,20-29,Women,0
+2016,People in vans and lorries,30-39,Men,6
+2016,People in vans and lorries,30-39,Women,0
+2016,People in vans and lorries,40-49,Men,4
+2016,People in vans and lorries,40-49,Women,0
+2016,People in vans and lorries,50-59,Men,6
+2016,People in vans and lorries,50-59,Women,1
+2016,People in vans and lorries,60-69,Men,3
+2016,People in vans and lorries,60-69,Women,0
+2016,People in vans and lorries,70-79,Men,0
+2016,People in vans and lorries,70-79,Women,1
+2016,People in vans and lorries,80 and over,Men,1
+2016,People in vans and lorries,80 and over,Women,0
+2016,Other,Under 15,Men,0
+2016,Other,Under 15,Women,0
+2016,Other,15-19,Men,0
+2016,Other,15-19,Women,0
+2016,Other,20-29,Men,1
+2016,Other,20-29,Women,0
+2016,Other,30-39,Men,0
+2016,Other,30-39,Women,0
+2016,Other,40-49,Men,1
+2016,Other,40-49,Women,0
+2016,Other,50-59,Men,0
+2016,Other,50-59,Women,0
+2016,Other,60-69,Men,0
+2016,Other,60-69,Women,0
+2016,Other,70-79,Men,0
+2016,Other,70-79,Women,0
+2016,Other,80 and over,Men,0
+2016,Other,80 and over,Women,0
+2016,Unknown,Under 15,Men,0
+2016,Unknown,Under 15,Women,0
+2016,Unknown,15-19,Men,0
+2016,Unknown,15-19,Women,0
+2016,Unknown,20-29,Men,0
+2016,Unknown,20-29,Women,0
+2016,Unknown,30-39,Men,0
+2016,Unknown,30-39,Women,0
+2016,Unknown,40-49,Men,0
+2016,Unknown,40-49,Women,0
+2016,Unknown,50-59,Men,0
+2016,Unknown,50-59,Women,0
+2016,Unknown,60-69,Men,0
+2016,Unknown,60-69,Women,0
+2016,Unknown,70-79,Men,0
+2016,Unknown,70-79,Women,0
+2016,Unknown,80 and over,Men,0
+2016,Unknown,80 and over,Women,0
+2017,Cyclists,Under 15,Men,2
+2017,Cyclists,Under 15,Women,2
+2017,Cyclists,15-19,Men,4
+2017,Cyclists,15-19,Women,0
+2017,Cyclists,20-29,Men,4
+2017,Cyclists,20-29,Women,3
+2017,Cyclists,30-39,Men,9
+2017,Cyclists,30-39,Women,2
+2017,Cyclists,40-49,Men,9
+2017,Cyclists,40-49,Women,7
+2017,Cyclists,50-59,Men,11
+2017,Cyclists,50-59,Women,4
+2017,Cyclists,60-69,Men,24
+2017,Cyclists,60-69,Women,10
+2017,Cyclists,70-79,Men,38
+2017,Cyclists,70-79,Women,14
+2017,Cyclists,80 and over,Men,47
+2017,Cyclists,80 and over,Women,16
+2017,People in cars,Under 15,Men,2
+2017,People in cars,Under 15,Women,2
+2017,People in cars,15-19,Men,9
+2017,People in cars,15-19,Women,4
+2017,People in cars,20-29,Men,41
+2017,People in cars,20-29,Women,7
+2017,People in cars,30-39,Men,18
+2017,People in cars,30-39,Women,11
+2017,People in cars,40-49,Men,15
+2017,People in cars,40-49,Women,8
+2017,People in cars,50-59,Men,23
+2017,People in cars,50-59,Women,9
+2017,People in cars,60-69,Men,13
+2017,People in cars,60-69,Women,4
+2017,People in cars,70-79,Men,11
+2017,People in cars,70-79,Women,4
+2017,People in cars,80 and over,Men,10
+2017,People in cars,80 and over,Women,10
+2017,Pedestrians,Under 15,Men,2
+2017,Pedestrians,Under 15,Women,5
+2017,Pedestrians,15-19,Men,0
+2017,Pedestrians,15-19,Women,3
+2017,Pedestrians,20-29,Men,2
+2017,Pedestrians,20-29,Women,5
+2017,Pedestrians,30-39,Men,5
+2017,Pedestrians,30-39,Women,0
+2017,Pedestrians,40-49,Men,4
+2017,Pedestrians,40-49,Women,0
+2017,Pedestrians,50-59,Men,2
+2017,Pedestrians,50-59,Women,2
+2017,Pedestrians,60-69,Men,2
+2017,Pedestrians,60-69,Women,3
+2017,Pedestrians,70-79,Men,7
+2017,Pedestrians,70-79,Women,2
+2017,Pedestrians,80 and over,Men,5
+2017,Pedestrians,80 and over,Women,9
+2017,Mobility scooter users,Under 15,Men,0
+2017,Mobility scooter users,Under 15,Women,0
+2017,Mobility scooter users,15-19,Men,0
+2017,Mobility scooter users,15-19,Women,0
+2017,Mobility scooter users,20-29,Men,0
+2017,Mobility scooter users,20-29,Women,0
+2017,Mobility scooter users,30-39,Men,0
+2017,Mobility scooter users,30-39,Women,0
+2017,Mobility scooter users,40-49,Men,1
+2017,Mobility scooter users,40-49,Women,0
+2017,Mobility scooter users,50-59,Men,0
+2017,Mobility scooter users,50-59,Women,0
+2017,Mobility scooter users,60-69,Men,0
+2017,Mobility scooter users,60-69,Women,0
+2017,Mobility scooter users,70-79,Men,5
+2017,Mobility scooter users,70-79,Women,2
+2017,Mobility scooter users,80 and over,Men,13
+2017,Mobility scooter users,80 and over,Women,4
+2017,Motorcyclists,Under 15,Men,0
+2017,Motorcyclists,Under 15,Women,0
+2017,Motorcyclists,15-19,Men,0
+2017,Motorcyclists,15-19,Women,0
+2017,Motorcyclists,20-29,Men,9
+2017,Motorcyclists,20-29,Women,0
+2017,Motorcyclists,30-39,Men,12
+2017,Motorcyclists,30-39,Women,0
+2017,Motorcyclists,40-49,Men,11
+2017,Motorcyclists,40-49,Women,1
+2017,Motorcyclists,50-59,Men,7
+2017,Motorcyclists,50-59,Women,0
+2017,Motorcyclists,60-69,Men,9
+2017,Motorcyclists,60-69,Women,0
+2017,Motorcyclists,70-79,Men,2
+2017,Motorcyclists,70-79,Women,0
+2017,Motorcyclists,80 and over,Men,0
+2017,Motorcyclists,80 and over,Women,0
+2017,Moped riders,Under 15,Men,0
+2017,Moped riders,Under 15,Women,1
+2017,Moped riders,15-19,Men,12
+2017,Moped riders,15-19,Women,0
+2017,Moped riders,20-29,Men,2
+2017,Moped riders,20-29,Women,0
+2017,Moped riders,30-39,Men,1
+2017,Moped riders,30-39,Women,0
+2017,Moped riders,40-49,Men,4
+2017,Moped riders,40-49,Women,2
+2017,Moped riders,50-59,Men,2
+2017,Moped riders,50-59,Women,0
+2017,Moped riders,60-69,Men,7
+2017,Moped riders,60-69,Women,1
+2017,Moped riders,70-79,Men,5
+2017,Moped riders,70-79,Women,1
+2017,Moped riders,80 and over,Men,8
+2017,Moped riders,80 and over,Women,0
+2017,People in vans and lorries,Under 15,Men,0
+2017,People in vans and lorries,Under 15,Women,0
+2017,People in vans and lorries,15-19,Men,1
+2017,People in vans and lorries,15-19,Women,0
+2017,People in vans and lorries,20-29,Men,6
+2017,People in vans and lorries,20-29,Women,1
+2017,People in vans and lorries,30-39,Men,9
+2017,People in vans and lorries,30-39,Women,0
+2017,People in vans and lorries,40-49,Men,3
+2017,People in vans and lorries,40-49,Women,0
+2017,People in vans and lorries,50-59,Men,2
+2017,People in vans and lorries,50-59,Women,1
+2017,People in vans and lorries,60-69,Men,1
+2017,People in vans and lorries,60-69,Women,0
+2017,People in vans and lorries,70-79,Men,1
+2017,People in vans and lorries,70-79,Women,0
+2017,People in vans and lorries,80 and over,Men,0
+2017,People in vans and lorries,80 and over,Women,0
+2017,Other,Under 15,Men,0
+2017,Other,Under 15,Women,0
+2017,Other,15-19,Men,0
+2017,Other,15-19,Women,0
+2017,Other,20-29,Men,0
+2017,Other,20-29,Women,0
+2017,Other,30-39,Men,0
+2017,Other,30-39,Women,0
+2017,Other,40-49,Men,0
+2017,Other,40-49,Women,0
+2017,Other,50-59,Men,1
+2017,Other,50-59,Women,0
+2017,Other,60-69,Men,0
+2017,Other,60-69,Women,0
+2017,Other,70-79,Men,0
+2017,Other,70-79,Women,0
+2017,Other,80 and over,Men,0
+2017,Other,80 and over,Women,0
+2017,Unknown,Under 15,Men,0
+2017,Unknown,Under 15,Women,0
+2017,Unknown,15-19,Men,0
+2017,Unknown,15-19,Women,0
+2017,Unknown,20-29,Men,0
+2017,Unknown,20-29,Women,0
+2017,Unknown,30-39,Men,0
+2017,Unknown,30-39,Women,0
+2017,Unknown,40-49,Men,0
+2017,Unknown,40-49,Women,0
+2017,Unknown,50-59,Men,0
+2017,Unknown,50-59,Women,0
+2017,Unknown,60-69,Men,0
+2017,Unknown,60-69,Women,0
+2017,Unknown,70-79,Men,0
+2017,Unknown,70-79,Women,0
+2017,Unknown,80 and over,Men,0
+2017,Unknown,80 and over,Women,0
+2018,Cyclists,Under 15,Men,5
+2018,Cyclists,Under 15,Women,5
+2018,Cyclists,15-19,Men,3
+2018,Cyclists,15-19,Women,2
+2018,Cyclists,20-29,Men,7
+2018,Cyclists,20-29,Women,1
+2018,Cyclists,30-39,Men,8
+2018,Cyclists,30-39,Women,1
+2018,Cyclists,40-49,Men,7
+2018,Cyclists,40-49,Women,5
+2018,Cyclists,50-59,Men,20
+2018,Cyclists,50-59,Women,14
+2018,Cyclists,60-69,Men,24
+2018,Cyclists,60-69,Women,8
+2018,Cyclists,70-79,Men,36
+2018,Cyclists,70-79,Women,16
+2018,Cyclists,80 and over,Men,47
+2018,Cyclists,80 and over,Women,19
+2018,People in cars,Under 15,Men,3
+2018,People in cars,Under 15,Women,1
+2018,People in cars,15-19,Men,17
+2018,People in cars,15-19,Women,5
+2018,People in cars,20-29,Men,49
+2018,People in cars,20-29,Women,8
+2018,People in cars,30-39,Men,18
+2018,People in cars,30-39,Women,5
+2018,People in cars,40-49,Men,21
+2018,People in cars,40-49,Women,8
+2018,People in cars,50-59,Men,9
+2018,People in cars,50-59,Women,2
+2018,People in cars,60-69,Men,14
+2018,People in cars,60-69,Women,7
+2018,People in cars,70-79,Men,21
+2018,People in cars,70-79,Women,17
+2018,People in cars,80 and over,Men,11
+2018,People in cars,80 and over,Women,17
+2018,Pedestrians,Under 15,Men,0
+2018,Pedestrians,Under 15,Women,1
+2018,Pedestrians,15-19,Men,2
+2018,Pedestrians,15-19,Women,0
+2018,Pedestrians,20-29,Men,2
+2018,Pedestrians,20-29,Women,1
+2018,Pedestrians,30-39,Men,4
+2018,Pedestrians,30-39,Women,0
+2018,Pedestrians,40-49,Men,2
+2018,Pedestrians,40-49,Women,1
+2018,Pedestrians,50-59,Men,3
+2018,Pedestrians,50-59,Women,1
+2018,Pedestrians,60-69,Men,1
+2018,Pedestrians,60-69,Women,4
+2018,Pedestrians,70-79,Men,9
+2018,Pedestrians,70-79,Women,7
+2018,Pedestrians,80 and over,Men,8
+2018,Pedestrians,80 and over,Women,8
+2018,Mobility scooter users,Under 15,Men,0
+2018,Mobility scooter users,Under 15,Women,0
+2018,Mobility scooter users,15-19,Men,0
+2018,Mobility scooter users,15-19,Women,0
+2018,Mobility scooter users,20-29,Men,0
+2018,Mobility scooter users,20-29,Women,0
+2018,Mobility scooter users,30-39,Men,0
+2018,Mobility scooter users,30-39,Women,0
+2018,Mobility scooter users,40-49,Men,0
+2018,Mobility scooter users,40-49,Women,0
+2018,Mobility scooter users,50-59,Men,0
+2018,Mobility scooter users,50-59,Women,1
+2018,Mobility scooter users,60-69,Men,1
+2018,Mobility scooter users,60-69,Women,2
+2018,Mobility scooter users,70-79,Men,9
+2018,Mobility scooter users,70-79,Women,1
+2018,Mobility scooter users,80 and over,Men,23
+2018,Mobility scooter users,80 and over,Women,7
+2018,Motorcyclists,Under 15,Men,0
+2018,Motorcyclists,Under 15,Women,0
+2018,Motorcyclists,15-19,Men,1
+2018,Motorcyclists,15-19,Women,0
+2018,Motorcyclists,20-29,Men,10
+2018,Motorcyclists,20-29,Women,0
+2018,Motorcyclists,30-39,Men,13
+2018,Motorcyclists,30-39,Women,1
+2018,Motorcyclists,40-49,Men,6
+2018,Motorcyclists,40-49,Women,2
+2018,Motorcyclists,50-59,Men,3
+2018,Motorcyclists,50-59,Women,0
+2018,Motorcyclists,60-69,Men,4
+2018,Motorcyclists,60-69,Women,0
+2018,Motorcyclists,70-79,Men,2
+2018,Motorcyclists,70-79,Women,0
+2018,Motorcyclists,80 and over,Men,0
+2018,Motorcyclists,80 and over,Women,0
+2018,Moped riders,Under 15,Men,0
+2018,Moped riders,Under 15,Women,0
+2018,Moped riders,15-19,Men,5
+2018,Moped riders,15-19,Women,1
+2018,Moped riders,20-29,Men,0
+2018,Moped riders,20-29,Women,1
+2018,Moped riders,30-39,Men,2
+2018,Moped riders,30-39,Women,0
+2018,Moped riders,40-49,Men,3
+2018,Moped riders,40-49,Women,1
+2018,Moped riders,50-59,Men,6
+2018,Moped riders,50-59,Women,2
+2018,Moped riders,60-69,Men,5
+2018,Moped riders,60-69,Women,2
+2018,Moped riders,70-79,Men,5
+2018,Moped riders,70-79,Women,3
+2018,Moped riders,80 and over,Men,3
+2018,Moped riders,80 and over,Women,0
+2018,People in vans and lorries,Under 15,Men,0
+2018,People in vans and lorries,Under 15,Women,0
+2018,People in vans and lorries,15-19,Men,0
+2018,People in vans and lorries,15-19,Women,0
+2018,People in vans and lorries,20-29,Men,6
+2018,People in vans and lorries,20-29,Women,1
+2018,People in vans and lorries,30-39,Men,6
+2018,People in vans and lorries,30-39,Women,0
+2018,People in vans and lorries,40-49,Men,2
+2018,People in vans and lorries,40-49,Women,0
+2018,People in vans and lorries,50-59,Men,5
+2018,People in vans and lorries,50-59,Women,0
+2018,People in vans and lorries,60-69,Men,2
+2018,People in vans and lorries,60-69,Women,1
+2018,People in vans and lorries,70-79,Men,3
+2018,People in vans and lorries,70-79,Women,0
+2018,People in vans and lorries,80 and over,Men,0
+2018,People in vans and lorries,80 and over,Women,0
+2018,Other,Under 15,Men,1
+2018,Other,Under 15,Women,3
+2018,Other,15-19,Men,0
+2018,Other,15-19,Women,0
+2018,Other,20-29,Men,1
+2018,Other,20-29,Women,0
+2018,Other,30-39,Men,2
+2018,Other,30-39,Women,0
+2018,Other,40-49,Men,1
+2018,Other,40-49,Women,0
+2018,Other,50-59,Men,1
+2018,Other,50-59,Women,0
+2018,Other,60-69,Men,3
+2018,Other,60-69,Women,0
+2018,Other,70-79,Men,0
+2018,Other,70-79,Women,0
+2018,Other,80 and over,Men,0
+2018,Other,80 and over,Women,0
+2018,Unknown,Under 15,Men,0
+2018,Unknown,Under 15,Women,0
+2018,Unknown,15-19,Men,0
+2018,Unknown,15-19,Women,0
+2018,Unknown,20-29,Men,0
+2018,Unknown,20-29,Women,0
+2018,Unknown,30-39,Men,0
+2018,Unknown,30-39,Women,0
+2018,Unknown,40-49,Men,0
+2018,Unknown,40-49,Women,0
+2018,Unknown,50-59,Men,0
+2018,Unknown,50-59,Women,0
+2018,Unknown,60-69,Men,0
+2018,Unknown,60-69,Women,0
+2018,Unknown,70-79,Men,0
+2018,Unknown,70-79,Women,0
+2018,Unknown,80 and over,Men,0
+2018,Unknown,80 and over,Women,0
+2019,Cyclists,Under 15,Men,5
+2019,Cyclists,Under 15,Women,2
+2019,Cyclists,15-19,Men,3
+2019,Cyclists,15-19,Women,5
+2019,Cyclists,20-29,Men,5
+2019,Cyclists,20-29,Women,5
+2019,Cyclists,30-39,Men,4
+2019,Cyclists,30-39,Women,4
+2019,Cyclists,40-49,Men,8
+2019,Cyclists,40-49,Women,2
+2019,Cyclists,50-59,Men,12
+2019,Cyclists,50-59,Women,2
+2019,Cyclists,60-69,Men,17
+2019,Cyclists,60-69,Women,10
+2019,Cyclists,70-79,Men,37
+2019,Cyclists,70-79,Women,28
+2019,Cyclists,80 and over,Men,36
+2019,Cyclists,80 and over,Women,18
+2019,People in cars,Under 15,Men,3
+2019,People in cars,Under 15,Women,0
+2019,People in cars,15-19,Men,18
+2019,People in cars,15-19,Women,4
+2019,People in cars,20-29,Men,47
+2019,People in cars,20-29,Women,11
+2019,People in cars,30-39,Men,30
+2019,People in cars,30-39,Women,5
+2019,People in cars,40-49,Men,15
+2019,People in cars,40-49,Women,8
+2019,People in cars,50-59,Men,11
+2019,People in cars,50-59,Women,12
+2019,People in cars,60-69,Men,10
+2019,People in cars,60-69,Women,13
+2019,People in cars,70-79,Men,14
+2019,People in cars,70-79,Women,14
+2019,People in cars,80 and over,Men,11
+2019,People in cars,80 and over,Women,11
+2019,Pedestrians,Under 15,Men,1
+2019,Pedestrians,Under 15,Women,0
+2019,Pedestrians,15-19,Men,0
+2019,Pedestrians,15-19,Women,1
+2019,Pedestrians,20-29,Men,4
+2019,Pedestrians,20-29,Women,2
+2019,Pedestrians,30-39,Men,1
+2019,Pedestrians,30-39,Women,3
+2019,Pedestrians,40-49,Men,1
+2019,Pedestrians,40-49,Women,0
+2019,Pedestrians,50-59,Men,3
+2019,Pedestrians,50-59,Women,0
+2019,Pedestrians,60-69,Men,5
+2019,Pedestrians,60-69,Women,2
+2019,Pedestrians,70-79,Men,5
+2019,Pedestrians,70-79,Women,3
+2019,Pedestrians,80 and over,Men,11
+2019,Pedestrians,80 and over,Women,7
+2019,Mobility scooter users,Under 15,Men,0
+2019,Mobility scooter users,Under 15,Women,0
+2019,Mobility scooter users,15-19,Men,0
+2019,Mobility scooter users,15-19,Women,0
+2019,Mobility scooter users,20-29,Men,0
+2019,Mobility scooter users,20-29,Women,0
+2019,Mobility scooter users,30-39,Men,0
+2019,Mobility scooter users,30-39,Women,0
+2019,Mobility scooter users,40-49,Men,0
+2019,Mobility scooter users,40-49,Women,0
+2019,Mobility scooter users,50-59,Men,2
+2019,Mobility scooter users,50-59,Women,1
+2019,Mobility scooter users,60-69,Men,1
+2019,Mobility scooter users,60-69,Women,0
+2019,Mobility scooter users,70-79,Men,6
+2019,Mobility scooter users,70-79,Women,4
+2019,Mobility scooter users,80 and over,Men,24
+2019,Mobility scooter users,80 and over,Women,4
+2019,Motorcyclists,Under 15,Men,0
+2019,Motorcyclists,Under 15,Women,0
+2019,Motorcyclists,15-19,Men,0
+2019,Motorcyclists,15-19,Women,0
+2019,Motorcyclists,20-29,Men,20
+2019,Motorcyclists,20-29,Women,1
+2019,Motorcyclists,30-39,Men,10
+2019,Motorcyclists,30-39,Women,1
+2019,Motorcyclists,40-49,Men,8
+2019,Motorcyclists,40-49,Women,0
+2019,Motorcyclists,50-59,Men,4
+2019,Motorcyclists,50-59,Women,0
+2019,Motorcyclists,60-69,Men,5
+2019,Motorcyclists,60-69,Women,0
+2019,Motorcyclists,70-79,Men,3
+2019,Motorcyclists,70-79,Women,0
+2019,Motorcyclists,80 and over,Men,0
+2019,Motorcyclists,80 and over,Women,0
+2019,Moped riders,Under 15,Men,0
+2019,Moped riders,Under 15,Women,0
+2019,Moped riders,15-19,Men,4
+2019,Moped riders,15-19,Women,2
+2019,Moped riders,20-29,Men,7
+2019,Moped riders,20-29,Women,0
+2019,Moped riders,30-39,Men,1
+2019,Moped riders,30-39,Women,3
+2019,Moped riders,40-49,Men,1
+2019,Moped riders,40-49,Women,1
+2019,Moped riders,50-59,Men,6
+2019,Moped riders,50-59,Women,2
+2019,Moped riders,60-69,Men,7
+2019,Moped riders,60-69,Women,3
+2019,Moped riders,70-79,Men,4
+2019,Moped riders,70-79,Women,0
+2019,Moped riders,80 and over,Men,4
+2019,Moped riders,80 and over,Women,0
+2019,People in vans and lorries,Under 15,Men,0
+2019,People in vans and lorries,Under 15,Women,0
+2019,People in vans and lorries,15-19,Men,1
+2019,People in vans and lorries,15-19,Women,0
+2019,People in vans and lorries,20-29,Men,8
+2019,People in vans and lorries,20-29,Women,1
+2019,People in vans and lorries,30-39,Men,5
+2019,People in vans and lorries,30-39,Women,0
+2019,People in vans and lorries,40-49,Men,2
+2019,People in vans and lorries,40-49,Women,0
+2019,People in vans and lorries,50-59,Men,4
+2019,People in vans and lorries,50-59,Women,0
+2019,People in vans and lorries,60-69,Men,2
+2019,People in vans and lorries,60-69,Women,0
+2019,People in vans and lorries,70-79,Men,5
+2019,People in vans and lorries,70-79,Women,0
+2019,People in vans and lorries,80 and over,Men,0
+2019,People in vans and lorries,80 and over,Women,0
+2019,Other,Under 15,Men,0
+2019,Other,Under 15,Women,0
+2019,Other,15-19,Men,0
+2019,Other,15-19,Women,0
+2019,Other,20-29,Men,1
+2019,Other,20-29,Women,0
+2019,Other,30-39,Men,3
+2019,Other,30-39,Women,1
+2019,Other,40-49,Men,0
+2019,Other,40-49,Women,0
+2019,Other,50-59,Men,0
+2019,Other,50-59,Women,0
+2019,Other,60-69,Men,0
+2019,Other,60-69,Women,0
+2019,Other,70-79,Men,0
+2019,Other,70-79,Women,0
+2019,Other,80 and over,Men,0
+2019,Other,80 and over,Women,0
+2019,Unknown,Under 15,Men,0
+2019,Unknown,Under 15,Women,0
+2019,Unknown,15-19,Men,0
+2019,Unknown,15-19,Women,0
+2019,Unknown,20-29,Men,0
+2019,Unknown,20-29,Women,0
+2019,Unknown,30-39,Men,0
+2019,Unknown,30-39,Women,0
+2019,Unknown,40-49,Men,0
+2019,Unknown,40-49,Women,0
+2019,Unknown,50-59,Men,0
+2019,Unknown,50-59,Women,0
+2019,Unknown,60-69,Men,0
+2019,Unknown,60-69,Women,0
+2019,Unknown,70-79,Men,0
+2019,Unknown,70-79,Women,0
+2019,Unknown,80 and over,Men,0
+2019,Unknown,80 and over,Women,0
+2020,Cyclists,Under 15,Men,6
+2020,Cyclists,Under 15,Women,1
+2020,Cyclists,15-19,Men,7
+2020,Cyclists,15-19,Women,1
+2020,Cyclists,20-29,Men,3
+2020,Cyclists,20-29,Women,3
+2020,Cyclists,30-39,Men,2
+2020,Cyclists,30-39,Women,4
+2020,Cyclists,40-49,Men,9
+2020,Cyclists,40-49,Women,1
+2020,Cyclists,50-59,Men,18
+2020,Cyclists,50-59,Women,7
+2020,Cyclists,60-69,Men,26
+2020,Cyclists,60-69,Women,12
+2020,Cyclists,70-79,Men,47
+2020,Cyclists,70-79,Women,27
+2020,Cyclists,80 and over,Men,40
+2020,Cyclists,80 and over,Women,15
+2020,People in cars,Under 15,Men,1
+2020,People in cars,Under 15,Women,1
+2020,People in cars,15-19,Men,13
+2020,People in cars,15-19,Women,3
+2020,People in cars,20-29,Men,47
+2020,People in cars,20-29,Women,9
+2020,People in cars,30-39,Men,20
+2020,People in cars,30-39,Women,6
+2020,People in cars,40-49,Men,15
+2020,People in cars,40-49,Women,1
+2020,People in cars,50-59,Men,18
+2020,People in cars,50-59,Women,5
+2020,People in cars,60-69,Men,6
+2020,People in cars,60-69,Women,9
+2020,People in cars,70-79,Men,7
+2020,People in cars,70-79,Women,11
+2020,People in cars,80 and over,Men,14
+2020,People in cars,80 and over,Women,9
+2020,Pedestrians,Under 15,Men,2
+2020,Pedestrians,Under 15,Women,3
+2020,Pedestrians,15-19,Men,1
+2020,Pedestrians,15-19,Women,0
+2020,Pedestrians,20-29,Men,5
+2020,Pedestrians,20-29,Women,1
+2020,Pedestrians,30-39,Men,5
+2020,Pedestrians,30-39,Women,1
+2020,Pedestrians,40-49,Men,1
+2020,Pedestrians,40-49,Women,1
+2020,Pedestrians,50-59,Men,1
+2020,Pedestrians,50-59,Women,1
+2020,Pedestrians,60-69,Men,3
+2020,Pedestrians,60-69,Women,3
+2020,Pedestrians,70-79,Men,3
+2020,Pedestrians,70-79,Women,2
+2020,Pedestrians,80 and over,Men,4
+2020,Pedestrians,80 and over,Women,4
+2020,Mobility scooter users,Under 15,Men,0
+2020,Mobility scooter users,Under 15,Women,0
+2020,Mobility scooter users,15-19,Men,0
+2020,Mobility scooter users,15-19,Women,0
+2020,Mobility scooter users,20-29,Men,0
+2020,Mobility scooter users,20-29,Women,0
+2020,Mobility scooter users,30-39,Men,0
+2020,Mobility scooter users,30-39,Women,0
+2020,Mobility scooter users,40-49,Men,0
+2020,Mobility scooter users,40-49,Women,0
+2020,Mobility scooter users,50-59,Men,2
+2020,Mobility scooter users,50-59,Women,0
+2020,Mobility scooter users,60-69,Men,2
+2020,Mobility scooter users,60-69,Women,0
+2020,Mobility scooter users,70-79,Men,5
+2020,Mobility scooter users,70-79,Women,5
+2020,Mobility scooter users,80 and over,Men,18
+2020,Mobility scooter users,80 and over,Women,2
+2020,Motorcyclists,Under 15,Men,0
+2020,Motorcyclists,Under 15,Women,0
+2020,Motorcyclists,15-19,Men,1
+2020,Motorcyclists,15-19,Women,0
+2020,Motorcyclists,20-29,Men,12
+2020,Motorcyclists,20-29,Women,0
+2020,Motorcyclists,30-39,Men,10
+2020,Motorcyclists,30-39,Women,0
+2020,Motorcyclists,40-49,Men,7
+2020,Motorcyclists,40-49,Women,0
+2020,Motorcyclists,50-59,Men,4
+2020,Motorcyclists,50-59,Women,1
+2020,Motorcyclists,60-69,Men,6
+2020,Motorcyclists,60-69,Women,0
+2020,Motorcyclists,70-79,Men,3
+2020,Motorcyclists,70-79,Women,0
+2020,Motorcyclists,80 and over,Men,0
+2020,Motorcyclists,80 and over,Women,0
+2020,Moped riders,Under 15,Men,1
+2020,Moped riders,Under 15,Women,0
+2020,Moped riders,15-19,Men,3
+2020,Moped riders,15-19,Women,2
+2020,Moped riders,20-29,Men,6
+2020,Moped riders,20-29,Women,0
+2020,Moped riders,30-39,Men,3
+2020,Moped riders,30-39,Women,0
+2020,Moped riders,40-49,Men,1
+2020,Moped riders,40-49,Women,1
+2020,Moped riders,50-59,Men,4
+2020,Moped riders,50-59,Women,0
+2020,Moped riders,60-69,Men,8
+2020,Moped riders,60-69,Women,1
+2020,Moped riders,70-79,Men,3
+2020,Moped riders,70-79,Women,1
+2020,Moped riders,80 and over,Men,2
+2020,Moped riders,80 and over,Women,0
+2020,People in vans and lorries,Under 15,Men,1
+2020,People in vans and lorries,Under 15,Women,0
+2020,People in vans and lorries,15-19,Men,0
+2020,People in vans and lorries,15-19,Women,0
+2020,People in vans and lorries,20-29,Men,5
+2020,People in vans and lorries,20-29,Women,1
+2020,People in vans and lorries,30-39,Men,3
+2020,People in vans and lorries,30-39,Women,1
+2020,People in vans and lorries,40-49,Men,5
+2020,People in vans and lorries,40-49,Women,0
+2020,People in vans and lorries,50-59,Men,1
+2020,People in vans and lorries,50-59,Women,0
+2020,People in vans and lorries,60-69,Men,4
+2020,People in vans and lorries,60-69,Women,0
+2020,People in vans and lorries,70-79,Men,2
+2020,People in vans and lorries,70-79,Women,0
+2020,People in vans and lorries,80 and over,Men,0
+2020,People in vans and lorries,80 and over,Women,0
+2020,Other,Under 15,Men,1
+2020,Other,Under 15,Women,0
+2020,Other,15-19,Men,2
+2020,Other,15-19,Women,0
+2020,Other,20-29,Men,0
+2020,Other,20-29,Women,1
+2020,Other,30-39,Men,1
+2020,Other,30-39,Women,0
+2020,Other,40-49,Men,0
+2020,Other,40-49,Women,0
+2020,Other,50-59,Men,1
+2020,Other,50-59,Women,0
+2020,Other,60-69,Men,1
+2020,Other,60-69,Women,0
+2020,Other,70-79,Men,1
+2020,Other,70-79,Women,0
+2020,Other,80 and over,Men,0
+2020,Other,80 and over,Women,0
+2020,Unknown,Under 15,Men,0
+2020,Unknown,Under 15,Women,0
+2020,Unknown,15-19,Men,0
+2020,Unknown,15-19,Women,0
+2020,Unknown,20-29,Men,0
+2020,Unknown,20-29,Women,0
+2020,Unknown,30-39,Men,0
+2020,Unknown,30-39,Women,0
+2020,Unknown,40-49,Men,0
+2020,Unknown,40-49,Women,0
+2020,Unknown,50-59,Men,0
+2020,Unknown,50-59,Women,0
+2020,Unknown,60-69,Men,0
+2020,Unknown,60-69,Women,0
+2020,Unknown,70-79,Men,0
+2020,Unknown,70-79,Women,0
+2020,Unknown,80 and over,Men,0
+2020,Unknown,80 and over,Women,0
+2021,Cyclists,Under 15,Men,3
+2021,Cyclists,Under 15,Women,4
+2021,Cyclists,15-19,Men,7
+2021,Cyclists,15-19,Women,6
+2021,Cyclists,20-29,Men,4
+2021,Cyclists,20-29,Women,4
+2021,Cyclists,30-39,Men,3
+2021,Cyclists,30-39,Women,1
+2021,Cyclists,40-49,Men,3
+2021,Cyclists,40-49,Women,2
+2021,Cyclists,50-59,Men,13
+2021,Cyclists,50-59,Women,4
+2021,Cyclists,60-69,Men,24
+2021,Cyclists,60-69,Women,10
+2021,Cyclists,70-79,Men,38
+2021,Cyclists,70-79,Women,14
+2021,Cyclists,80 and over,Men,49
+2021,Cyclists,80 and over,Women,18
+2021,People in cars,Under 15,Men,2
+2021,People in cars,Under 15,Women,1
+2021,People in cars,15-19,Men,14
+2021,People in cars,15-19,Women,3
+2021,People in cars,20-29,Men,37
+2021,People in cars,20-29,Women,6
+2021,People in cars,30-39,Men,20
+2021,People in cars,30-39,Women,3
+2021,People in cars,40-49,Men,14
+2021,People in cars,40-49,Women,6
+2021,People in cars,50-59,Men,12
+2021,People in cars,50-59,Women,6
+2021,People in cars,60-69,Men,4
+2021,People in cars,60-69,Women,7
+2021,People in cars,70-79,Men,15
+2021,People in cars,70-79,Women,8
+2021,People in cars,80 and over,Men,11
+2021,People in cars,80 and over,Women,6
+2021,Pedestrians,Under 15,Men,2
+2021,Pedestrians,Under 15,Women,3
+2021,Pedestrians,15-19,Men,0
+2021,Pedestrians,15-19,Women,1
+2021,Pedestrians,20-29,Men,2
+2021,Pedestrians,20-29,Women,0
+2021,Pedestrians,30-39,Men,3
+2021,Pedestrians,30-39,Women,1
+2021,Pedestrians,40-49,Men,0
+2021,Pedestrians,40-49,Women,1
+2021,Pedestrians,50-59,Men,2
+2021,Pedestrians,50-59,Women,3
+2021,Pedestrians,60-69,Men,3
+2021,Pedestrians,60-69,Women,3
+2021,Pedestrians,70-79,Men,6
+2021,Pedestrians,70-79,Women,0
+2021,Pedestrians,80 and over,Men,5
+2021,Pedestrians,80 and over,Women,8
+2021,Mobility scooter users,Under 15,Men,0
+2021,Mobility scooter users,Under 15,Women,0
+2021,Mobility scooter users,15-19,Men,0
+2021,Mobility scooter users,15-19,Women,0
+2021,Mobility scooter users,20-29,Men,0
+2021,Mobility scooter users,20-29,Women,0
+2021,Mobility scooter users,30-39,Men,0
+2021,Mobility scooter users,30-39,Women,0
+2021,Mobility scooter users,40-49,Men,0
+2021,Mobility scooter users,40-49,Women,0
+2021,Mobility scooter users,50-59,Men,2
+2021,Mobility scooter users,50-59,Women,0
+2021,Mobility scooter users,60-69,Men,0
+2021,Mobility scooter users,60-69,Women,2
+2021,Mobility scooter users,70-79,Men,9
+2021,Mobility scooter users,70-79,Women,2
+2021,Mobility scooter users,80 and over,Men,12
+2021,Mobility scooter users,80 and over,Women,5
+2021,Motorcyclists,Under 15,Men,0
+2021,Motorcyclists,Under 15,Women,0
+2021,Motorcyclists,15-19,Men,1
+2021,Motorcyclists,15-19,Women,0
+2021,Motorcyclists,20-29,Men,14
+2021,Motorcyclists,20-29,Women,0
+2021,Motorcyclists,30-39,Men,9
+2021,Motorcyclists,30-39,Women,0
+2021,Motorcyclists,40-49,Men,9
+2021,Motorcyclists,40-49,Women,1
+2021,Motorcyclists,50-59,Men,10
+2021,Motorcyclists,50-59,Women,0
+2021,Motorcyclists,60-69,Men,6
+2021,Motorcyclists,60-69,Women,0
+2021,Motorcyclists,70-79,Men,2
+2021,Motorcyclists,70-79,Women,0
+2021,Motorcyclists,80 and over,Men,0
+2021,Motorcyclists,80 and over,Women,0
+2021,Moped riders,Under 15,Men,1
+2021,Moped riders,Under 15,Women,0
+2021,Moped riders,15-19,Men,9
+2021,Moped riders,15-19,Women,1
+2021,Moped riders,20-29,Men,3
+2021,Moped riders,20-29,Women,3
+2021,Moped riders,30-39,Men,3
+2021,Moped riders,30-39,Women,2
+2021,Moped riders,40-49,Men,4
+2021,Moped riders,40-49,Women,0
+2021,Moped riders,50-59,Men,3
+2021,Moped riders,50-59,Women,3
+2021,Moped riders,60-69,Men,8
+2021,Moped riders,60-69,Women,2
+2021,Moped riders,70-79,Men,6
+2021,Moped riders,70-79,Women,2
+2021,Moped riders,80 and over,Men,0
+2021,Moped riders,80 and over,Women,0
+2021,People in vans and lorries,Under 15,Men,0
+2021,People in vans and lorries,Under 15,Women,0
+2021,People in vans and lorries,15-19,Men,0
+2021,People in vans and lorries,15-19,Women,0
+2021,People in vans and lorries,20-29,Men,4
+2021,People in vans and lorries,20-29,Women,0
+2021,People in vans and lorries,30-39,Men,3
+2021,People in vans and lorries,30-39,Women,0
+2021,People in vans and lorries,40-49,Men,2
+2021,People in vans and lorries,40-49,Women,0
+2021,People in vans and lorries,50-59,Men,2
+2021,People in vans and lorries,50-59,Women,0
+2021,People in vans and lorries,60-69,Men,1
+2021,People in vans and lorries,60-69,Women,0
+2021,People in vans and lorries,70-79,Men,0
+2021,People in vans and lorries,70-79,Women,0
+2021,People in vans and lorries,80 and over,Men,1
+2021,People in vans and lorries,80 and over,Women,1
+2021,Other,Under 15,Men,1
+2021,Other,Under 15,Women,0
+2021,Other,15-19,Men,0
+2021,Other,15-19,Women,0
+2021,Other,20-29,Men,1
+2021,Other,20-29,Women,0
+2021,Other,30-39,Men,0
+2021,Other,30-39,Women,0
+2021,Other,40-49,Men,0
+2021,Other,40-49,Women,0
+2021,Other,50-59,Men,1
+2021,Other,50-59,Women,0
+2021,Other,60-69,Men,3
+2021,Other,60-69,Women,1
+2021,Other,70-79,Men,0
+2021,Other,70-79,Women,1
+2021,Other,80 and over,Men,1
+2021,Other,80 and over,Women,0
+2021,Unknown,Under 15,Men,0
+2021,Unknown,Under 15,Women,0
+2021,Unknown,15-19,Men,0
+2021,Unknown,15-19,Women,0
+2021,Unknown,20-29,Men,0
+2021,Unknown,20-29,Women,0
+2021,Unknown,30-39,Men,0
+2021,Unknown,30-39,Women,0
+2021,Unknown,40-49,Men,0
+2021,Unknown,40-49,Women,0
+2021,Unknown,50-59,Men,0
+2021,Unknown,50-59,Women,0
+2021,Unknown,60-69,Men,0
+2021,Unknown,60-69,Women,0
+2021,Unknown,70-79,Men,0
+2021,Unknown,70-79,Women,0
+2021,Unknown,80 and over,Men,0
+2021,Unknown,80 and over,Women,0
+2022,Cyclists,Under 15,Men,8
+2022,Cyclists,Under 15,Women,2
+2022,Cyclists,15-19,Men,7
+2022,Cyclists,15-19,Women,2
+2022,Cyclists,20-29,Men,7
+2022,Cyclists,20-29,Women,1
+2022,Cyclists,30-39,Men,7
+2022,Cyclists,30-39,Women,1
+2022,Cyclists,40-49,Men,6
+2022,Cyclists,40-49,Women,3
+2022,Cyclists,50-59,Men,21
+2022,Cyclists,50-59,Women,6
+2022,Cyclists,60-69,Men,30
+2022,Cyclists,60-69,Women,10
+2022,Cyclists,70-79,Men,46
+2022,Cyclists,70-79,Women,38
+2022,Cyclists,80 and over,Men,69
+2022,Cyclists,80 and over,Women,26
+2022,People in cars,Under 15,Men,5
+2022,People in cars,Under 15,Women,6
+2022,People in cars,15-19,Men,12
+2022,People in cars,15-19,Women,3
+2022,People in cars,20-29,Men,34
+2022,People in cars,20-29,Women,6
+2022,People in cars,30-39,Men,21
+2022,People in cars,30-39,Women,12
+2022,People in cars,40-49,Men,24
+2022,People in cars,40-49,Women,6
+2022,People in cars,50-59,Men,11
+2022,People in cars,50-59,Women,8
+2022,People in cars,60-69,Men,11
+2022,People in cars,60-69,Women,8
+2022,People in cars,70-79,Men,11
+2022,People in cars,70-79,Women,9
+2022,People in cars,80 and over,Men,17
+2022,People in cars,80 and over,Women,17
+2022,Pedestrians,Under 15,Men,1
+2022,Pedestrians,Under 15,Women,1
+2022,Pedestrians,15-19,Men,2
+2022,Pedestrians,15-19,Women,0
+2022,Pedestrians,20-29,Men,3
+2022,Pedestrians,20-29,Women,4
+2022,Pedestrians,30-39,Men,3
+2022,Pedestrians,30-39,Women,1
+2022,Pedestrians,40-49,Men,1
+2022,Pedestrians,40-49,Women,0
+2022,Pedestrians,50-59,Men,4
+2022,Pedestrians,50-59,Women,3
+2022,Pedestrians,60-69,Men,4
+2022,Pedestrians,60-69,Women,3
+2022,Pedestrians,70-79,Men,1
+2022,Pedestrians,70-79,Women,11
+2022,Pedestrians,80 and over,Men,9
+2022,Pedestrians,80 and over,Women,7
+2022,Mobility scooter users,Under 15,Men,0
+2022,Mobility scooter users,Under 15,Women,0
+2022,Mobility scooter users,15-19,Men,0
+2022,Mobility scooter users,15-19,Women,0
+2022,Mobility scooter users,20-29,Men,0
+2022,Mobility scooter users,20-29,Women,0
+2022,Mobility scooter users,30-39,Men,0
+2022,Mobility scooter users,30-39,Women,0
+2022,Mobility scooter users,40-49,Men,0
+2022,Mobility scooter users,40-49,Women,0
+2022,Mobility scooter users,50-59,Men,0
+2022,Mobility scooter users,50-59,Women,0
+2022,Mobility scooter users,60-69,Men,1
+2022,Mobility scooter users,60-69,Women,2
+2022,Mobility scooter users,70-79,Men,7
+2022,Mobility scooter users,70-79,Women,3
+2022,Mobility scooter users,80 and over,Men,21
+2022,Mobility scooter users,80 and over,Women,6
+2022,Motorcyclists,Under 15,Men,0
+2022,Motorcyclists,Under 15,Women,0
+2022,Motorcyclists,15-19,Men,1
+2022,Motorcyclists,15-19,Women,1
+2022,Motorcyclists,20-29,Men,11
+2022,Motorcyclists,20-29,Women,0
+2022,Motorcyclists,30-39,Men,6
+2022,Motorcyclists,30-39,Women,1
+2022,Motorcyclists,40-49,Men,6
+2022,Motorcyclists,40-49,Women,0
+2022,Motorcyclists,50-59,Men,11
+2022,Motorcyclists,50-59,Women,1
+2022,Motorcyclists,60-69,Men,4
+2022,Motorcyclists,60-69,Women,0
+2022,Motorcyclists,70-79,Men,3
+2022,Motorcyclists,70-79,Women,0
+2022,Motorcyclists,80 and over,Men,0
+2022,Motorcyclists,80 and over,Women,0
+2022,Moped riders,Under 15,Men,0
+2022,Moped riders,Under 15,Women,0
+2022,Moped riders,15-19,Men,9
+2022,Moped riders,15-19,Women,5
+2022,Moped riders,20-29,Men,6
+2022,Moped riders,20-29,Women,0
+2022,Moped riders,30-39,Men,0
+2022,Moped riders,30-39,Women,0
+2022,Moped riders,40-49,Men,3
+2022,Moped riders,40-49,Women,0
+2022,Moped riders,50-59,Men,9
+2022,Moped riders,50-59,Women,1
+2022,Moped riders,60-69,Men,7
+2022,Moped riders,60-69,Women,1
+2022,Moped riders,70-79,Men,5
+2022,Moped riders,70-79,Women,1
+2022,Moped riders,80 and over,Men,7
+2022,Moped riders,80 and over,Women,0
+2022,People in vans and lorries,Under 15,Men,0
+2022,People in vans and lorries,Under 15,Women,0
+2022,People in vans and lorries,15-19,Men,1
+2022,People in vans and lorries,15-19,Women,0
+2022,People in vans and lorries,20-29,Men,4
+2022,People in vans and lorries,20-29,Women,1
+2022,People in vans and lorries,30-39,Men,8
+2022,People in vans and lorries,30-39,Women,0
+2022,People in vans and lorries,40-49,Men,1
+2022,People in vans and lorries,40-49,Women,0
+2022,People in vans and lorries,50-59,Men,8
+2022,People in vans and lorries,50-59,Women,0
+2022,People in vans and lorries,60-69,Men,2
+2022,People in vans and lorries,60-69,Women,0
+2022,People in vans and lorries,70-79,Men,2
+2022,People in vans and lorries,70-79,Women,0
+2022,People in vans and lorries,80 and over,Men,0
+2022,People in vans and lorries,80 and over,Women,0
+2022,Other,Under 15,Men,0
+2022,Other,Under 15,Women,0
+2022,Other,15-19,Men,0
+2022,Other,15-19,Women,0
+2022,Other,20-29,Men,4
+2022,Other,20-29,Women,0
+2022,Other,30-39,Men,1
+2022,Other,30-39,Women,0
+2022,Other,40-49,Men,2
+2022,Other,40-49,Women,0
+2022,Other,50-59,Men,0
+2022,Other,50-59,Women,0
+2022,Other,60-69,Men,2
+2022,Other,60-69,Women,0
+2022,Other,70-79,Men,1
+2022,Other,70-79,Women,0
+2022,Other,80 and over,Men,0
+2022,Other,80 and over,Women,0
+2022,Unknown,Under 15,Men,0
+2022,Unknown,Under 15,Women,0
+2022,Unknown,15-19,Men,0
+2022,Unknown,15-19,Women,0
+2022,Unknown,20-29,Men,0
+2022,Unknown,20-29,Women,0
+2022,Unknown,30-39,Men,0
+2022,Unknown,30-39,Women,0
+2022,Unknown,40-49,Men,0
+2022,Unknown,40-49,Women,0
+2022,Unknown,50-59,Men,0
+2022,Unknown,50-59,Women,0
+2022,Unknown,60-69,Men,0
+2022,Unknown,60-69,Women,0
+2022,Unknown,70-79,Men,0
+2022,Unknown,70-79,Women,0
+2022,Unknown,80 and over,Men,0
+2022,Unknown,80 and over,Women,0
+2023,Cyclists,Under 15,Men,6
+2023,Cyclists,Under 15,Women,3
+2023,Cyclists,15-19,Men,9
+2023,Cyclists,15-19,Women,6
+2023,Cyclists,20-29,Men,7
+2023,Cyclists,20-29,Women,2
+2023,Cyclists,30-39,Men,4
+2023,Cyclists,30-39,Women,5
+2023,Cyclists,40-49,Men,10
+2023,Cyclists,40-49,Women,5
+2023,Cyclists,50-59,Men,17
+2023,Cyclists,50-59,Women,8
+2023,Cyclists,60-69,Men,21
+2023,Cyclists,60-69,Women,14
+2023,Cyclists,70-79,Men,51
+2023,Cyclists,70-79,Women,24
+2023,Cyclists,80 and over,Men,48
+2023,Cyclists,80 and over,Women,30
+2023,People in cars,Under 15,Men,1
+2023,People in cars,Under 15,Women,4
+2023,People in cars,15-19,Men,17
+2023,People in cars,15-19,Women,1
+2023,People in cars,20-29,Men,36
+2023,People in cars,20-29,Women,13
+2023,People in cars,30-39,Men,25
+2023,People in cars,30-39,Women,2
+2023,People in cars,40-49,Men,14
+2023,People in cars,40-49,Women,2
+2023,People in cars,50-59,Men,7
+2023,People in cars,50-59,Women,5
+2023,People in cars,60-69,Men,10
+2023,People in cars,60-69,Women,7
+2023,People in cars,70-79,Men,21
+2023,People in cars,70-79,Women,7
+2023,People in cars,80 and over,Men,13
+2023,People in cars,80 and over,Women,9
+2023,Pedestrians,Under 15,Men,4
+2023,Pedestrians,Under 15,Women,1
+2023,Pedestrians,15-19,Men,1
+2023,Pedestrians,15-19,Women,0
+2023,Pedestrians,20-29,Men,5
+2023,Pedestrians,20-29,Women,3
+2023,Pedestrians,30-39,Men,1
+2023,Pedestrians,30-39,Women,1
+2023,Pedestrians,40-49,Men,3
+2023,Pedestrians,40-49,Women,1
+2023,Pedestrians,50-59,Men,2
+2023,Pedestrians,50-59,Women,2
+2023,Pedestrians,60-69,Men,3
+2023,Pedestrians,60-69,Women,6
+2023,Pedestrians,70-79,Men,12
+2023,Pedestrians,70-79,Women,8
+2023,Pedestrians,80 and over,Men,8
+2023,Pedestrians,80 and over,Women,10
+2023,Mobility scooter users,Under 15,Men,0
+2023,Mobility scooter users,Under 15,Women,0
+2023,Mobility scooter users,15-19,Men,0
+2023,Mobility scooter users,15-19,Women,0
+2023,Mobility scooter users,20-29,Men,0
+2023,Mobility scooter users,20-29,Women,0
+2023,Mobility scooter users,30-39,Men,0
+2023,Mobility scooter users,30-39,Women,0
+2023,Mobility scooter users,40-49,Men,0
+2023,Mobility scooter users,40-49,Women,0
+2023,Mobility scooter users,50-59,Men,3
+2023,Mobility scooter users,50-59,Women,1
+2023,Mobility scooter users,60-69,Men,5
+2023,Mobility scooter users,60-69,Women,0
+2023,Mobility scooter users,70-79,Men,10
+2023,Mobility scooter users,70-79,Women,2
+2023,Mobility scooter users,80 and over,Men,26
+2023,Mobility scooter users,80 and over,Women,6
+2023,Motorcyclists,Under 15,Men,0
+2023,Motorcyclists,Under 15,Women,0
+2023,Motorcyclists,15-19,Men,1
+2023,Motorcyclists,15-19,Women,0
+2023,Motorcyclists,20-29,Men,12
+2023,Motorcyclists,20-29,Women,2
+2023,Motorcyclists,30-39,Men,8
+2023,Motorcyclists,30-39,Women,0
+2023,Motorcyclists,40-49,Men,2
+2023,Motorcyclists,40-49,Women,0
+2023,Motorcyclists,50-59,Men,9
+2023,Motorcyclists,50-59,Women,0
+2023,Motorcyclists,60-69,Men,4
+2023,Motorcyclists,60-69,Women,0
+2023,Motorcyclists,70-79,Men,6
+2023,Motorcyclists,70-79,Women,0
+2023,Motorcyclists,80 and over,Men,2
+2023,Motorcyclists,80 and over,Women,0
+2023,Moped riders,Under 15,Men,0
+2023,Moped riders,Under 15,Women,0
+2023,Moped riders,15-19,Men,9
+2023,Moped riders,15-19,Women,1
+2023,Moped riders,20-29,Men,2
+2023,Moped riders,20-29,Women,1
+2023,Moped riders,30-39,Men,3
+2023,Moped riders,30-39,Women,0
+2023,Moped riders,40-49,Men,3
+2023,Moped riders,40-49,Women,0
+2023,Moped riders,50-59,Men,6
+2023,Moped riders,50-59,Women,0
+2023,Moped riders,60-69,Men,3
+2023,Moped riders,60-69,Women,0
+2023,Moped riders,70-79,Men,1
+2023,Moped riders,70-79,Women,0
+2023,Moped riders,80 and over,Men,3
+2023,Moped riders,80 and over,Women,0
+2023,People in vans and lorries,Under 15,Men,0
+2023,People in vans and lorries,Under 15,Women,1
+2023,People in vans and lorries,15-19,Men,0
+2023,People in vans and lorries,15-19,Women,0
+2023,People in vans and lorries,20-29,Men,5
+2023,People in vans and lorries,20-29,Women,0
+2023,People in vans and lorries,30-39,Men,3
+2023,People in vans and lorries,30-39,Women,0
+2023,People in vans and lorries,40-49,Men,2
+2023,People in vans and lorries,40-49,Women,0
+2023,People in vans and lorries,50-59,Men,0
+2023,People in vans and lorries,50-59,Women,0
+2023,People in vans and lorries,60-69,Men,4
+2023,People in vans and lorries,60-69,Women,0
+2023,People in vans and lorries,70-79,Men,1
+2023,People in vans and lorries,70-79,Women,0
+2023,People in vans and lorries,80 and over,Men,0
+2023,People in vans and lorries,80 and over,Women,0
+2023,Other,Under 15,Men,0
+2023,Other,Under 15,Women,0
+2023,Other,15-19,Men,0
+2023,Other,15-19,Women,0
+2023,Other,20-29,Men,1
+2023,Other,20-29,Women,0
+2023,Other,30-39,Men,0
+2023,Other,30-39,Women,0
+2023,Other,40-49,Men,0
+2023,Other,40-49,Women,0
+2023,Other,50-59,Men,1
+2023,Other,50-59,Women,0
+2023,Other,60-69,Men,0
+2023,Other,60-69,Women,0
+2023,Other,70-79,Men,0
+2023,Other,70-79,Women,0
+2023,Other,80 and over,Men,0
+2023,Other,80 and over,Women,0
+2023,Unknown,Under 15,Men,0
+2023,Unknown,Under 15,Women,0
+2023,Unknown,15-19,Men,0
+2023,Unknown,15-19,Women,0
+2023,Unknown,20-29,Men,0
+2023,Unknown,20-29,Women,0
+2023,Unknown,30-39,Men,0
+2023,Unknown,30-39,Women,0
+2023,Unknown,40-49,Men,0
+2023,Unknown,40-49,Women,0
+2023,Unknown,50-59,Men,0
+2023,Unknown,50-59,Women,0
+2023,Unknown,60-69,Men,0
+2023,Unknown,60-69,Women,0
+2023,Unknown,70-79,Men,0
+2023,Unknown,70-79,Women,0
+2023,Unknown,80 and over,Men,0
+2023,Unknown,80 and over,Women,0
+2024,Cyclists,Under 15,Men,5
+2024,Cyclists,Under 15,Women,6
+2024,Cyclists,15-19,Men,4
+2024,Cyclists,15-19,Women,6
+2024,Cyclists,20-29,Men,7
+2024,Cyclists,20-29,Women,4
+2024,Cyclists,30-39,Men,11
+2024,Cyclists,30-39,Women,2
+2024,Cyclists,40-49,Men,8
+2024,Cyclists,40-49,Women,3
+2024,Cyclists,50-59,Men,14
+2024,Cyclists,50-59,Women,7
+2024,Cyclists,60-69,Men,32
+2024,Cyclists,60-69,Women,15
+2024,Cyclists,70-79,Men,35
+2024,Cyclists,70-79,Women,27
+2024,Cyclists,80 and over,Men,43
+2024,Cyclists,80 and over,Women,17
+2024,People in cars,Under 15,Men,5
+2024,People in cars,Under 15,Women,1
+2024,People in cars,15-19,Men,12
+2024,People in cars,15-19,Women,4
+2024,People in cars,20-29,Men,50
+2024,People in cars,20-29,Women,7
+2024,People in cars,30-39,Men,25
+2024,People in cars,30-39,Women,5
+2024,People in cars,40-49,Men,17
+2024,People in cars,40-49,Women,4
+2024,People in cars,50-59,Men,14
+2024,People in cars,50-59,Women,7
+2024,People in cars,60-69,Men,7
+2024,People in cars,60-69,Women,6
+2024,People in cars,70-79,Men,13
+2024,People in cars,70-79,Women,11
+2024,People in cars,80 and over,Men,24
+2024,People in cars,80 and over,Women,8
+2024,Pedestrians,Under 15,Men,1
+2024,Pedestrians,Under 15,Women,0
+2024,Pedestrians,15-19,Men,1
+2024,Pedestrians,15-19,Women,0
+2024,Pedestrians,20-29,Men,2
+2024,Pedestrians,20-29,Women,1
+2024,Pedestrians,30-39,Men,6
+2024,Pedestrians,30-39,Women,0
+2024,Pedestrians,40-49,Men,4
+2024,Pedestrians,40-49,Women,1
+2024,Pedestrians,50-59,Men,2
+2024,Pedestrians,50-59,Women,4
+2024,Pedestrians,60-69,Men,0
+2024,Pedestrians,60-69,Women,4
+2024,Pedestrians,70-79,Men,5
+2024,Pedestrians,70-79,Women,2
+2024,Pedestrians,80 and over,Men,10
+2024,Pedestrians,80 and over,Women,16
+2024,Mobility scooter users,Under 15,Men,0
+2024,Mobility scooter users,Under 15,Women,0
+2024,Mobility scooter users,15-19,Men,0
+2024,Mobility scooter users,15-19,Women,0
+2024,Mobility scooter users,20-29,Men,0
+2024,Mobility scooter users,20-29,Women,0
+2024,Mobility scooter users,30-39,Men,0
+2024,Mobility scooter users,30-39,Women,0
+2024,Mobility scooter users,40-49,Men,0
+2024,Mobility scooter users,40-49,Women,0
+2024,Mobility scooter users,50-59,Men,1
+2024,Mobility scooter users,50-59,Women,0
+2024,Mobility scooter users,60-69,Men,4
+2024,Mobility scooter users,60-69,Women,1
+2024,Mobility scooter users,70-79,Men,10
+2024,Mobility scooter users,70-79,Women,3
+2024,Mobility scooter users,80 and over,Men,23
+2024,Mobility scooter users,80 and over,Women,15
+2024,Motorcyclists,Under 15,Men,0
+2024,Motorcyclists,Under 15,Women,0
+2024,Motorcyclists,15-19,Men,1
+2024,Motorcyclists,15-19,Women,0
+2024,Motorcyclists,20-29,Men,18
+2024,Motorcyclists,20-29,Women,1
+2024,Motorcyclists,30-39,Men,11
+2024,Motorcyclists,30-39,Women,1
+2024,Motorcyclists,40-49,Men,4
+2024,Motorcyclists,40-49,Women,0
+2024,Motorcyclists,50-59,Men,7
+2024,Motorcyclists,50-59,Women,1
+2024,Motorcyclists,60-69,Men,7
+2024,Motorcyclists,60-69,Women,0
+2024,Motorcyclists,70-79,Men,5
+2024,Motorcyclists,70-79,Women,0
+2024,Motorcyclists,80 and over,Men,0
+2024,Motorcyclists,80 and over,Women,0
+2024,Moped riders,Under 15,Men,0
+2024,Moped riders,Under 15,Women,0
+2024,Moped riders,15-19,Men,10
+2024,Moped riders,15-19,Women,1
+2024,Moped riders,20-29,Men,2
+2024,Moped riders,20-29,Women,2
+2024,Moped riders,30-39,Men,0
+2024,Moped riders,30-39,Women,2
+2024,Moped riders,40-49,Men,1
+2024,Moped riders,40-49,Women,0
+2024,Moped riders,50-59,Men,3
+2024,Moped riders,50-59,Women,0
+2024,Moped riders,60-69,Men,1
+2024,Moped riders,60-69,Women,2
+2024,Moped riders,70-79,Men,3
+2024,Moped riders,70-79,Women,1
+2024,Moped riders,80 and over,Men,1
+2024,Moped riders,80 and over,Women,1
+2024,People in vans and lorries,Under 15,Men,0
+2024,People in vans and lorries,Under 15,Women,0
+2024,People in vans and lorries,15-19,Men,0
+2024,People in vans and lorries,15-19,Women,0
+2024,People in vans and lorries,20-29,Men,0
+2024,People in vans and lorries,20-29,Women,0
+2024,People in vans and lorries,30-39,Men,2
+2024,People in vans and lorries,30-39,Women,0
+2024,People in vans and lorries,40-49,Men,1
+2024,People in vans and lorries,40-49,Women,0
+2024,People in vans and lorries,50-59,Men,1
+2024,People in vans and lorries,50-59,Women,1
+2024,People in vans and lorries,60-69,Men,0
+2024,People in vans and lorries,60-69,Women,0
+2024,People in vans and lorries,70-79,Men,0
+2024,People in vans and lorries,70-79,Women,0
+2024,People in vans and lorries,80 and over,Men,0
+2024,People in vans and lorries,80 and over,Women,1
+2024,Other,Under 15,Men,0
+2024,Other,Under 15,Women,0
+2024,Other,15-19,Men,0
+2024,Other,15-19,Women,0
+2024,Other,20-29,Men,1
+2024,Other,20-29,Women,0
+2024,Other,30-39,Men,0
+2024,Other,30-39,Women,0
+2024,Other,40-49,Men,0
+2024,Other,40-49,Women,0
+2024,Other,50-59,Men,0
+2024,Other,50-59,Women,0
+2024,Other,60-69,Men,0
+2024,Other,60-69,Women,0
+2024,Other,70-79,Men,0
+2024,Other,70-79,Women,0
+2024,Other,80 and over,Men,0
+2024,Other,80 and over,Women,0
+2024,Unknown,Under 15,Men,0
+2024,Unknown,Under 15,Women,0
+2024,Unknown,15-19,Men,0
+2024,Unknown,15-19,Women,0
+2024,Unknown,20-29,Men,0
+2024,Unknown,20-29,Women,0
+2024,Unknown,30-39,Men,0
+2024,Unknown,30-39,Women,0
+2024,Unknown,40-49,Men,0
+2024,Unknown,40-49,Women,0
+2024,Unknown,50-59,Men,0
+2024,Unknown,50-59,Women,0
+2024,Unknown,60-69,Men,0
+2024,Unknown,60-69,Women,0
+2024,Unknown,70-79,Men,0
+2024,Unknown,70-79,Women,0
+2024,Unknown,80 and over,Men,0
+2024,Unknown,80 and over,Women,0
+2025,Cyclists,Under 15,Men,8
+2025,Cyclists,Under 15,Women,3
+2025,Cyclists,15-19,Men,5
+2025,Cyclists,15-19,Women,3
+2025,Cyclists,20-29,Men,9
+2025,Cyclists,20-29,Women,6
+2025,Cyclists,30-39,Men,6
+2025,Cyclists,30-39,Women,0
+2025,Cyclists,40-49,Men,14
+2025,Cyclists,40-49,Women,1
+2025,Cyclists,50-59,Men,19
+2025,Cyclists,50-59,Women,6
+2025,Cyclists,60-69,Men,27
+2025,Cyclists,60-69,Women,13
+2025,Cyclists,70-79,Men,60
+2025,Cyclists,70-79,Women,24
+2025,Cyclists,80 and over,Men,58
+2025,Cyclists,80 and over,Women,19
+2025,People in cars,Under 15,Men,2
+2025,People in cars,Under 15,Women,1
+2025,People in cars,15-19,Men,21
+2025,People in cars,15-19,Women,3
+2025,People in cars,20-29,Men,37
+2025,People in cars,20-29,Women,11
+2025,People in cars,30-39,Men,28
+2025,People in cars,30-39,Women,9
+2025,People in cars,40-49,Men,13
+2025,People in cars,40-49,Women,5
+2025,People in cars,50-59,Men,13
+2025,People in cars,50-59,Women,6
+2025,People in cars,60-69,Men,17
+2025,People in cars,60-69,Women,2
+2025,People in cars,70-79,Men,20
+2025,People in cars,70-79,Women,7
+2025,People in cars,80 and over,Men,20
+2025,People in cars,80 and over,Women,13
+2025,Pedestrians,Under 15,Men,3
+2025,Pedestrians,Under 15,Women,0
+2025,Pedestrians,15-19,Men,2
+2025,Pedestrians,15-19,Women,2
+2025,Pedestrians,20-29,Men,2
+2025,Pedestrians,20-29,Women,4
+2025,Pedestrians,30-39,Men,5
+2025,Pedestrians,30-39,Women,0
+2025,Pedestrians,40-49,Men,5
+2025,Pedestrians,40-49,Women,1
+2025,Pedestrians,50-59,Men,3
+2025,Pedestrians,50-59,Women,3
+2025,Pedestrians,60-69,Men,1
+2025,Pedestrians,60-69,Women,2
+2025,Pedestrians,70-79,Men,6
+2025,Pedestrians,70-79,Women,2
+2025,Pedestrians,80 and over,Men,7
+2025,Pedestrians,80 and over,Women,11
+2025,Mobility scooter users,Under 15,Men,0
+2025,Mobility scooter users,Under 15,Women,0
+2025,Mobility scooter users,15-19,Men,0
+2025,Mobility scooter users,15-19,Women,0
+2025,Mobility scooter users,20-29,Men,0
+2025,Mobility scooter users,20-29,Women,0
+2025,Mobility scooter users,30-39,Men,0
+2025,Mobility scooter users,30-39,Women,0
+2025,Mobility scooter users,40-49,Men,0
+2025,Mobility scooter users,40-49,Women,0
+2025,Mobility scooter users,50-59,Men,0
+2025,Mobility scooter users,50-59,Women,0
+2025,Mobility scooter users,60-69,Men,4
+2025,Mobility scooter users,60-69,Women,1
+2025,Mobility scooter users,70-79,Men,12
+2025,Mobility scooter users,70-79,Women,4
+2025,Mobility scooter users,80 and over,Men,27
+2025,Mobility scooter users,80 and over,Women,6
+2025,Motorcyclists,Under 15,Men,1
+2025,Motorcyclists,Under 15,Women,0
+2025,Motorcyclists,15-19,Men,1
+2025,Motorcyclists,15-19,Women,1
+2025,Motorcyclists,20-29,Men,16
+2025,Motorcyclists,20-29,Women,4
+2025,Motorcyclists,30-39,Men,8
+2025,Motorcyclists,30-39,Women,2
+2025,Motorcyclists,40-49,Men,5
+2025,Motorcyclists,40-49,Women,0
+2025,Motorcyclists,50-59,Men,6
+2025,Motorcyclists,50-59,Women,3
+2025,Motorcyclists,60-69,Men,3
+2025,Motorcyclists,60-69,Women,0
+2025,Motorcyclists,70-79,Men,2
+2025,Motorcyclists,70-79,Women,1
+2025,Motorcyclists,80 and over,Men,0
+2025,Motorcyclists,80 and over,Women,0
+2025,Moped riders,Under 15,Men,0
+2025,Moped riders,Under 15,Women,0
+2025,Moped riders,15-19,Men,5
+2025,Moped riders,15-19,Women,2
+2025,Moped riders,20-29,Men,3
+2025,Moped riders,20-29,Women,0
+2025,Moped riders,30-39,Men,3
+2025,Moped riders,30-39,Women,0
+2025,Moped riders,40-49,Men,2
+2025,Moped riders,40-49,Women,1
+2025,Moped riders,50-59,Men,6
+2025,Moped riders,50-59,Women,1
+2025,Moped riders,60-69,Men,4
+2025,Moped riders,60-69,Women,0
+2025,Moped riders,70-79,Men,8
+2025,Moped riders,70-79,Women,0
+2025,Moped riders,80 and over,Men,3
+2025,Moped riders,80 and over,Women,0
+2025,People in vans and lorries,Under 15,Men,0
+2025,People in vans and lorries,Under 15,Women,0
+2025,People in vans and lorries,15-19,Men,2
+2025,People in vans and lorries,15-19,Women,0
+2025,People in vans and lorries,20-29,Men,9
+2025,People in vans and lorries,20-29,Women,0
+2025,People in vans and lorries,30-39,Men,8
+2025,People in vans and lorries,30-39,Women,0
+2025,People in vans and lorries,40-49,Men,4
+2025,People in vans and lorries,40-49,Women,0
+2025,People in vans and lorries,50-59,Men,9
+2025,People in vans and lorries,50-59,Women,0
+2025,People in vans and lorries,60-69,Men,4
+2025,People in vans and lorries,60-69,Women,0
+2025,People in vans and lorries,70-79,Men,4
+2025,People in vans and lorries,70-79,Women,0
+2025,People in vans and lorries,80 and over,Men,0
+2025,People in vans and lorries,80 and over,Women,0
+2025,Other,Under 15,Men,0
+2025,Other,Under 15,Women,0
+2025,Other,15-19,Men,1
+2025,Other,15-19,Women,1
+2025,Other,20-29,Men,1
+2025,Other,20-29,Women,0
+2025,Other,30-39,Men,1
+2025,Other,30-39,Women,0
+2025,Other,40-49,Men,0
+2025,Other,40-49,Women,0
+2025,Other,50-59,Men,0
+2025,Other,50-59,Women,0
+2025,Other,60-69,Men,1
+2025,Other,60-69,Women,0
+2025,Other,70-79,Men,0
+2025,Other,70-79,Women,0
+2025,Other,80 and over,Men,1
+2025,Other,80 and over,Women,0
+2025,Unknown,Under 15,Men,0
+2025,Unknown,Under 15,Women,0
+2025,Unknown,15-19,Men,0
+2025,Unknown,15-19,Women,0
+2025,Unknown,20-29,Men,0
+2025,Unknown,20-29,Women,0
+2025,Unknown,30-39,Men,0
+2025,Unknown,30-39,Women,0
+2025,Unknown,40-49,Men,0
+2025,Unknown,40-49,Women,0
+2025,Unknown,50-59,Men,0
+2025,Unknown,50-59,Women,0
+2025,Unknown,60-69,Men,0
+2025,Unknown,60-69,Women,0
+2025,Unknown,70-79,Men,0
+2025,Unknown,70-79,Women,0
+2025,Unknown,80 and over,Men,0
+2025,Unknown,80 and over,Women,0

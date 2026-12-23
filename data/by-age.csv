@@ -1,0 +1,2701 @@
+year,traveller,age,deaths
+1996,All road users,Under 15,68
+1996,All road users,15-19,130
+1996,All road users,20-29,296
+1996,All road users,30-39,160
+1996,All road users,40-49,134
+1996,All road users,50-59,111
+1996,All road users,60-69,91
+1996,All road users,70-79,161
+1996,All road users,80 and over,100
+1996,Cyclists,Under 15,30
+1996,Cyclists,15-19,26
+1996,Cyclists,20-29,10
+1996,Cyclists,30-39,4
+1996,Cyclists,40-49,14
+1996,Cyclists,50-59,20
+1996,Cyclists,60-69,28
+1996,Cyclists,70-79,70
+1996,Cyclists,80 and over,37
+1996,People in cars,Under 15,16
+1996,People in cars,15-19,36
+1996,People in cars,20-29,201
+1996,People in cars,30-39,111
+1996,People in cars,40-49,80
+1996,People in cars,50-59,53
+1996,People in cars,60-69,40
+1996,People in cars,70-79,42
+1996,People in cars,80 and over,30
+1996,Pedestrians,Under 15,12
+1996,Pedestrians,15-19,11
+1996,Pedestrians,20-29,15
+1996,Pedestrians,30-39,8
+1996,Pedestrians,40-49,12
+1996,Pedestrians,50-59,10
+1996,Pedestrians,60-69,14
+1996,Pedestrians,70-79,29
+1996,Pedestrians,80 and over,21
+1996,Mobility scooter users,Under 15,0
+1996,Mobility scooter users,15-19,0
+1996,Mobility scooter users,20-29,0
+1996,Mobility scooter users,30-39,0
+1996,Mobility scooter users,40-49,0
+1996,Mobility scooter users,50-59,0
+1996,Mobility scooter users,60-69,1
+1996,Mobility scooter users,70-79,1
+1996,Mobility scooter users,80 and over,0
+1996,Motorcyclists,Under 15,0
+1996,Motorcyclists,15-19,5
+1996,Motorcyclists,20-29,33
+1996,Motorcyclists,30-39,27
+1996,Motorcyclists,40-49,14
+1996,Motorcyclists,50-59,12
+1996,Motorcyclists,60-69,1
+1996,Motorcyclists,70-79,2
+1996,Motorcyclists,80 and over,0
+1996,Moped riders,Under 15,4
+1996,Moped riders,15-19,47
+1996,Moped riders,20-29,13
+1996,Moped riders,30-39,3
+1996,Moped riders,40-49,4
+1996,Moped riders,50-59,7
+1996,Moped riders,60-69,2
+1996,Moped riders,70-79,11
+1996,Moped riders,80 and over,9
+1996,People in vans and lorries,Under 15,0
+1996,People in vans and lorries,15-19,1
+1996,People in vans and lorries,20-29,6
+1996,People in vans and lorries,30-39,5
+1996,People in vans and lorries,40-49,7
+1996,People in vans and lorries,50-59,5
+1996,People in vans and lorries,60-69,3
+1996,People in vans and lorries,70-79,0
+1996,People in vans and lorries,80 and over,0
+1996,Other,Under 15,3
+1996,Other,15-19,3
+1996,Other,20-29,16
+1996,Other,30-39,1
+1996,Other,40-49,1
+1996,Other,50-59,4
+1996,Other,60-69,0
+1996,Other,70-79,2
+1996,Other,80 and over,1
+1996,Unknown,Under 15,3
+1996,Unknown,15-19,1
+1996,Unknown,20-29,2
+1996,Unknown,30-39,1
+1996,Unknown,40-49,2
+1996,Unknown,50-59,0
+1996,Unknown,60-69,2
+1996,Unknown,70-79,4
+1996,Unknown,80 and over,2
+1997,All road users,Under 15,68
+1997,All road users,15-19,120
+1997,All road users,20-29,283
+1997,All road users,30-39,165
+1997,All road users,40-49,135
+1997,All road users,50-59,116
+1997,All road users,60-69,93
+1997,All road users,70-79,149
+1997,All road users,80 and over,106
+1997,Cyclists,Under 15,35
+1997,Cyclists,15-19,27
+1997,Cyclists,20-29,16
+1997,Cyclists,30-39,15
+1997,Cyclists,40-49,23
+1997,Cyclists,50-59,23
+1997,Cyclists,60-69,31
+1997,Cyclists,70-79,54
+1997,Cyclists,80 and over,40
+1997,People in cars,Under 15,14
+1997,People in cars,15-19,41
+1997,People in cars,20-29,203
+1997,People in cars,30-39,90
+1997,People in cars,40-49,72
+1997,People in cars,50-59,55
+1997,People in cars,60-69,33
+1997,People in cars,70-79,59
+1997,People in cars,80 and over,24
+1997,Pedestrians,Under 15,16
+1997,Pedestrians,15-19,5
+1997,Pedestrians,20-29,8
+1997,Pedestrians,30-39,7
+1997,Pedestrians,40-49,8
+1997,Pedestrians,50-59,21
+1997,Pedestrians,60-69,14
+1997,Pedestrians,70-79,22
+1997,Pedestrians,80 and over,31
+1997,Mobility scooter users,Under 15,0
+1997,Mobility scooter users,15-19,0
+1997,Mobility scooter users,20-29,0
+1997,Mobility scooter users,30-39,0
+1997,Mobility scooter users,40-49,1
+1997,Mobility scooter users,50-59,1
+1997,Mobility scooter users,60-69,3
+1997,Mobility scooter users,70-79,4
+1997,Mobility scooter users,80 and over,3
+1997,Motorcyclists,Under 15,0
+1997,Motorcyclists,15-19,5
+1997,Motorcyclists,20-29,38
+1997,Motorcyclists,30-39,32
+1997,Motorcyclists,40-49,13
+1997,Motorcyclists,50-59,7
+1997,Motorcyclists,60-69,1
+1997,Motorcyclists,70-79,2
+1997,Motorcyclists,80 and over,0
+1997,Moped riders,Under 15,1
+1997,Moped riders,15-19,39
+1997,Moped riders,20-29,6
+1997,Moped riders,30-39,8
+1997,Moped riders,40-49,5
+1997,Moped riders,50-59,4
+1997,Moped riders,60-69,8
+1997,Moped riders,70-79,7
+1997,Moped riders,80 and over,8
+1997,People in vans and lorries,Under 15,1
+1997,People in vans and lorries,15-19,1
+1997,People in vans and lorries,20-29,9
+1997,People in vans and lorries,30-39,9
+1997,People in vans and lorries,40-49,10
+1997,People in vans and lorries,50-59,2
+1997,People in vans and lorries,60-69,2
+1997,People in vans and lorries,70-79,0
+1997,People in vans and lorries,80 and over,0
+1997,Other,Under 15,1
+1997,Other,15-19,2
+1997,Other,20-29,0
+1997,Other,30-39,0
+1997,Other,40-49,1
+1997,Other,50-59,0
+1997,Other,60-69,1
+1997,Other,70-79,0
+1997,Other,80 and over,0
+1997,Unknown,Under 15,0
+1997,Unknown,15-19,0
+1997,Unknown,20-29,3
+1997,Unknown,30-39,4
+1997,Unknown,40-49,2
+1997,Unknown,50-59,3
+1997,Unknown,60-69,0
+1997,Unknown,70-79,1
+1997,Unknown,80 and over,0
+1998,All road users,Under 15,49
+1998,All road users,15-19,126
+1998,All road users,20-29,262
+1998,All road users,30-39,161
+1998,All road users,40-49,121
+1998,All road users,50-59,114
+1998,All road users,60-69,110
+1998,All road users,70-79,134
+1998,All road users,80 and over,72
+1998,Cyclists,Under 15,22
+1998,Cyclists,15-19,19
+1998,Cyclists,20-29,10
+1998,Cyclists,30-39,11
+1998,Cyclists,40-49,12
+1998,Cyclists,50-59,30
+1998,Cyclists,60-69,46
+1998,Cyclists,70-79,37
+1998,Cyclists,80 and over,25
+1998,People in cars,Under 15,17
+1998,People in cars,15-19,46
+1998,People in cars,20-29,192
+1998,People in cars,30-39,103
+1998,People in cars,40-49,65
+1998,People in cars,50-59,52
+1998,People in cars,60-69,45
+1998,People in cars,70-79,61
+1998,People in cars,80 and over,22
+1998,Pedestrians,Under 15,10
+1998,Pedestrians,15-19,8
+1998,Pedestrians,20-29,16
+1998,Pedestrians,30-39,13
+1998,Pedestrians,40-49,11
+1998,Pedestrians,50-59,19
+1998,Pedestrians,60-69,11
+1998,Pedestrians,70-79,25
+1998,Pedestrians,80 and over,20
+1998,Mobility scooter users,Under 15,0
+1998,Mobility scooter users,15-19,0
+1998,Mobility scooter users,20-29,0
+1998,Mobility scooter users,30-39,0
+1998,Mobility scooter users,40-49,0
+1998,Mobility scooter users,50-59,1
+1998,Mobility scooter users,60-69,1
+1998,Mobility scooter users,70-79,1
+1998,Mobility scooter users,80 and over,0
+1998,Motorcyclists,Under 15,0
+1998,Motorcyclists,15-19,2
+1998,Motorcyclists,20-29,28
+1998,Motorcyclists,30-39,23
+1998,Motorcyclists,40-49,22
+1998,Motorcyclists,50-59,4
+1998,Motorcyclists,60-69,1
+1998,Motorcyclists,70-79,3
+1998,Motorcyclists,80 and over,2
+1998,Moped riders,Under 15,0
+1998,Moped riders,15-19,48
+1998,Moped riders,20-29,10
+1998,Moped riders,30-39,6
+1998,Moped riders,40-49,3
+1998,Moped riders,50-59,5
+1998,Moped riders,60-69,3
+1998,Moped riders,70-79,5
+1998,Moped riders,80 and over,2
+1998,People in vans and lorries,Under 15,0
+1998,People in vans and lorries,15-19,2
+1998,People in vans and lorries,20-29,3
+1998,People in vans and lorries,30-39,5
+1998,People in vans and lorries,40-49,8
+1998,People in vans and lorries,50-59,2
+1998,People in vans and lorries,60-69,1
+1998,People in vans and lorries,70-79,0
+1998,People in vans and lorries,80 and over,0
+1998,Other,Under 15,0
+1998,Other,15-19,1
+1998,Other,20-29,3
+1998,Other,30-39,0
+1998,Other,40-49,0
+1998,Other,50-59,1
+1998,Other,60-69,0
+1998,Other,70-79,2
+1998,Other,80 and over,0
+1998,Unknown,Under 15,0
+1998,Unknown,15-19,0
+1998,Unknown,20-29,0
+1998,Unknown,30-39,0
+1998,Unknown,40-49,0
+1998,Unknown,50-59,0
+1998,Unknown,60-69,2
+1998,Unknown,70-79,0
+1998,Unknown,80 and over,1
+1999,All road users,Under 15,83
+1999,All road users,15-19,120
+1999,All road users,20-29,255
+1999,All road users,30-39,158
+1999,All road users,40-49,118
+1999,All road users,50-59,110
+1999,All road users,60-69,105
+1999,All road users,70-79,144
+1999,All road users,80 and over,93
+1999,Cyclists,Under 15,38
+1999,Cyclists,15-19,22
+1999,Cyclists,20-29,10
+1999,Cyclists,30-39,11
+1999,Cyclists,40-49,18
+1999,Cyclists,50-59,27
+1999,Cyclists,60-69,30
+1999,Cyclists,70-79,40
+1999,Cyclists,80 and over,31
+1999,People in cars,Under 15,21
+1999,People in cars,15-19,53
+1999,People in cars,20-29,176
+1999,People in cars,30-39,88
+1999,People in cars,40-49,70
+1999,People in cars,50-59,48
+1999,People in cars,60-69,42
+1999,People in cars,70-79,58
+1999,People in cars,80 and over,31
+1999,Pedestrians,Under 15,20
+1999,Pedestrians,15-19,5
+1999,Pedestrians,20-29,12
+1999,Pedestrians,30-39,8
+1999,Pedestrians,40-49,9
+1999,Pedestrians,50-59,13
+1999,Pedestrians,60-69,17
+1999,Pedestrians,70-79,25
+1999,Pedestrians,80 and over,21
+1999,Mobility scooter users,Under 15,0
+1999,Mobility scooter users,15-19,0
+1999,Mobility scooter users,20-29,1
+1999,Mobility scooter users,30-39,0
+1999,Mobility scooter users,40-49,0
+1999,Mobility scooter users,50-59,0
+1999,Mobility scooter users,60-69,2
+1999,Mobility scooter users,70-79,4
+1999,Mobility scooter users,80 and over,3
+1999,Motorcyclists,Under 15,2
+1999,Motorcyclists,15-19,2
+1999,Motorcyclists,20-29,34
+1999,Motorcyclists,30-39,27
+1999,Motorcyclists,40-49,10
+1999,Motorcyclists,50-59,6
+1999,Motorcyclists,60-69,1
+1999,Motorcyclists,70-79,0
+1999,Motorcyclists,80 and over,1
+1999,Moped riders,Under 15,1
+1999,Moped riders,15-19,35
+1999,Moped riders,20-29,8
+1999,Moped riders,30-39,12
+1999,Moped riders,40-49,5
+1999,Moped riders,50-59,8
+1999,Moped riders,60-69,7
+1999,Moped riders,70-79,14
+1999,Moped riders,80 and over,6
+1999,People in vans and lorries,Under 15,1
+1999,People in vans and lorries,15-19,2
+1999,People in vans and lorries,20-29,12
+1999,People in vans and lorries,30-39,9
+1999,People in vans and lorries,40-49,4
+1999,People in vans and lorries,50-59,8
+1999,People in vans and lorries,60-69,3
+1999,People in vans and lorries,70-79,2
+1999,People in vans and lorries,80 and over,0
+1999,Other,Under 15,0
+1999,Other,15-19,0
+1999,Other,20-29,1
+1999,Other,30-39,2
+1999,Other,40-49,1
+1999,Other,50-59,0
+1999,Other,60-69,0
+1999,Other,70-79,0
+1999,Other,80 and over,0
+1999,Unknown,Under 15,0
+1999,Unknown,15-19,1
+1999,Unknown,20-29,1
+1999,Unknown,30-39,1
+1999,Unknown,40-49,1
+1999,Unknown,50-59,0
+1999,Unknown,60-69,3
+1999,Unknown,70-79,1
+1999,Unknown,80 and over,0
+2000,All road users,Under 15,59
+2000,All road users,15-19,138
+2000,All road users,20-29,256
+2000,All road users,30-39,157
+2000,All road users,40-49,126
+2000,All road users,50-59,121
+2000,All road users,60-69,97
+2000,All road users,70-79,134
+2000,All road users,80 and over,78
+2000,Cyclists,Under 15,30
+2000,Cyclists,15-19,20
+2000,Cyclists,20-29,12
+2000,Cyclists,30-39,19
+2000,Cyclists,40-49,15
+2000,Cyclists,50-59,23
+2000,Cyclists,60-69,34
+2000,Cyclists,70-79,51
+2000,Cyclists,80 and over,29
+2000,People in cars,Under 15,12
+2000,People in cars,15-19,52
+2000,People in cars,20-29,173
+2000,People in cars,30-39,83
+2000,People in cars,40-49,55
+2000,People in cars,50-59,60
+2000,People in cars,60-69,38
+2000,People in cars,70-79,51
+2000,People in cars,80 and over,19
+2000,Pedestrians,Under 15,11
+2000,Pedestrians,15-19,6
+2000,Pedestrians,20-29,15
+2000,Pedestrians,30-39,12
+2000,Pedestrians,40-49,12
+2000,Pedestrians,50-59,10
+2000,Pedestrians,60-69,16
+2000,Pedestrians,70-79,13
+2000,Pedestrians,80 and over,19
+2000,Mobility scooter users,Under 15,0
+2000,Mobility scooter users,15-19,0
+2000,Mobility scooter users,20-29,0
+2000,Mobility scooter users,30-39,0
+2000,Mobility scooter users,40-49,0
+2000,Mobility scooter users,50-59,0
+2000,Mobility scooter users,60-69,0
+2000,Mobility scooter users,70-79,2
+2000,Mobility scooter users,80 and over,4
+2000,Motorcyclists,Under 15,0
+2000,Motorcyclists,15-19,7
+2000,Motorcyclists,20-29,26
+2000,Motorcyclists,30-39,24
+2000,Motorcyclists,40-49,23
+2000,Motorcyclists,50-59,13
+2000,Motorcyclists,60-69,1
+2000,Motorcyclists,70-79,1
+2000,Motorcyclists,80 and over,0
+2000,Moped riders,Under 15,2
+2000,Moped riders,15-19,43
+2000,Moped riders,20-29,13
+2000,Moped riders,30-39,4
+2000,Moped riders,40-49,8
+2000,Moped riders,50-59,6
+2000,Moped riders,60-69,8
+2000,Moped riders,70-79,14
+2000,Moped riders,80 and over,6
+2000,People in vans and lorries,Under 15,4
+2000,People in vans and lorries,15-19,8
+2000,People in vans and lorries,20-29,16
+2000,People in vans and lorries,30-39,15
+2000,People in vans and lorries,40-49,6
+2000,People in vans and lorries,50-59,8
+2000,People in vans and lorries,60-69,0
+2000,People in vans and lorries,70-79,1
+2000,People in vans and lorries,80 and over,0
+2000,Other,Under 15,0
+2000,Other,15-19,2
+2000,Other,20-29,1
+2000,Other,30-39,0
+2000,Other,40-49,5
+2000,Other,50-59,1
+2000,Other,60-69,0
+2000,Other,70-79,0
+2000,Other,80 and over,0
+2000,Unknown,Under 15,0
+2000,Unknown,15-19,0
+2000,Unknown,20-29,0
+2000,Unknown,30-39,0
+2000,Unknown,40-49,2
+2000,Unknown,50-59,0
+2000,Unknown,60-69,0
+2000,Unknown,70-79,1
+2000,Unknown,80 and over,1
+2001,All road users,Under 15,50
+2001,All road users,15-19,104
+2001,All road users,20-29,218
+2001,All road users,30-39,177
+2001,All road users,40-49,117
+2001,All road users,50-59,112
+2001,All road users,60-69,93
+2001,All road users,70-79,124
+2001,All road users,80 and over,88
+2001,Cyclists,Under 15,19
+2001,Cyclists,15-19,18
+2001,Cyclists,20-29,15
+2001,Cyclists,30-39,18
+2001,Cyclists,40-49,20
+2001,Cyclists,50-59,30
+2001,Cyclists,60-69,28
+2001,Cyclists,70-79,48
+2001,Cyclists,80 and over,29
+2001,People in cars,Under 15,15
+2001,People in cars,15-19,46
+2001,People in cars,20-29,142
+2001,People in cars,30-39,91
+2001,People in cars,40-49,58
+2001,People in cars,50-59,46
+2001,People in cars,60-69,40
+2001,People in cars,70-79,45
+2001,People in cars,80 and over,21
+2001,Pedestrians,Under 15,14
+2001,Pedestrians,15-19,11
+2001,Pedestrians,20-29,7
+2001,Pedestrians,30-39,5
+2001,Pedestrians,40-49,11
+2001,Pedestrians,50-59,10
+2001,Pedestrians,60-69,11
+2001,Pedestrians,70-79,18
+2001,Pedestrians,80 and over,28
+2001,Mobility scooter users,Under 15,0
+2001,Mobility scooter users,15-19,0
+2001,Mobility scooter users,20-29,0
+2001,Mobility scooter users,30-39,0
+2001,Mobility scooter users,40-49,0
+2001,Mobility scooter users,50-59,1
+2001,Mobility scooter users,60-69,1
+2001,Mobility scooter users,70-79,1
+2001,Mobility scooter users,80 and over,4
+2001,Motorcyclists,Under 15,1
+2001,Motorcyclists,15-19,3
+2001,Motorcyclists,20-29,22
+2001,Motorcyclists,30-39,39
+2001,Motorcyclists,40-49,13
+2001,Motorcyclists,50-59,5
+2001,Motorcyclists,60-69,2
+2001,Motorcyclists,70-79,0
+2001,Motorcyclists,80 and over,0
+2001,Moped riders,Under 15,1
+2001,Moped riders,15-19,25
+2001,Moped riders,20-29,12
+2001,Moped riders,30-39,5
+2001,Moped riders,40-49,5
+2001,Moped riders,50-59,7
+2001,Moped riders,60-69,7
+2001,Moped riders,70-79,12
+2001,Moped riders,80 and over,4
+2001,People in vans and lorries,Under 15,0
+2001,People in vans and lorries,15-19,1
+2001,People in vans and lorries,20-29,18
+2001,People in vans and lorries,30-39,16
+2001,People in vans and lorries,40-49,9
+2001,People in vans and lorries,50-59,10
+2001,People in vans and lorries,60-69,4
+2001,People in vans and lorries,70-79,0
+2001,People in vans and lorries,80 and over,1
+2001,Other,Under 15,0
+2001,Other,15-19,0
+2001,Other,20-29,1
+2001,Other,30-39,1
+2001,Other,40-49,0
+2001,Other,50-59,2
+2001,Other,60-69,0
+2001,Other,70-79,0
+2001,Other,80 and over,0
+2001,Unknown,Under 15,0
+2001,Unknown,15-19,0
+2001,Unknown,20-29,1
+2001,Unknown,30-39,2
+2001,Unknown,40-49,1
+2001,Unknown,50-59,1
+2001,Unknown,60-69,0
+2001,Unknown,70-79,0
+2001,Unknown,80 and over,1
+2002,All road users,Under 15,41
+2002,All road users,15-19,138
+2002,All road users,20-29,231
+2002,All road users,30-39,150
+2002,All road users,40-49,125
+2002,All road users,50-59,88
+2002,All road users,60-69,73
+2002,All road users,70-79,109
+2002,All road users,80 and over,111
+2002,Cyclists,Under 15,20
+2002,Cyclists,15-19,21
+2002,Cyclists,20-29,16
+2002,Cyclists,30-39,14
+2002,Cyclists,40-49,16
+2002,Cyclists,50-59,15
+2002,Cyclists,60-69,24
+2002,Cyclists,70-79,38
+2002,Cyclists,80 and over,31
+2002,People in cars,Under 15,4
+2002,People in cars,15-19,66
+2002,People in cars,20-29,151
+2002,People in cars,30-39,77
+2002,People in cars,40-49,61
+2002,People in cars,50-59,41
+2002,People in cars,60-69,23
+2002,People in cars,70-79,40
+2002,People in cars,80 and over,40
+2002,Pedestrians,Under 15,16
+2002,Pedestrians,15-19,5
+2002,Pedestrians,20-29,11
+2002,Pedestrians,30-39,7
+2002,Pedestrians,40-49,11
+2002,Pedestrians,50-59,7
+2002,Pedestrians,60-69,11
+2002,Pedestrians,70-79,19
+2002,Pedestrians,80 and over,21
+2002,Mobility scooter users,Under 15,0
+2002,Mobility scooter users,15-19,0
+2002,Mobility scooter users,20-29,0
+2002,Mobility scooter users,30-39,0
+2002,Mobility scooter users,40-49,0
+2002,Mobility scooter users,50-59,1
+2002,Mobility scooter users,60-69,4
+2002,Mobility scooter users,70-79,2
+2002,Mobility scooter users,80 and over,5
+2002,Motorcyclists,Under 15,1
+2002,Motorcyclists,15-19,4
+2002,Motorcyclists,20-29,28
+2002,Motorcyclists,30-39,34
+2002,Motorcyclists,40-49,23
+2002,Motorcyclists,50-59,8
+2002,Motorcyclists,60-69,3
+2002,Motorcyclists,70-79,1
+2002,Motorcyclists,80 and over,0
+2002,Moped riders,Under 15,0
+2002,Moped riders,15-19,37
+2002,Moped riders,20-29,9
+2002,Moped riders,30-39,11
+2002,Moped riders,40-49,6
+2002,Moped riders,50-59,5
+2002,Moped riders,60-69,6
+2002,Moped riders,70-79,6
+2002,Moped riders,80 and over,13
+2002,People in vans and lorries,Under 15,0
+2002,People in vans and lorries,15-19,5
+2002,People in vans and lorries,20-29,15
+2002,People in vans and lorries,30-39,6
+2002,People in vans and lorries,40-49,8
+2002,People in vans and lorries,50-59,11
+2002,People in vans and lorries,60-69,1
+2002,People in vans and lorries,70-79,1
+2002,People in vans and lorries,80 and over,0
+2002,Other,Under 15,0
+2002,Other,15-19,0
+2002,Other,20-29,1
+2002,Other,30-39,1
+2002,Other,40-49,0
+2002,Other,50-59,0
+2002,Other,60-69,1
+2002,Other,70-79,2
+2002,Other,80 and over,1
+2002,Unknown,Under 15,0
+2002,Unknown,15-19,0
+2002,Unknown,20-29,0
+2002,Unknown,30-39,0
+2002,Unknown,40-49,0
+2002,Unknown,50-59,0
+2002,Unknown,60-69,0
+2002,Unknown,70-79,0
+2002,Unknown,80 and over,0
+2003,All road users,Under 15,64
+2003,All road users,15-19,115
+2003,All road users,20-29,214
+2003,All road users,30-39,162
+2003,All road users,40-49,120
+2003,All road users,50-59,98
+2003,All road users,60-69,110
+2003,All road users,70-79,105
+2003,All road users,80 and over,100
+2003,Cyclists,Under 15,21
+2003,Cyclists,15-19,15
+2003,Cyclists,20-29,9
+2003,Cyclists,30-39,13
+2003,Cyclists,40-49,12
+2003,Cyclists,50-59,25
+2003,Cyclists,60-69,41
+2003,Cyclists,70-79,47
+2003,Cyclists,80 and over,36
+2003,People in cars,Under 15,18
+2003,People in cars,15-19,59
+2003,People in cars,20-29,143
+2003,People in cars,30-39,84
+2003,People in cars,40-49,60
+2003,People in cars,50-59,37
+2003,People in cars,60-69,41
+2003,People in cars,70-79,28
+2003,People in cars,80 and over,26
+2003,Pedestrians,Under 15,17
+2003,Pedestrians,15-19,4
+2003,Pedestrians,20-29,6
+2003,Pedestrians,30-39,10
+2003,Pedestrians,40-49,10
+2003,Pedestrians,50-59,10
+2003,Pedestrians,60-69,14
+2003,Pedestrians,70-79,14
+2003,Pedestrians,80 and over,22
+2003,Mobility scooter users,Under 15,0
+2003,Mobility scooter users,15-19,0
+2003,Mobility scooter users,20-29,0
+2003,Mobility scooter users,30-39,0
+2003,Mobility scooter users,40-49,0
+2003,Mobility scooter users,50-59,1
+2003,Mobility scooter users,60-69,0
+2003,Mobility scooter users,70-79,5
+2003,Mobility scooter users,80 and over,6
+2003,Motorcyclists,Under 15,0
+2003,Motorcyclists,15-19,2
+2003,Motorcyclists,20-29,36
+2003,Motorcyclists,30-39,28
+2003,Motorcyclists,40-49,19
+2003,Motorcyclists,50-59,10
+2003,Motorcyclists,60-69,1
+2003,Motorcyclists,70-79,0
+2003,Motorcyclists,80 and over,0
+2003,Moped riders,Under 15,2
+2003,Moped riders,15-19,29
+2003,Moped riders,20-29,10
+2003,Moped riders,30-39,13
+2003,Moped riders,40-49,3
+2003,Moped riders,50-59,4
+2003,Moped riders,60-69,7
+2003,Moped riders,70-79,10
+2003,Moped riders,80 and over,9
+2003,People in vans and lorries,Under 15,3
+2003,People in vans and lorries,15-19,6
+2003,People in vans and lorries,20-29,10
+2003,People in vans and lorries,30-39,12
+2003,People in vans and lorries,40-49,14
+2003,People in vans and lorries,50-59,11
+2003,People in vans and lorries,60-69,4
+2003,People in vans and lorries,70-79,0
+2003,People in vans and lorries,80 and over,1
+2003,Other,Under 15,3
+2003,Other,15-19,0
+2003,Other,20-29,0
+2003,Other,30-39,2
+2003,Other,40-49,2
+2003,Other,50-59,0
+2003,Other,60-69,2
+2003,Other,70-79,1
+2003,Other,80 and over,0
+2003,Unknown,Under 15,0
+2003,Unknown,15-19,0
+2003,Unknown,20-29,0
+2003,Unknown,30-39,0
+2003,Unknown,40-49,0
+2003,Unknown,50-59,0
+2003,Unknown,60-69,0
+2003,Unknown,70-79,0
+2003,Unknown,80 and over,0
+2004,All road users,Under 15,36
+2004,All road users,15-19,85
+2004,All road users,20-29,182
+2004,All road users,30-39,103
+2004,All road users,40-49,104
+2004,All road users,50-59,94
+2004,All road users,60-69,72
+2004,All road users,70-79,104
+2004,All road users,80 and over,101
+2004,Cyclists,Under 15,22
+2004,Cyclists,15-19,11
+2004,Cyclists,20-29,13
+2004,Cyclists,30-39,8
+2004,Cyclists,40-49,14
+2004,Cyclists,50-59,22
+2004,Cyclists,60-69,24
+2004,Cyclists,70-79,37
+2004,Cyclists,80 and over,29
+2004,People in cars,Under 15,5
+2004,People in cars,15-19,44
+2004,People in cars,20-29,117
+2004,People in cars,30-39,61
+2004,People in cars,40-49,47
+2004,People in cars,50-59,43
+2004,People in cars,60-69,31
+2004,People in cars,70-79,38
+2004,People in cars,80 and over,34
+2004,Pedestrians,Under 15,6
+2004,Pedestrians,15-19,3
+2004,Pedestrians,20-29,8
+2004,Pedestrians,30-39,6
+2004,Pedestrians,40-49,10
+2004,Pedestrians,50-59,8
+2004,Pedestrians,60-69,3
+2004,Pedestrians,70-79,13
+2004,Pedestrians,80 and over,20
+2004,Mobility scooter users,Under 15,1
+2004,Mobility scooter users,15-19,0
+2004,Mobility scooter users,20-29,1
+2004,Mobility scooter users,30-39,0
+2004,Mobility scooter users,40-49,2
+2004,Mobility scooter users,50-59,1
+2004,Mobility scooter users,60-69,5
+2004,Mobility scooter users,70-79,5
+2004,Mobility scooter users,80 and over,14
+2004,Motorcyclists,Under 15,1
+2004,Motorcyclists,15-19,3
+2004,Motorcyclists,20-29,31
+2004,Motorcyclists,30-39,22
+2004,Motorcyclists,40-49,19
+2004,Motorcyclists,50-59,13
+2004,Motorcyclists,60-69,2
+2004,Motorcyclists,70-79,0
+2004,Motorcyclists,80 and over,0
+2004,Moped riders,Under 15,0
+2004,Moped riders,15-19,21
+2004,Moped riders,20-29,7
+2004,Moped riders,30-39,1
+2004,Moped riders,40-49,6
+2004,Moped riders,50-59,4
+2004,Moped riders,60-69,5
+2004,Moped riders,70-79,10
+2004,Moped riders,80 and over,4
+2004,People in vans and lorries,Under 15,0
+2004,People in vans and lorries,15-19,2
+2004,People in vans and lorries,20-29,4
+2004,People in vans and lorries,30-39,5
+2004,People in vans and lorries,40-49,6
+2004,People in vans and lorries,50-59,3
+2004,People in vans and lorries,60-69,1
+2004,People in vans and lorries,70-79,1
+2004,People in vans and lorries,80 and over,0
+2004,Other,Under 15,1
+2004,Other,15-19,1
+2004,Other,20-29,1
+2004,Other,30-39,0
+2004,Other,40-49,0
+2004,Other,50-59,0
+2004,Other,60-69,1
+2004,Other,70-79,0
+2004,Other,80 and over,0
+2004,Unknown,Under 15,0
+2004,Unknown,15-19,0
+2004,Unknown,20-29,0
+2004,Unknown,30-39,0
+2004,Unknown,40-49,0
+2004,Unknown,50-59,0
+2004,Unknown,60-69,0
+2004,Unknown,70-79,0
+2004,Unknown,80 and over,0
+2005,All road users,Under 15,31
+2005,All road users,15-19,71
+2005,All road users,20-29,140
+2005,All road users,30-39,115
+2005,All road users,40-49,102
+2005,All road users,50-59,99
+2005,All road users,60-69,66
+2005,All road users,70-79,110
+2005,All road users,80 and over,83
+2005,Cyclists,Under 15,14
+2005,Cyclists,15-19,12
+2005,Cyclists,20-29,12
+2005,Cyclists,30-39,9
+2005,Cyclists,40-49,16
+2005,Cyclists,50-59,22
+2005,Cyclists,60-69,23
+2005,Cyclists,70-79,44
+2005,Cyclists,80 and over,29
+2005,People in cars,Under 15,8
+2005,People in cars,15-19,32
+2005,People in cars,20-29,97
+2005,People in cars,30-39,60
+2005,People in cars,40-49,42
+2005,People in cars,50-59,36
+2005,People in cars,60-69,26
+2005,People in cars,70-79,34
+2005,People in cars,80 and over,21
+2005,Pedestrians,Under 15,9
+2005,Pedestrians,15-19,4
+2005,Pedestrians,20-29,7
+2005,Pedestrians,30-39,7
+2005,Pedestrians,40-49,5
+2005,Pedestrians,50-59,14
+2005,Pedestrians,60-69,7
+2005,Pedestrians,70-79,17
+2005,Pedestrians,80 and over,19
+2005,Mobility scooter users,Under 15,0
+2005,Mobility scooter users,15-19,0
+2005,Mobility scooter users,20-29,0
+2005,Mobility scooter users,30-39,0
+2005,Mobility scooter users,40-49,1
+2005,Mobility scooter users,50-59,1
+2005,Mobility scooter users,60-69,4
+2005,Mobility scooter users,70-79,5
+2005,Mobility scooter users,80 and over,5
+2005,Motorcyclists,Under 15,0
+2005,Motorcyclists,15-19,1
+2005,Motorcyclists,20-29,12
+2005,Motorcyclists,30-39,29
+2005,Motorcyclists,40-49,21
+2005,Motorcyclists,50-59,11
+2005,Motorcyclists,60-69,3
+2005,Motorcyclists,70-79,1
+2005,Motorcyclists,80 and over,0
+2005,Moped riders,Under 15,0
+2005,Moped riders,15-19,22
+2005,Moped riders,20-29,6
+2005,Moped riders,30-39,5
+2005,Moped riders,40-49,5
+2005,Moped riders,50-59,7
+2005,Moped riders,60-69,2
+2005,Moped riders,70-79,8
+2005,Moped riders,80 and over,7
+2005,People in vans and lorries,Under 15,0
+2005,People in vans and lorries,15-19,0
+2005,People in vans and lorries,20-29,5
+2005,People in vans and lorries,30-39,5
+2005,People in vans and lorries,40-49,7
+2005,People in vans and lorries,50-59,7
+2005,People in vans and lorries,60-69,1
+2005,People in vans and lorries,70-79,0
+2005,People in vans and lorries,80 and over,1
+2005,Other,Under 15,0
+2005,Other,15-19,0
+2005,Other,20-29,1
+2005,Other,30-39,0
+2005,Other,40-49,4
+2005,Other,50-59,1
+2005,Other,60-69,0
+2005,Other,70-79,0
+2005,Other,80 and over,0
+2005,Unknown,Under 15,0
+2005,Unknown,15-19,0
+2005,Unknown,20-29,0
+2005,Unknown,30-39,0
+2005,Unknown,40-49,1
+2005,Unknown,50-59,0
+2005,Unknown,60-69,0
+2005,Unknown,70-79,1
+2005,Unknown,80 and over,1
+2006,All road users,Under 15,37
+2006,All road users,15-19,64
+2006,All road users,20-29,137
+2006,All road users,30-39,91
+2006,All road users,40-49,113
+2006,All road users,50-59,80
+2006,All road users,60-69,90
+2006,All road users,70-79,101
+2006,All road users,80 and over,98
+2006,Cyclists,Under 15,17
+2006,Cyclists,15-19,16
+2006,Cyclists,20-29,3
+2006,Cyclists,30-39,8
+2006,Cyclists,40-49,22
+2006,Cyclists,50-59,22
+2006,Cyclists,60-69,39
+2006,Cyclists,70-79,44
+2006,Cyclists,80 and over,45
+2006,People in cars,Under 15,13
+2006,People in cars,15-19,26
+2006,People in cars,20-29,92
+2006,People in cars,30-39,54
+2006,People in cars,40-49,48
+2006,People in cars,50-59,29
+2006,People in cars,60-69,27
+2006,People in cars,70-79,29
+2006,People in cars,80 and over,22
+2006,Pedestrians,Under 15,7
+2006,Pedestrians,15-19,2
+2006,Pedestrians,20-29,7
+2006,Pedestrians,30-39,4
+2006,Pedestrians,40-49,10
+2006,Pedestrians,50-59,8
+2006,Pedestrians,60-69,9
+2006,Pedestrians,70-79,11
+2006,Pedestrians,80 and over,15
+2006,Mobility scooter users,Under 15,0
+2006,Mobility scooter users,15-19,0
+2006,Mobility scooter users,20-29,0
+2006,Mobility scooter users,30-39,0
+2006,Mobility scooter users,40-49,3
+2006,Mobility scooter users,50-59,1
+2006,Mobility scooter users,60-69,0
+2006,Mobility scooter users,70-79,6
+2006,Mobility scooter users,80 and over,11
+2006,Motorcyclists,Under 15,0
+2006,Motorcyclists,15-19,1
+2006,Motorcyclists,20-29,15
+2006,Motorcyclists,30-39,15
+2006,Motorcyclists,40-49,15
+2006,Motorcyclists,50-59,7
+2006,Motorcyclists,60-69,5
+2006,Motorcyclists,70-79,1
+2006,Motorcyclists,80 and over,0
+2006,Moped riders,Under 15,0
+2006,Moped riders,15-19,15
+2006,Moped riders,20-29,14
+2006,Moped riders,30-39,7
+2006,Moped riders,40-49,5
+2006,Moped riders,50-59,3
+2006,Moped riders,60-69,9
+2006,Moped riders,70-79,9
+2006,Moped riders,80 and over,4
+2006,People in vans and lorries,Under 15,0
+2006,People in vans and lorries,15-19,2
+2006,People in vans and lorries,20-29,6
+2006,People in vans and lorries,30-39,3
+2006,People in vans and lorries,40-49,7
+2006,People in vans and lorries,50-59,10
+2006,People in vans and lorries,60-69,1
+2006,People in vans and lorries,70-79,1
+2006,People in vans and lorries,80 and over,0
+2006,Other,Under 15,0
+2006,Other,15-19,2
+2006,Other,20-29,0
+2006,Other,30-39,0
+2006,Other,40-49,3
+2006,Other,50-59,0
+2006,Other,60-69,0
+2006,Other,70-79,0
+2006,Other,80 and over,1
+2006,Unknown,Under 15,0
+2006,Unknown,15-19,0
+2006,Unknown,20-29,0
+2006,Unknown,30-39,0
+2006,Unknown,40-49,0
+2006,Unknown,50-59,0
+2006,Unknown,60-69,0
+2006,Unknown,70-79,0
+2006,Unknown,80 and over,0
+2007,All road users,Under 15,36
+2007,All road users,15-19,79
+2007,All road users,20-29,149
+2007,All road users,30-39,95
+2007,All road users,40-49,85
+2007,All road users,50-59,88
+2007,All road users,60-69,71
+2007,All road users,70-79,99
+2007,All road users,80 and over,89
+2007,Cyclists,Under 15,16
+2007,Cyclists,15-19,15
+2007,Cyclists,20-29,12
+2007,Cyclists,30-39,5
+2007,Cyclists,40-49,17
+2007,Cyclists,50-59,17
+2007,Cyclists,60-69,19
+2007,Cyclists,70-79,45
+2007,Cyclists,80 and over,43
+2007,People in cars,Under 15,6
+2007,People in cars,15-19,28
+2007,People in cars,20-29,89
+2007,People in cars,30-39,52
+2007,People in cars,40-49,35
+2007,People in cars,50-59,37
+2007,People in cars,60-69,25
+2007,People in cars,70-79,28
+2007,People in cars,80 and over,17
+2007,Pedestrians,Under 15,8
+2007,Pedestrians,15-19,5
+2007,Pedestrians,20-29,9
+2007,Pedestrians,30-39,11
+2007,Pedestrians,40-49,4
+2007,Pedestrians,50-59,14
+2007,Pedestrians,60-69,13
+2007,Pedestrians,70-79,15
+2007,Pedestrians,80 and over,12
+2007,Mobility scooter users,Under 15,0
+2007,Mobility scooter users,15-19,0
+2007,Mobility scooter users,20-29,0
+2007,Mobility scooter users,30-39,0
+2007,Mobility scooter users,40-49,2
+2007,Mobility scooter users,50-59,0
+2007,Mobility scooter users,60-69,1
+2007,Mobility scooter users,70-79,3
+2007,Mobility scooter users,80 and over,7
+2007,Motorcyclists,Under 15,0
+2007,Motorcyclists,15-19,2
+2007,Motorcyclists,20-29,21
+2007,Motorcyclists,30-39,13
+2007,Motorcyclists,40-49,17
+2007,Motorcyclists,50-59,11
+2007,Motorcyclists,60-69,1
+2007,Motorcyclists,70-79,0
+2007,Motorcyclists,80 and over,0
+2007,Moped riders,Under 15,3
+2007,Moped riders,15-19,25
+2007,Moped riders,20-29,8
+2007,Moped riders,30-39,4
+2007,Moped riders,40-49,3
+2007,Moped riders,50-59,6
+2007,Moped riders,60-69,6
+2007,Moped riders,70-79,4
+2007,Moped riders,80 and over,8
+2007,People in vans and lorries,Under 15,1
+2007,People in vans and lorries,15-19,3
+2007,People in vans and lorries,20-29,10
+2007,People in vans and lorries,30-39,10
+2007,People in vans and lorries,40-49,7
+2007,People in vans and lorries,50-59,3
+2007,People in vans and lorries,60-69,4
+2007,People in vans and lorries,70-79,3
+2007,People in vans and lorries,80 and over,2
+2007,Other,Under 15,2
+2007,Other,15-19,1
+2007,Other,20-29,0
+2007,Other,30-39,0
+2007,Other,40-49,0
+2007,Other,50-59,0
+2007,Other,60-69,1
+2007,Other,70-79,1
+2007,Other,80 and over,0
+2007,Unknown,Under 15,0
+2007,Unknown,15-19,0
+2007,Unknown,20-29,0
+2007,Unknown,30-39,0
+2007,Unknown,40-49,0
+2007,Unknown,50-59,0
+2007,Unknown,60-69,1
+2007,Unknown,70-79,0
+2007,Unknown,80 and over,0
+2008,All road users,Under 15,25
+2008,All road users,15-19,66
+2008,All road users,20-29,129
+2008,All road users,30-39,96
+2008,All road users,40-49,89
+2008,All road users,50-59,95
+2008,All road users,60-69,68
+2008,All road users,70-79,101
+2008,All road users,80 and over,81
+2008,Cyclists,Under 15,13
+2008,Cyclists,15-19,12
+2008,Cyclists,20-29,7
+2008,Cyclists,30-39,7
+2008,Cyclists,40-49,15
+2008,Cyclists,50-59,20
+2008,Cyclists,60-69,28
+2008,Cyclists,70-79,47
+2008,Cyclists,80 and over,32
+2008,People in cars,Under 15,7
+2008,People in cars,15-19,30
+2008,People in cars,20-29,88
+2008,People in cars,30-39,58
+2008,People in cars,40-49,30
+2008,People in cars,50-59,32
+2008,People in cars,60-69,22
+2008,People in cars,70-79,31
+2008,People in cars,80 and over,19
+2008,Pedestrians,Under 15,3
+2008,Pedestrians,15-19,4
+2008,Pedestrians,20-29,4
+2008,Pedestrians,30-39,4
+2008,Pedestrians,40-49,9
+2008,Pedestrians,50-59,8
+2008,Pedestrians,60-69,6
+2008,Pedestrians,70-79,11
+2008,Pedestrians,80 and over,13
+2008,Mobility scooter users,Under 15,1
+2008,Mobility scooter users,15-19,0
+2008,Mobility scooter users,20-29,0
+2008,Mobility scooter users,30-39,0
+2008,Mobility scooter users,40-49,1
+2008,Mobility scooter users,50-59,4
+2008,Mobility scooter users,60-69,0
+2008,Mobility scooter users,70-79,5
+2008,Mobility scooter users,80 and over,11
+2008,Motorcyclists,Under 15,0
+2008,Motorcyclists,15-19,2
+2008,Motorcyclists,20-29,17
+2008,Motorcyclists,30-39,13
+2008,Motorcyclists,40-49,19
+2008,Motorcyclists,50-59,14
+2008,Motorcyclists,60-69,2
+2008,Motorcyclists,70-79,0
+2008,Motorcyclists,80 and over,0
+2008,Moped riders,Under 15,0
+2008,Moped riders,15-19,18
+2008,Moped riders,20-29,6
+2008,Moped riders,30-39,5
+2008,Moped riders,40-49,4
+2008,Moped riders,50-59,6
+2008,Moped riders,60-69,4
+2008,Moped riders,70-79,6
+2008,Moped riders,80 and over,5
+2008,People in vans and lorries,Under 15,1
+2008,People in vans and lorries,15-19,0
+2008,People in vans and lorries,20-29,7
+2008,People in vans and lorries,30-39,7
+2008,People in vans and lorries,40-49,10
+2008,People in vans and lorries,50-59,10
+2008,People in vans and lorries,60-69,3
+2008,People in vans and lorries,70-79,0
+2008,People in vans and lorries,80 and over,1
+2008,Other,Under 15,0
+2008,Other,15-19,0
+2008,Other,20-29,0
+2008,Other,30-39,2
+2008,Other,40-49,0
+2008,Other,50-59,1
+2008,Other,60-69,2
+2008,Other,70-79,1
+2008,Other,80 and over,0
+2008,Unknown,Under 15,0
+2008,Unknown,15-19,0
+2008,Unknown,20-29,0
+2008,Unknown,30-39,0
+2008,Unknown,40-49,1
+2008,Unknown,50-59,0
+2008,Unknown,60-69,1
+2008,Unknown,70-79,0
+2008,Unknown,80 and over,0
+2009,All road users,Under 15,24
+2009,All road users,15-19,69
+2009,All road users,20-29,134
+2009,All road users,30-39,83
+2009,All road users,40-49,69
+2009,All road users,50-59,68
+2009,All road users,60-69,75
+2009,All road users,70-79,91
+2009,All road users,80 and over,107
+2009,Cyclists,Under 15,16
+2009,Cyclists,15-19,10
+2009,Cyclists,20-29,8
+2009,Cyclists,30-39,7
+2009,Cyclists,40-49,10
+2009,Cyclists,50-59,19
+2009,Cyclists,60-69,33
+2009,Cyclists,70-79,44
+2009,Cyclists,80 and over,38
+2009,People in cars,Under 15,1
+2009,People in cars,15-19,36
+2009,People in cars,20-29,82
+2009,People in cars,30-39,40
+2009,People in cars,40-49,31
+2009,People in cars,50-59,25
+2009,People in cars,60-69,21
+2009,People in cars,70-79,27
+2009,People in cars,80 and over,33
+2009,Pedestrians,Under 15,7
+2009,Pedestrians,15-19,5
+2009,Pedestrians,20-29,7
+2009,Pedestrians,30-39,5
+2009,Pedestrians,40-49,8
+2009,Pedestrians,50-59,5
+2009,Pedestrians,60-69,6
+2009,Pedestrians,70-79,10
+2009,Pedestrians,80 and over,15
+2009,Mobility scooter users,Under 15,0
+2009,Mobility scooter users,15-19,0
+2009,Mobility scooter users,20-29,0
+2009,Mobility scooter users,30-39,0
+2009,Mobility scooter users,40-49,0
+2009,Mobility scooter users,50-59,1
+2009,Mobility scooter users,60-69,2
+2009,Mobility scooter users,70-79,2
+2009,Mobility scooter users,80 and over,7
+2009,Motorcyclists,Under 15,0
+2009,Motorcyclists,15-19,1
+2009,Motorcyclists,20-29,23
+2009,Motorcyclists,30-39,22
+2009,Motorcyclists,40-49,9
+2009,Motorcyclists,50-59,9
+2009,Motorcyclists,60-69,5
+2009,Motorcyclists,70-79,1
+2009,Motorcyclists,80 and over,0
+2009,Moped riders,Under 15,0
+2009,Moped riders,15-19,14
+2009,Moped riders,20-29,7
+2009,Moped riders,30-39,2
+2009,Moped riders,40-49,7
+2009,Moped riders,50-59,3
+2009,Moped riders,60-69,4
+2009,Moped riders,70-79,7
+2009,Moped riders,80 and over,11
+2009,People in vans and lorries,Under 15,0
+2009,People in vans and lorries,15-19,3
+2009,People in vans and lorries,20-29,7
+2009,People in vans and lorries,30-39,6
+2009,People in vans and lorries,40-49,3
+2009,People in vans and lorries,50-59,5
+2009,People in vans and lorries,60-69,3
+2009,People in vans and lorries,70-79,0
+2009,People in vans and lorries,80 and over,1
+2009,Other,Under 15,0
+2009,Other,15-19,0
+2009,Other,20-29,0
+2009,Other,30-39,0
+2009,Other,40-49,0
+2009,Other,50-59,1
+2009,Other,60-69,0
+2009,Other,70-79,0
+2009,Other,80 and over,0
+2009,Unknown,Under 15,0
+2009,Unknown,15-19,0
+2009,Unknown,20-29,0
+2009,Unknown,30-39,1
+2009,Unknown,40-49,1
+2009,Unknown,50-59,0
+2009,Unknown,60-69,1
+2009,Unknown,70-79,0
+2009,Unknown,80 and over,2
+2010,All road users,Under 15,18
+2010,All road users,15-19,46
+2010,All road users,20-29,114
+2010,All road users,30-39,69
+2010,All road users,40-49,78
+2010,All road users,50-59,72
+2010,All road users,60-69,66
+2010,All road users,70-79,83
+2010,All road users,80 and over,94
+2010,Cyclists,Under 15,9
+2010,Cyclists,15-19,10
+2010,Cyclists,20-29,8
+2010,Cyclists,30-39,5
+2010,Cyclists,40-49,11
+2010,Cyclists,50-59,16
+2010,Cyclists,60-69,23
+2010,Cyclists,70-79,42
+2010,Cyclists,80 and over,38
+2010,People in cars,Under 15,5
+2010,People in cars,15-19,19
+2010,People in cars,20-29,68
+2010,People in cars,30-39,41
+2010,People in cars,40-49,34
+2010,People in cars,50-59,18
+2010,People in cars,60-69,17
+2010,People in cars,70-79,21
+2010,People in cars,80 and over,23
+2010,Pedestrians,Under 15,4
+2010,Pedestrians,15-19,1
+2010,Pedestrians,20-29,9
+2010,Pedestrians,30-39,6
+2010,Pedestrians,40-49,7
+2010,Pedestrians,50-59,12
+2010,Pedestrians,60-69,5
+2010,Pedestrians,70-79,10
+2010,Pedestrians,80 and over,18
+2010,Mobility scooter users,Under 15,0
+2010,Mobility scooter users,15-19,0
+2010,Mobility scooter users,20-29,0
+2010,Mobility scooter users,30-39,0
+2010,Mobility scooter users,40-49,0
+2010,Mobility scooter users,50-59,4
+2010,Mobility scooter users,60-69,5
+2010,Mobility scooter users,70-79,1
+2010,Mobility scooter users,80 and over,9
+2010,Motorcyclists,Under 15,0
+2010,Motorcyclists,15-19,2
+2010,Motorcyclists,20-29,15
+2010,Motorcyclists,30-39,11
+2010,Motorcyclists,40-49,16
+2010,Motorcyclists,50-59,16
+2010,Motorcyclists,60-69,2
+2010,Motorcyclists,70-79,1
+2010,Motorcyclists,80 and over,0
+2010,Moped riders,Under 15,0
+2010,Moped riders,15-19,10
+2010,Moped riders,20-29,6
+2010,Moped riders,30-39,3
+2010,Moped riders,40-49,4
+2010,Moped riders,50-59,1
+2010,Moped riders,60-69,9
+2010,Moped riders,70-79,4
+2010,Moped riders,80 and over,6
+2010,People in vans and lorries,Under 15,0
+2010,People in vans and lorries,15-19,3
+2010,People in vans and lorries,20-29,6
+2010,People in vans and lorries,30-39,3
+2010,People in vans and lorries,40-49,5
+2010,People in vans and lorries,50-59,5
+2010,People in vans and lorries,60-69,4
+2010,People in vans and lorries,70-79,1
+2010,People in vans and lorries,80 and over,0
+2010,Other,Under 15,0
+2010,Other,15-19,1
+2010,Other,20-29,1
+2010,Other,30-39,0
+2010,Other,40-49,1
+2010,Other,50-59,0
+2010,Other,60-69,1
+2010,Other,70-79,3
+2010,Other,80 and over,0
+2010,Unknown,Under 15,0
+2010,Unknown,15-19,0
+2010,Unknown,20-29,1
+2010,Unknown,30-39,0
+2010,Unknown,40-49,0
+2010,Unknown,50-59,0
+2010,Unknown,60-69,0
+2010,Unknown,70-79,0
+2010,Unknown,80 and over,0
+2011,All road users,Under 15,19
+2011,All road users,15-19,45
+2011,All road users,20-29,99
+2011,All road users,30-39,58
+2011,All road users,40-49,73
+2011,All road users,50-59,67
+2011,All road users,60-69,74
+2011,All road users,70-79,100
+2011,All road users,80 and over,126
+2011,Cyclists,Under 15,10
+2011,Cyclists,15-19,11
+2011,Cyclists,20-29,9
+2011,Cyclists,30-39,2
+2011,Cyclists,40-49,14
+2011,Cyclists,50-59,17
+2011,Cyclists,60-69,32
+2011,Cyclists,70-79,46
+2011,Cyclists,80 and over,59
+2011,People in cars,Under 15,4
+2011,People in cars,15-19,17
+2011,People in cars,20-29,56
+2011,People in cars,30-39,31
+2011,People in cars,40-49,30
+2011,People in cars,50-59,20
+2011,People in cars,60-69,20
+2011,People in cars,70-79,25
+2011,People in cars,80 and over,28
+2011,Pedestrians,Under 15,3
+2011,Pedestrians,15-19,4
+2011,Pedestrians,20-29,8
+2011,Pedestrians,30-39,7
+2011,Pedestrians,40-49,4
+2011,Pedestrians,50-59,8
+2011,Pedestrians,60-69,6
+2011,Pedestrians,70-79,14
+2011,Pedestrians,80 and over,20
+2011,Mobility scooter users,Under 15,0
+2011,Mobility scooter users,15-19,0
+2011,Mobility scooter users,20-29,0
+2011,Mobility scooter users,30-39,0
+2011,Mobility scooter users,40-49,0
+2011,Mobility scooter users,50-59,2
+2011,Mobility scooter users,60-69,3
+2011,Mobility scooter users,70-79,9
+2011,Mobility scooter users,80 and over,15
+2011,Motorcyclists,Under 15,0
+2011,Motorcyclists,15-19,0
+2011,Motorcyclists,20-29,19
+2011,Motorcyclists,30-39,8
+2011,Motorcyclists,40-49,12
+2011,Motorcyclists,50-59,11
+2011,Motorcyclists,60-69,2
+2011,Motorcyclists,70-79,0
+2011,Motorcyclists,80 and over,0
+2011,Moped riders,Under 15,1
+2011,Moped riders,15-19,12
+2011,Moped riders,20-29,4
+2011,Moped riders,30-39,3
+2011,Moped riders,40-49,7
+2011,Moped riders,50-59,5
+2011,Moped riders,60-69,4
+2011,Moped riders,70-79,5
+2011,Moped riders,80 and over,4
+2011,People in vans and lorries,Under 15,0
+2011,People in vans and lorries,15-19,0
+2011,People in vans and lorries,20-29,2
+2011,People in vans and lorries,30-39,7
+2011,People in vans and lorries,40-49,5
+2011,People in vans and lorries,50-59,2
+2011,People in vans and lorries,60-69,5
+2011,People in vans and lorries,70-79,1
+2011,People in vans and lorries,80 and over,0
+2011,Other,Under 15,0
+2011,Other,15-19,1
+2011,Other,20-29,1
+2011,Other,30-39,0
+2011,Other,40-49,1
+2011,Other,50-59,2
+2011,Other,60-69,2
+2011,Other,70-79,0
+2011,Other,80 and over,0
+2011,Unknown,Under 15,1
+2011,Unknown,15-19,0
+2011,Unknown,20-29,0
+2011,Unknown,30-39,0
+2011,Unknown,40-49,0
+2011,Unknown,50-59,0
+2011,Unknown,60-69,0
+2011,Unknown,70-79,0
+2011,Unknown,80 and over,0
+2012,All road users,Under 15,25
+2012,All road users,15-19,29
+2012,All road users,20-29,106
+2012,All road users,30-39,64
+2012,All road users,40-49,77
+2012,All road users,50-59,70
+2012,All road users,60-69,77
+2012,All road users,70-79,107
+2012,All road users,80 and over,95
+2012,Cyclists,Under 15,13
+2012,Cyclists,15-19,8
+2012,Cyclists,20-29,5
+2012,Cyclists,30-39,5
+2012,Cyclists,40-49,15
+2012,Cyclists,50-59,12
+2012,Cyclists,60-69,35
+2012,Cyclists,70-79,61
+2012,Cyclists,80 and over,46
+2012,People in cars,Under 15,6
+2012,People in cars,15-19,12
+2012,People in cars,20-29,69
+2012,People in cars,30-39,29
+2012,People in cars,40-49,33
+2012,People in cars,50-59,25
+2012,People in cars,60-69,20
+2012,People in cars,70-79,19
+2012,People in cars,80 and over,19
+2012,Pedestrians,Under 15,5
+2012,Pedestrians,15-19,4
+2012,Pedestrians,20-29,8
+2012,Pedestrians,30-39,7
+2012,Pedestrians,40-49,4
+2012,Pedestrians,50-59,8
+2012,Pedestrians,60-69,7
+2012,Pedestrians,70-79,13
+2012,Pedestrians,80 and over,12
+2012,Mobility scooter users,Under 15,0
+2012,Mobility scooter users,15-19,0
+2012,Mobility scooter users,20-29,0
+2012,Mobility scooter users,30-39,1
+2012,Mobility scooter users,40-49,0
+2012,Mobility scooter users,50-59,1
+2012,Mobility scooter users,60-69,4
+2012,Mobility scooter users,70-79,4
+2012,Mobility scooter users,80 and over,13
+2012,Motorcyclists,Under 15,0
+2012,Motorcyclists,15-19,0
+2012,Motorcyclists,20-29,11
+2012,Motorcyclists,30-39,14
+2012,Motorcyclists,40-49,16
+2012,Motorcyclists,50-59,10
+2012,Motorcyclists,60-69,1
+2012,Motorcyclists,70-79,2
+2012,Motorcyclists,80 and over,0
+2012,Moped riders,Under 15,0
+2012,Moped riders,15-19,4
+2012,Moped riders,20-29,6
+2012,Moped riders,30-39,4
+2012,Moped riders,40-49,5
+2012,Moped riders,50-59,11
+2012,Moped riders,60-69,7
+2012,Moped riders,70-79,8
+2012,Moped riders,80 and over,5
+2012,People in vans and lorries,Under 15,1
+2012,People in vans and lorries,15-19,0
+2012,People in vans and lorries,20-29,5
+2012,People in vans and lorries,30-39,4
+2012,People in vans and lorries,40-49,3
+2012,People in vans and lorries,50-59,3
+2012,People in vans and lorries,60-69,3
+2012,People in vans and lorries,70-79,0
+2012,People in vans and lorries,80 and over,0
+2012,Other,Under 15,0
+2012,Other,15-19,1
+2012,Other,20-29,2
+2012,Other,30-39,0
+2012,Other,40-49,0
+2012,Other,50-59,0
+2012,Other,60-69,0
+2012,Other,70-79,0
+2012,Other,80 and over,0
+2012,Unknown,Under 15,0
+2012,Unknown,15-19,0
+2012,Unknown,20-29,0
+2012,Unknown,30-39,0
+2012,Unknown,40-49,1
+2012,Unknown,50-59,0
+2012,Unknown,60-69,0
+2012,Unknown,70-79,0
+2012,Unknown,80 and over,0
+2013,All road users,Under 15,9
+2013,All road users,15-19,41
+2013,All road users,20-29,103
+2013,All road users,30-39,38
+2013,All road users,40-49,56
+2013,All road users,50-59,68
+2013,All road users,60-69,55
+2013,All road users,70-79,99
+2013,All road users,80 and over,101
+2013,Cyclists,Under 15,5
+2013,Cyclists,15-19,8
+2013,Cyclists,20-29,10
+2013,Cyclists,30-39,4
+2013,Cyclists,40-49,13
+2013,Cyclists,50-59,20
+2013,Cyclists,60-69,28
+2013,Cyclists,70-79,53
+2013,Cyclists,80 and over,43
+2013,People in cars,Under 15,0
+2013,People in cars,15-19,21
+2013,People in cars,20-29,61
+2013,People in cars,30-39,21
+2013,People in cars,40-49,26
+2013,People in cars,50-59,17
+2013,People in cars,60-69,11
+2013,People in cars,70-79,17
+2013,People in cars,80 and over,19
+2013,Pedestrians,Under 15,4
+2013,Pedestrians,15-19,1
+2013,Pedestrians,20-29,3
+2013,Pedestrians,30-39,5
+2013,Pedestrians,40-49,3
+2013,Pedestrians,50-59,6
+2013,Pedestrians,60-69,5
+2013,Pedestrians,70-79,14
+2013,Pedestrians,80 and over,15
+2013,Mobility scooter users,Under 15,0
+2013,Mobility scooter users,15-19,0
+2013,Mobility scooter users,20-29,0
+2013,Mobility scooter users,30-39,0
+2013,Mobility scooter users,40-49,0
+2013,Mobility scooter users,50-59,2
+2013,Mobility scooter users,60-69,3
+2013,Mobility scooter users,70-79,8
+2013,Mobility scooter users,80 and over,19
+2013,Motorcyclists,Under 15,0
+2013,Motorcyclists,15-19,2
+2013,Motorcyclists,20-29,11
+2013,Motorcyclists,30-39,4
+2013,Motorcyclists,40-49,4
+2013,Motorcyclists,50-59,7
+2013,Motorcyclists,60-69,1
+2013,Motorcyclists,70-79,0
+2013,Motorcyclists,80 and over,0
+2013,Moped riders,Under 15,0
+2013,Moped riders,15-19,8
+2013,Moped riders,20-29,11
+2013,Moped riders,30-39,3
+2013,Moped riders,40-49,5
+2013,Moped riders,50-59,9
+2013,Moped riders,60-69,6
+2013,Moped riders,70-79,6
+2013,Moped riders,80 and over,5
+2013,People in vans and lorries,Under 15,0
+2013,People in vans and lorries,15-19,1
+2013,People in vans and lorries,20-29,7
+2013,People in vans and lorries,30-39,1
+2013,People in vans and lorries,40-49,5
+2013,People in vans and lorries,50-59,6
+2013,People in vans and lorries,60-69,1
+2013,People in vans and lorries,70-79,1
+2013,People in vans and lorries,80 and over,0
+2013,Other,Under 15,0
+2013,Other,15-19,0
+2013,Other,20-29,0
+2013,Other,30-39,0
+2013,Other,40-49,0
+2013,Other,50-59,1
+2013,Other,60-69,0
+2013,Other,70-79,0
+2013,Other,80 and over,0
+2013,Unknown,Under 15,0
+2013,Unknown,15-19,0
+2013,Unknown,20-29,0
+2013,Unknown,30-39,0
+2013,Unknown,40-49,0
+2013,Unknown,50-59,0
+2013,Unknown,60-69,0
+2013,Unknown,70-79,0
+2013,Unknown,80 and over,0
+2014,All road users,Under 15,19
+2014,All road users,15-19,43
+2014,All road users,20-29,83
+2014,All road users,30-39,42
+2014,All road users,40-49,58
+2014,All road users,50-59,57
+2014,All road users,60-69,59
+2014,All road users,70-79,106
+2014,All road users,80 and over,103
+2014,Cyclists,Under 15,13
+2014,Cyclists,15-19,8
+2014,Cyclists,20-29,6
+2014,Cyclists,30-39,5
+2014,Cyclists,40-49,16
+2014,Cyclists,50-59,16
+2014,Cyclists,60-69,27
+2014,Cyclists,70-79,56
+2014,Cyclists,80 and over,38
+2014,People in cars,Under 15,3
+2014,People in cars,15-19,18
+2014,People in cars,20-29,42
+2014,People in cars,30-39,23
+2014,People in cars,40-49,12
+2014,People in cars,50-59,19
+2014,People in cars,60-69,15
+2014,People in cars,70-79,31
+2014,People in cars,80 and over,24
+2014,Pedestrians,Under 15,3
+2014,Pedestrians,15-19,3
+2014,Pedestrians,20-29,8
+2014,Pedestrians,30-39,1
+2014,Pedestrians,40-49,6
+2014,Pedestrians,50-59,4
+2014,Pedestrians,60-69,4
+2014,Pedestrians,70-79,5
+2014,Pedestrians,80 and over,15
+2014,Mobility scooter users,Under 15,0
+2014,Mobility scooter users,15-19,0
+2014,Mobility scooter users,20-29,0
+2014,Mobility scooter users,30-39,0
+2014,Mobility scooter users,40-49,0
+2014,Mobility scooter users,50-59,0
+2014,Mobility scooter users,60-69,2
+2014,Mobility scooter users,70-79,6
+2014,Mobility scooter users,80 and over,19
+2014,Motorcyclists,Under 15,0
+2014,Motorcyclists,15-19,1
+2014,Motorcyclists,20-29,18
+2014,Motorcyclists,30-39,9
+2014,Motorcyclists,40-49,14
+2014,Motorcyclists,50-59,8
+2014,Motorcyclists,60-69,3
+2014,Motorcyclists,70-79,2
+2014,Motorcyclists,80 and over,0
+2014,Moped riders,Under 15,0
+2014,Moped riders,15-19,10
+2014,Moped riders,20-29,5
+2014,Moped riders,30-39,2
+2014,Moped riders,40-49,7
+2014,Moped riders,50-59,6
+2014,Moped riders,60-69,6
+2014,Moped riders,70-79,6
+2014,Moped riders,80 and over,5
+2014,People in vans and lorries,Under 15,0
+2014,People in vans and lorries,15-19,0
+2014,People in vans and lorries,20-29,4
+2014,People in vans and lorries,30-39,2
+2014,People in vans and lorries,40-49,3
+2014,People in vans and lorries,50-59,3
+2014,People in vans and lorries,60-69,2
+2014,People in vans and lorries,70-79,0
+2014,People in vans and lorries,80 and over,1
+2014,Other,Under 15,0
+2014,Other,15-19,1
+2014,Other,20-29,0
+2014,Other,30-39,0
+2014,Other,40-49,0
+2014,Other,50-59,1
+2014,Other,60-69,0
+2014,Other,70-79,0
+2014,Other,80 and over,1
+2014,Unknown,Under 15,0
+2014,Unknown,15-19,2
+2014,Unknown,20-29,0
+2014,Unknown,30-39,0
+2014,Unknown,40-49,0
+2014,Unknown,50-59,0
+2014,Unknown,60-69,0
+2014,Unknown,70-79,0
+2014,Unknown,80 and over,0
+2015,All road users,Under 15,18
+2015,All road users,15-19,44
+2015,All road users,20-29,87
+2015,All road users,30-39,54
+2015,All road users,40-49,55
+2015,All road users,50-59,73
+2015,All road users,60-69,78
+2015,All road users,70-79,93
+2015,All road users,80 and over,119
+2015,Cyclists,Under 15,9
+2015,Cyclists,15-19,8
+2015,Cyclists,20-29,8
+2015,Cyclists,30-39,4
+2015,Cyclists,40-49,8
+2015,Cyclists,50-59,13
+2015,Cyclists,60-69,36
+2015,Cyclists,70-79,48
+2015,Cyclists,80 and over,51
+2015,People in cars,Under 15,4
+2015,People in cars,15-19,22
+2015,People in cars,20-29,47
+2015,People in cars,30-39,30
+2015,People in cars,40-49,22
+2015,People in cars,50-59,23
+2015,People in cars,60-69,23
+2015,People in cars,70-79,22
+2015,People in cars,80 and over,31
+2015,Pedestrians,Under 15,3
+2015,Pedestrians,15-19,1
+2015,Pedestrians,20-29,6
+2015,Pedestrians,30-39,5
+2015,Pedestrians,40-49,4
+2015,Pedestrians,50-59,14
+2015,Pedestrians,60-69,6
+2015,Pedestrians,70-79,8
+2015,Pedestrians,80 and over,10
+2015,Mobility scooter users,Under 15,0
+2015,Mobility scooter users,15-19,0
+2015,Mobility scooter users,20-29,0
+2015,Mobility scooter users,30-39,0
+2015,Mobility scooter users,40-49,1
+2015,Mobility scooter users,50-59,3
+2015,Mobility scooter users,60-69,4
+2015,Mobility scooter users,70-79,11
+2015,Mobility scooter users,80 and over,22
+2015,Motorcyclists,Under 15,0
+2015,Motorcyclists,15-19,3
+2015,Motorcyclists,20-29,13
+2015,Motorcyclists,30-39,8
+2015,Motorcyclists,40-49,14
+2015,Motorcyclists,50-59,5
+2015,Motorcyclists,60-69,4
+2015,Motorcyclists,70-79,0
+2015,Motorcyclists,80 and over,0
+2015,Moped riders,Under 15,2
+2015,Moped riders,15-19,6
+2015,Moped riders,20-29,8
+2015,Moped riders,30-39,5
+2015,Moped riders,40-49,4
+2015,Moped riders,50-59,7
+2015,Moped riders,60-69,5
+2015,Moped riders,70-79,3
+2015,Moped riders,80 and over,5
+2015,People in vans and lorries,Under 15,0
+2015,People in vans and lorries,15-19,3
+2015,People in vans and lorries,20-29,4
+2015,People in vans and lorries,30-39,2
+2015,People in vans and lorries,40-49,2
+2015,People in vans and lorries,50-59,8
+2015,People in vans and lorries,60-69,0
+2015,People in vans and lorries,70-79,0
+2015,People in vans and lorries,80 and over,0
+2015,Other,Under 15,0
+2015,Other,15-19,1
+2015,Other,20-29,0
+2015,Other,30-39,0
+2015,Other,40-49,0
+2015,Other,50-59,0
+2015,Other,60-69,0
+2015,Other,70-79,1
+2015,Other,80 and over,0
+2015,Unknown,Under 15,0
+2015,Unknown,15-19,0
+2015,Unknown,20-29,1
+2015,Unknown,30-39,0
+2015,Unknown,40-49,0
+2015,Unknown,50-59,0
+2015,Unknown,60-69,0
+2015,Unknown,70-79,0
+2015,Unknown,80 and over,0
+2016,All road users,Under 15,12
+2016,All road users,15-19,31
+2016,All road users,20-29,99
+2016,All road users,30-39,48
+2016,All road users,40-49,56
+2016,All road users,50-59,80
+2016,All road users,60-69,75
+2016,All road users,70-79,93
+2016,All road users,80 and over,135
+2016,Cyclists,Under 15,6
+2016,Cyclists,15-19,5
+2016,Cyclists,20-29,10
+2016,Cyclists,30-39,3
+2016,Cyclists,40-49,13
+2016,Cyclists,50-59,17
+2016,Cyclists,60-69,27
+2016,Cyclists,70-79,47
+2016,Cyclists,80 and over,61
+2016,People in cars,Under 15,4
+2016,People in cars,15-19,15
+2016,People in cars,20-29,56
+2016,People in cars,30-39,24
+2016,People in cars,40-49,22
+2016,People in cars,50-59,32
+2016,People in cars,60-69,28
+2016,People in cars,70-79,23
+2016,People in cars,80 and over,27
+2016,Pedestrians,Under 15,2
+2016,Pedestrians,15-19,4
+2016,Pedestrians,20-29,3
+2016,Pedestrians,30-39,3
+2016,Pedestrians,40-49,3
+2016,Pedestrians,50-59,5
+2016,Pedestrians,60-69,3
+2016,Pedestrians,70-79,10
+2016,Pedestrians,80 and over,18
+2016,Mobility scooter users,Under 15,0
+2016,Mobility scooter users,15-19,0
+2016,Mobility scooter users,20-29,0
+2016,Mobility scooter users,30-39,0
+2016,Mobility scooter users,40-49,1
+2016,Mobility scooter users,50-59,1
+2016,Mobility scooter users,60-69,7
+2016,Mobility scooter users,70-79,6
+2016,Mobility scooter users,80 and over,23
+2016,Motorcyclists,Under 15,0
+2016,Motorcyclists,15-19,1
+2016,Motorcyclists,20-29,15
+2016,Motorcyclists,30-39,8
+2016,Motorcyclists,40-49,8
+2016,Motorcyclists,50-59,8
+2016,Motorcyclists,60-69,5
+2016,Motorcyclists,70-79,0
+2016,Motorcyclists,80 and over,0
+2016,Moped riders,Under 15,0
+2016,Moped riders,15-19,6
+2016,Moped riders,20-29,7
+2016,Moped riders,30-39,4
+2016,Moped riders,40-49,4
+2016,Moped riders,50-59,10
+2016,Moped riders,60-69,2
+2016,Moped riders,70-79,6
+2016,Moped riders,80 and over,5
+2016,People in vans and lorries,Under 15,0
+2016,People in vans and lorries,15-19,0
+2016,People in vans and lorries,20-29,7
+2016,People in vans and lorries,30-39,6
+2016,People in vans and lorries,40-49,4
+2016,People in vans and lorries,50-59,7
+2016,People in vans and lorries,60-69,3
+2016,People in vans and lorries,70-79,1
+2016,People in vans and lorries,80 and over,1
+2016,Other,Under 15,0
+2016,Other,15-19,0
+2016,Other,20-29,1
+2016,Other,30-39,0
+2016,Other,40-49,1
+2016,Other,50-59,0
+2016,Other,60-69,0
+2016,Other,70-79,0
+2016,Other,80 and over,0
+2016,Unknown,Under 15,0
+2016,Unknown,15-19,0
+2016,Unknown,20-29,0
+2016,Unknown,30-39,0
+2016,Unknown,40-49,0
+2016,Unknown,50-59,0
+2016,Unknown,60-69,0
+2016,Unknown,70-79,0
+2016,Unknown,80 and over,0
+2017,All road users,Under 15,16
+2017,All road users,15-19,33
+2017,All road users,20-29,80
+2017,All road users,30-39,67
+2017,All road users,40-49,65
+2017,All road users,50-59,64
+2017,All road users,60-69,74
+2017,All road users,70-79,92
+2017,All road users,80 and over,122
+2017,Cyclists,Under 15,4
+2017,Cyclists,15-19,4
+2017,Cyclists,20-29,7
+2017,Cyclists,30-39,11
+2017,Cyclists,40-49,16
+2017,Cyclists,50-59,15
+2017,Cyclists,60-69,34
+2017,Cyclists,70-79,52
+2017,Cyclists,80 and over,63
+2017,People in cars,Under 15,4
+2017,People in cars,15-19,13
+2017,People in cars,20-29,48
+2017,People in cars,30-39,29
+2017,People in cars,40-49,23
+2017,People in cars,50-59,32
+2017,People in cars,60-69,17
+2017,People in cars,70-79,15
+2017,People in cars,80 and over,20
+2017,Pedestrians,Under 15,7
+2017,Pedestrians,15-19,3
+2017,Pedestrians,20-29,7
+2017,Pedestrians,30-39,5
+2017,Pedestrians,40-49,4
+2017,Pedestrians,50-59,4
+2017,Pedestrians,60-69,5
+2017,Pedestrians,70-79,9
+2017,Pedestrians,80 and over,14
+2017,Mobility scooter users,Under 15,0
+2017,Mobility scooter users,15-19,0
+2017,Mobility scooter users,20-29,0
+2017,Mobility scooter users,30-39,0
+2017,Mobility scooter users,40-49,1
+2017,Mobility scooter users,50-59,0
+2017,Mobility scooter users,60-69,0
+2017,Mobility scooter users,70-79,7
+2017,Mobility scooter users,80 and over,17
+2017,Motorcyclists,Under 15,0
+2017,Motorcyclists,15-19,0
+2017,Motorcyclists,20-29,9
+2017,Motorcyclists,30-39,12
+2017,Motorcyclists,40-49,12
+2017,Motorcyclists,50-59,7
+2017,Motorcyclists,60-69,9
+2017,Motorcyclists,70-79,2
+2017,Motorcyclists,80 and over,0
+2017,Moped riders,Under 15,1
+2017,Moped riders,15-19,12
+2017,Moped riders,20-29,2
+2017,Moped riders,30-39,1
+2017,Moped riders,40-49,6
+2017,Moped riders,50-59,2
+2017,Moped riders,60-69,8
+2017,Moped riders,70-79,6
+2017,Moped riders,80 and over,8
+2017,People in vans and lorries,Under 15,0
+2017,People in vans and lorries,15-19,1
+2017,People in vans and lorries,20-29,7
+2017,People in vans and lorries,30-39,9
+2017,People in vans and lorries,40-49,3
+2017,People in vans and lorries,50-59,3
+2017,People in vans and lorries,60-69,1
+2017,People in vans and lorries,70-79,1
+2017,People in vans and lorries,80 and over,0
+2017,Other,Under 15,0
+2017,Other,15-19,0
+2017,Other,20-29,0
+2017,Other,30-39,0
+2017,Other,40-49,0
+2017,Other,50-59,1
+2017,Other,60-69,0
+2017,Other,70-79,0
+2017,Other,80 and over,0
+2017,Unknown,Under 15,0
+2017,Unknown,15-19,0
+2017,Unknown,20-29,0
+2017,Unknown,30-39,0
+2017,Unknown,40-49,0
+2017,Unknown,50-59,0
+2017,Unknown,60-69,0
+2017,Unknown,70-79,0
+2017,Unknown,80 and over,0
+2018,All road users,Under 15,19
+2018,All road users,15-19,36
+2018,All road users,20-29,87
+2018,All road users,30-39,60
+2018,All road users,40-49,59
+2018,All road users,50-59,67
+2018,All road users,60-69,78
+2018,All road users,70-79,129
+2018,All road users,80 and over,143
+2018,Cyclists,Under 15,10
+2018,Cyclists,15-19,5
+2018,Cyclists,20-29,8
+2018,Cyclists,30-39,9
+2018,Cyclists,40-49,12
+2018,Cyclists,50-59,34
+2018,Cyclists,60-69,32
+2018,Cyclists,70-79,52
+2018,Cyclists,80 and over,66
+2018,People in cars,Under 15,4
+2018,People in cars,15-19,22
+2018,People in cars,20-29,57
+2018,People in cars,30-39,23
+2018,People in cars,40-49,29
+2018,People in cars,50-59,11
+2018,People in cars,60-69,21
+2018,People in cars,70-79,38
+2018,People in cars,80 and over,28
+2018,Pedestrians,Under 15,1
+2018,Pedestrians,15-19,2
+2018,Pedestrians,20-29,3
+2018,Pedestrians,30-39,4
+2018,Pedestrians,40-49,3
+2018,Pedestrians,50-59,4
+2018,Pedestrians,60-69,5
+2018,Pedestrians,70-79,16
+2018,Pedestrians,80 and over,16
+2018,Mobility scooter users,Under 15,0
+2018,Mobility scooter users,15-19,0
+2018,Mobility scooter users,20-29,0
+2018,Mobility scooter users,30-39,0
+2018,Mobility scooter users,40-49,0
+2018,Mobility scooter users,50-59,1
+2018,Mobility scooter users,60-69,3
+2018,Mobility scooter users,70-79,10
+2018,Mobility scooter users,80 and over,30
+2018,Motorcyclists,Under 15,0
+2018,Motorcyclists,15-19,1
+2018,Motorcyclists,20-29,10
+2018,Motorcyclists,30-39,14
+2018,Motorcyclists,40-49,8
+2018,Motorcyclists,50-59,3
+2018,Motorcyclists,60-69,4
+2018,Motorcyclists,70-79,2
+2018,Motorcyclists,80 and over,0
+2018,Moped riders,Under 15,0
+2018,Moped riders,15-19,6
+2018,Moped riders,20-29,1
+2018,Moped riders,30-39,2
+2018,Moped riders,40-49,4
+2018,Moped riders,50-59,8
+2018,Moped riders,60-69,7
+2018,Moped riders,70-79,8
+2018,Moped riders,80 and over,3
+2018,People in vans and lorries,Under 15,0
+2018,People in vans and lorries,15-19,0
+2018,People in vans and lorries,20-29,7
+2018,People in vans and lorries,30-39,6
+2018,People in vans and lorries,40-49,2
+2018,People in vans and lorries,50-59,5
+2018,People in vans and lorries,60-69,3
+2018,People in vans and lorries,70-79,3
+2018,People in vans and lorries,80 and over,0
+2018,Other,Under 15,4
+2018,Other,15-19,0
+2018,Other,20-29,1
+2018,Other,30-39,2
+2018,Other,40-49,1
+2018,Other,50-59,1
+2018,Other,60-69,3
+2018,Other,70-79,0
+2018,Other,80 and over,0
+2018,Unknown,Under 15,0
+2018,Unknown,15-19,0
+2018,Unknown,20-29,0
+2018,Unknown,30-39,0
+2018,Unknown,40-49,0
+2018,Unknown,50-59,0
+2018,Unknown,60-69,0
+2018,Unknown,70-79,0
+2018,Unknown,80 and over,0
+2019,All road users,Under 15,11
+2019,All road users,15-19,38
+2019,All road users,20-29,112
+2019,All road users,30-39,71
+2019,All road users,40-49,46
+2019,All road users,50-59,59
+2019,All road users,60-69,75
+2019,All road users,70-79,123
+2019,All road users,80 and over,126
+2019,Cyclists,Under 15,7
+2019,Cyclists,15-19,8
+2019,Cyclists,20-29,10
+2019,Cyclists,30-39,8
+2019,Cyclists,40-49,10
+2019,Cyclists,50-59,14
+2019,Cyclists,60-69,27
+2019,Cyclists,70-79,65
+2019,Cyclists,80 and over,54
+2019,People in cars,Under 15,3
+2019,People in cars,15-19,22
+2019,People in cars,20-29,58
+2019,People in cars,30-39,35
+2019,People in cars,40-49,23
+2019,People in cars,50-59,23
+2019,People in cars,60-69,23
+2019,People in cars,70-79,28
+2019,People in cars,80 and over,22
+2019,Pedestrians,Under 15,1
+2019,Pedestrians,15-19,1
+2019,Pedestrians,20-29,6
+2019,Pedestrians,30-39,4
+2019,Pedestrians,40-49,1
+2019,Pedestrians,50-59,3
+2019,Pedestrians,60-69,7
+2019,Pedestrians,70-79,8
+2019,Pedestrians,80 and over,18
+2019,Mobility scooter users,Under 15,0
+2019,Mobility scooter users,15-19,0
+2019,Mobility scooter users,20-29,0
+2019,Mobility scooter users,30-39,0
+2019,Mobility scooter users,40-49,0
+2019,Mobility scooter users,50-59,3
+2019,Mobility scooter users,60-69,1
+2019,Mobility scooter users,70-79,10
+2019,Mobility scooter users,80 and over,28
+2019,Motorcyclists,Under 15,0
+2019,Motorcyclists,15-19,0
+2019,Motorcyclists,20-29,21
+2019,Motorcyclists,30-39,11
+2019,Motorcyclists,40-49,8
+2019,Motorcyclists,50-59,4
+2019,Motorcyclists,60-69,5
+2019,Motorcyclists,70-79,3
+2019,Motorcyclists,80 and over,0
+2019,Moped riders,Under 15,0
+2019,Moped riders,15-19,6
+2019,Moped riders,20-29,7
+2019,Moped riders,30-39,4
+2019,Moped riders,40-49,2
+2019,Moped riders,50-59,8
+2019,Moped riders,60-69,10
+2019,Moped riders,70-79,4
+2019,Moped riders,80 and over,4
+2019,People in vans and lorries,Under 15,0
+2019,People in vans and lorries,15-19,1
+2019,People in vans and lorries,20-29,9
+2019,People in vans and lorries,30-39,5
+2019,People in vans and lorries,40-49,2
+2019,People in vans and lorries,50-59,4
+2019,People in vans and lorries,60-69,2
+2019,People in vans and lorries,70-79,5
+2019,People in vans and lorries,80 and over,0
+2019,Other,Under 15,0
+2019,Other,15-19,0
+2019,Other,20-29,1
+2019,Other,30-39,4
+2019,Other,40-49,0
+2019,Other,50-59,0
+2019,Other,60-69,0
+2019,Other,70-79,0
+2019,Other,80 and over,0
+2019,Unknown,Under 15,0
+2019,Unknown,15-19,0
+2019,Unknown,20-29,0
+2019,Unknown,30-39,0
+2019,Unknown,40-49,0
+2019,Unknown,50-59,0
+2019,Unknown,60-69,0
+2019,Unknown,70-79,0
+2019,Unknown,80 and over,0
+2020,All road users,Under 15,17
+2020,All road users,15-19,33
+2020,All road users,20-29,93
+2020,All road users,30-39,56
+2020,All road users,40-49,42
+2020,All road users,50-59,63
+2020,All road users,60-69,81
+2020,All road users,70-79,117
+2020,All road users,80 and over,108
+2020,Cyclists,Under 15,7
+2020,Cyclists,15-19,8
+2020,Cyclists,20-29,6
+2020,Cyclists,30-39,6
+2020,Cyclists,40-49,10
+2020,Cyclists,50-59,25
+2020,Cyclists,60-69,38
+2020,Cyclists,70-79,74
+2020,Cyclists,80 and over,55
+2020,People in cars,Under 15,2
+2020,People in cars,15-19,16
+2020,People in cars,20-29,56
+2020,People in cars,30-39,26
+2020,People in cars,40-49,16
+2020,People in cars,50-59,23
+2020,People in cars,60-69,15
+2020,People in cars,70-79,18
+2020,People in cars,80 and over,23
+2020,Pedestrians,Under 15,5
+2020,Pedestrians,15-19,1
+2020,Pedestrians,20-29,6
+2020,Pedestrians,30-39,6
+2020,Pedestrians,40-49,2
+2020,Pedestrians,50-59,2
+2020,Pedestrians,60-69,6
+2020,Pedestrians,70-79,5
+2020,Pedestrians,80 and over,8
+2020,Mobility scooter users,Under 15,0
+2020,Mobility scooter users,15-19,0
+2020,Mobility scooter users,20-29,0
+2020,Mobility scooter users,30-39,0
+2020,Mobility scooter users,40-49,0
+2020,Mobility scooter users,50-59,2
+2020,Mobility scooter users,60-69,2
+2020,Mobility scooter users,70-79,10
+2020,Mobility scooter users,80 and over,20
+2020,Motorcyclists,Under 15,0
+2020,Motorcyclists,15-19,1
+2020,Motorcyclists,20-29,12
+2020,Motorcyclists,30-39,10
+2020,Motorcyclists,40-49,7
+2020,Motorcyclists,50-59,5
+2020,Motorcyclists,60-69,6
+2020,Motorcyclists,70-79,3
+2020,Motorcyclists,80 and over,0
+2020,Moped riders,Under 15,1
+2020,Moped riders,15-19,5
+2020,Moped riders,20-29,6
+2020,Moped riders,30-39,3
+2020,Moped riders,40-49,2
+2020,Moped riders,50-59,4
+2020,Moped riders,60-69,9
+2020,Moped riders,70-79,4
+2020,Moped riders,80 and over,2
+2020,People in vans and lorries,Under 15,1
+2020,People in vans and lorries,15-19,0
+2020,People in vans and lorries,20-29,6
+2020,People in vans and lorries,30-39,4
+2020,People in vans and lorries,40-49,5
+2020,People in vans and lorries,50-59,1
+2020,People in vans and lorries,60-69,4
+2020,People in vans and lorries,70-79,2
+2020,People in vans and lorries,80 and over,0
+2020,Other,Under 15,1
+2020,Other,15-19,2
+2020,Other,20-29,1
+2020,Other,30-39,1
+2020,Other,40-49,0
+2020,Other,50-59,1
+2020,Other,60-69,1
+2020,Other,70-79,1
+2020,Other,80 and over,0
+2020,Unknown,Under 15,0
+2020,Unknown,15-19,0
+2020,Unknown,20-29,0
+2020,Unknown,30-39,0
+2020,Unknown,40-49,0
+2020,Unknown,50-59,0
+2020,Unknown,60-69,0
+2020,Unknown,70-79,0
+2020,Unknown,80 and over,0
+2021,All road users,Under 15,17
+2021,All road users,15-19,42
+2021,All road users,20-29,78
+2021,All road users,30-39,48
+2021,All road users,40-49,42
+2021,All road users,50-59,61
+2021,All road users,60-69,74
+2021,All road users,70-79,103
+2021,All road users,80 and over,117
+2021,Cyclists,Under 15,7
+2021,Cyclists,15-19,13
+2021,Cyclists,20-29,8
+2021,Cyclists,30-39,4
+2021,Cyclists,40-49,5
+2021,Cyclists,50-59,17
+2021,Cyclists,60-69,34
+2021,Cyclists,70-79,52
+2021,Cyclists,80 and over,67
+2021,People in cars,Under 15,3
+2021,People in cars,15-19,17
+2021,People in cars,20-29,43
+2021,People in cars,30-39,23
+2021,People in cars,40-49,20
+2021,People in cars,50-59,18
+2021,People in cars,60-69,11
+2021,People in cars,70-79,23
+2021,People in cars,80 and over,17
+2021,Pedestrians,Under 15,5
+2021,Pedestrians,15-19,1
+2021,Pedestrians,20-29,2
+2021,Pedestrians,30-39,4
+2021,Pedestrians,40-49,1
+2021,Pedestrians,50-59,5
+2021,Pedestrians,60-69,6
+2021,Pedestrians,70-79,6
+2021,Pedestrians,80 and over,13
+2021,Mobility scooter users,Under 15,0
+2021,Mobility scooter users,15-19,0
+2021,Mobility scooter users,20-29,0
+2021,Mobility scooter users,30-39,0
+2021,Mobility scooter users,40-49,0
+2021,Mobility scooter users,50-59,2
+2021,Mobility scooter users,60-69,2
+2021,Mobility scooter users,70-79,11
+2021,Mobility scooter users,80 and over,17
+2021,Motorcyclists,Under 15,0
+2021,Motorcyclists,15-19,1
+2021,Motorcyclists,20-29,14
+2021,Motorcyclists,30-39,9
+2021,Motorcyclists,40-49,10
+2021,Motorcyclists,50-59,10
+2021,Motorcyclists,60-69,6
+2021,Motorcyclists,70-79,2
+2021,Motorcyclists,80 and over,0
+2021,Moped riders,Under 15,1
+2021,Moped riders,15-19,10
+2021,Moped riders,20-29,6
+2021,Moped riders,30-39,5
+2021,Moped riders,40-49,4
+2021,Moped riders,50-59,6
+2021,Moped riders,60-69,10
+2021,Moped riders,70-79,8
+2021,Moped riders,80 and over,0
+2021,People in vans and lorries,Under 15,0
+2021,People in vans and lorries,15-19,0
+2021,People in vans and lorries,20-29,4
+2021,People in vans and lorries,30-39,3
+2021,People in vans and lorries,40-49,2
+2021,People in vans and lorries,50-59,2
+2021,People in vans and lorries,60-69,1
+2021,People in vans and lorries,70-79,0
+2021,People in vans and lorries,80 and over,2
+2021,Other,Under 15,1
+2021,Other,15-19,0
+2021,Other,20-29,1
+2021,Other,30-39,0
+2021,Other,40-49,0
+2021,Other,50-59,1
+2021,Other,60-69,4
+2021,Other,70-79,1
+2021,Other,80 and over,1
+2021,Unknown,Under 15,0
+2021,Unknown,15-19,0
+2021,Unknown,20-29,0
+2021,Unknown,30-39,0
+2021,Unknown,40-49,0
+2021,Unknown,50-59,0
+2021,Unknown,60-69,0
+2021,Unknown,70-79,0
+2021,Unknown,80 and over,0
+2022,All road users,Under 15,23
+2022,All road users,15-19,43
+2022,All road users,20-29,81
+2022,All road users,30-39,61
+2022,All road users,40-49,52
+2022,All road users,50-59,83
+2022,All road users,60-69,85
+2022,All road users,70-79,138
+2022,All road users,80 and over,179
+2022,Cyclists,Under 15,10
+2022,Cyclists,15-19,9
+2022,Cyclists,20-29,8
+2022,Cyclists,30-39,8
+2022,Cyclists,40-49,9
+2022,Cyclists,50-59,27
+2022,Cyclists,60-69,40
+2022,Cyclists,70-79,84
+2022,Cyclists,80 and over,95
+2022,People in cars,Under 15,11
+2022,People in cars,15-19,15
+2022,People in cars,20-29,40
+2022,People in cars,30-39,33
+2022,People in cars,40-49,30
+2022,People in cars,50-59,19
+2022,People in cars,60-69,19
+2022,People in cars,70-79,20
+2022,People in cars,80 and over,34
+2022,Pedestrians,Under 15,2
+2022,Pedestrians,15-19,2
+2022,Pedestrians,20-29,7
+2022,Pedestrians,30-39,4
+2022,Pedestrians,40-49,1
+2022,Pedestrians,50-59,7
+2022,Pedestrians,60-69,7
+2022,Pedestrians,70-79,12
+2022,Pedestrians,80 and over,16
+2022,Mobility scooter users,Under 15,0
+2022,Mobility scooter users,15-19,0
+2022,Mobility scooter users,20-29,0
+2022,Mobility scooter users,30-39,0
+2022,Mobility scooter users,40-49,0
+2022,Mobility scooter users,50-59,0
+2022,Mobility scooter users,60-69,3
+2022,Mobility scooter users,70-79,10
+2022,Mobility scooter users,80 and over,27
+2022,Motorcyclists,Under 15,0
+2022,Motorcyclists,15-19,2
+2022,Motorcyclists,20-29,11
+2022,Motorcyclists,30-39,7
+2022,Motorcyclists,40-49,6
+2022,Motorcyclists,50-59,12
+2022,Motorcyclists,60-69,4
+2022,Motorcyclists,70-79,3
+2022,Motorcyclists,80 and over,0
+2022,Moped riders,Under 15,0
+2022,Moped riders,15-19,14
+2022,Moped riders,20-29,6
+2022,Moped riders,30-39,0
+2022,Moped riders,40-49,3
+2022,Moped riders,50-59,10
+2022,Moped riders,60-69,8
+2022,Moped riders,70-79,6
+2022,Moped riders,80 and over,7
+2022,People in vans and lorries,Under 15,0
+2022,People in vans and lorries,15-19,1
+2022,People in vans and lorries,20-29,5
+2022,People in vans and lorries,30-39,8
+2022,People in vans and lorries,40-49,1
+2022,People in vans and lorries,50-59,8
+2022,People in vans and lorries,60-69,2
+2022,People in vans and lorries,70-79,2
+2022,People in vans and lorries,80 and over,0
+2022,Other,Under 15,0
+2022,Other,15-19,0
+2022,Other,20-29,4
+2022,Other,30-39,1
+2022,Other,40-49,2
+2022,Other,50-59,0
+2022,Other,60-69,2
+2022,Other,70-79,1
+2022,Other,80 and over,0
+2022,Unknown,Under 15,0
+2022,Unknown,15-19,0
+2022,Unknown,20-29,0
+2022,Unknown,30-39,0
+2022,Unknown,40-49,0
+2022,Unknown,50-59,0
+2022,Unknown,60-69,0
+2022,Unknown,70-79,0
+2022,Unknown,80 and over,0
+2023,All road users,Under 15,20
+2023,All road users,15-19,45
+2023,All road users,20-29,89
+2023,All road users,30-39,52
+2023,All road users,40-49,42
+2023,All road users,50-59,61
+2023,All road users,60-69,77
+2023,All road users,70-79,143
+2023,All road users,80 and over,155
+2023,Cyclists,Under 15,9
+2023,Cyclists,15-19,15
+2023,Cyclists,20-29,9
+2023,Cyclists,30-39,9
+2023,Cyclists,40-49,15
+2023,Cyclists,50-59,25
+2023,Cyclists,60-69,35
+2023,Cyclists,70-79,75
+2023,Cyclists,80 and over,78
+2023,People in cars,Under 15,5
+2023,People in cars,15-19,18
+2023,People in cars,20-29,49
+2023,People in cars,30-39,27
+2023,People in cars,40-49,16
+2023,People in cars,50-59,12
+2023,People in cars,60-69,17
+2023,People in cars,70-79,28
+2023,People in cars,80 and over,22
+2023,Pedestrians,Under 15,5
+2023,Pedestrians,15-19,1
+2023,Pedestrians,20-29,8
+2023,Pedestrians,30-39,2
+2023,Pedestrians,40-49,4
+2023,Pedestrians,50-59,4
+2023,Pedestrians,60-69,9
+2023,Pedestrians,70-79,20
+2023,Pedestrians,80 and over,18
+2023,Mobility scooter users,Under 15,0
+2023,Mobility scooter users,15-19,0
+2023,Mobility scooter users,20-29,0
+2023,Mobility scooter users,30-39,0
+2023,Mobility scooter users,40-49,0
+2023,Mobility scooter users,50-59,4
+2023,Mobility scooter users,60-69,5
+2023,Mobility scooter users,70-79,12
+2023,Mobility scooter users,80 and over,32
+2023,Motorcyclists,Under 15,0
+2023,Motorcyclists,15-19,1
+2023,Motorcyclists,20-29,14
+2023,Motorcyclists,30-39,8
+2023,Motorcyclists,40-49,2
+2023,Motorcyclists,50-59,9
+2023,Motorcyclists,60-69,4
+2023,Motorcyclists,70-79,6
+2023,Motorcyclists,80 and over,2
+2023,Moped riders,Under 15,0
+2023,Moped riders,15-19,10
+2023,Moped riders,20-29,3
+2023,Moped riders,30-39,3
+2023,Moped riders,40-49,3
+2023,Moped riders,50-59,6
+2023,Moped riders,60-69,3
+2023,Moped riders,70-79,1
+2023,Moped riders,80 and over,3
+2023,People in vans and lorries,Under 15,1
+2023,People in vans and lorries,15-19,0
+2023,People in vans and lorries,20-29,5
+2023,People in vans and lorries,30-39,3
+2023,People in vans and lorries,40-49,2
+2023,People in vans and lorries,50-59,0
+2023,People in vans and lorries,60-69,4
+2023,People in vans and lorries,70-79,1
+2023,People in vans and lorries,80 and over,0
+2023,Other,Under 15,0
+2023,Other,15-19,0
+2023,Other,20-29,1
+2023,Other,30-39,0
+2023,Other,40-49,0
+2023,Other,50-59,1
+2023,Other,60-69,0
+2023,Other,70-79,0
+2023,Other,80 and over,0
+2023,Unknown,Under 15,0
+2023,Unknown,15-19,0
+2023,Unknown,20-29,0
+2023,Unknown,30-39,0
+2023,Unknown,40-49,0
+2023,Unknown,50-59,0
+2023,Unknown,60-69,0
+2023,Unknown,70-79,0
+2023,Unknown,80 and over,0
+2024,All road users,Under 15,18
+2024,All road users,15-19,39
+2024,All road users,20-29,95
+2024,All road users,30-39,65
+2024,All road users,40-49,43
+2024,All road users,50-59,62
+2024,All road users,60-69,79
+2024,All road users,70-79,115
+2024,All road users,80 and over,159
+2024,Cyclists,Under 15,11
+2024,Cyclists,15-19,10
+2024,Cyclists,20-29,11
+2024,Cyclists,30-39,13
+2024,Cyclists,40-49,11
+2024,Cyclists,50-59,21
+2024,Cyclists,60-69,47
+2024,Cyclists,70-79,62
+2024,Cyclists,80 and over,60
+2024,People in cars,Under 15,6
+2024,People in cars,15-19,16
+2024,People in cars,20-29,57
+2024,People in cars,30-39,30
+2024,People in cars,40-49,21
+2024,People in cars,50-59,21
+2024,People in cars,60-69,13
+2024,People in cars,70-79,24
+2024,People in cars,80 and over,32
+2024,Pedestrians,Under 15,1
+2024,Pedestrians,15-19,1
+2024,Pedestrians,20-29,3
+2024,Pedestrians,30-39,6
+2024,Pedestrians,40-49,5
+2024,Pedestrians,50-59,6
+2024,Pedestrians,60-69,4
+2024,Pedestrians,70-79,7
+2024,Pedestrians,80 and over,26
+2024,Mobility scooter users,Under 15,0
+2024,Mobility scooter users,15-19,0
+2024,Mobility scooter users,20-29,0
+2024,Mobility scooter users,30-39,0
+2024,Mobility scooter users,40-49,0
+2024,Mobility scooter users,50-59,1
+2024,Mobility scooter users,60-69,5
+2024,Mobility scooter users,70-79,13
+2024,Mobility scooter users,80 and over,38
+2024,Motorcyclists,Under 15,0
+2024,Motorcyclists,15-19,1
+2024,Motorcyclists,20-29,19
+2024,Motorcyclists,30-39,12
+2024,Motorcyclists,40-49,4
+2024,Motorcyclists,50-59,8
+2024,Motorcyclists,60-69,7
+2024,Motorcyclists,70-79,5
+2024,Motorcyclists,80 and over,0
+2024,Moped riders,Under 15,0
+2024,Moped riders,15-19,11
+2024,Moped riders,20-29,4
+2024,Moped riders,30-39,2
+2024,Moped riders,40-49,1
+2024,Moped riders,50-59,3
+2024,Moped riders,60-69,3
+2024,Moped riders,70-79,4
+2024,Moped riders,80 and over,2
+2024,People in vans and lorries,Under 15,0
+2024,People in vans and lorries,15-19,0
+2024,People in vans and lorries,20-29,0
+2024,People in vans and lorries,30-39,2
+2024,People in vans and lorries,40-49,1
+2024,People in vans and lorries,50-59,2
+2024,People in vans and lorries,60-69,0
+2024,People in vans and lorries,70-79,0
+2024,People in vans and lorries,80 and over,1
+2024,Other,Under 15,0
+2024,Other,15-19,0
+2024,Other,20-29,1
+2024,Other,30-39,0
+2024,Other,40-49,0
+2024,Other,50-59,0
+2024,Other,60-69,0
+2024,Other,70-79,0
+2024,Other,80 and over,0
+2024,Unknown,Under 15,0
+2024,Unknown,15-19,0
+2024,Unknown,20-29,0
+2024,Unknown,30-39,0
+2024,Unknown,40-49,0
+2024,Unknown,50-59,0
+2024,Unknown,60-69,0
+2024,Unknown,70-79,0
+2024,Unknown,80 and over,0
+2025,All road users,Under 15,18
+2025,All road users,15-19,49
+2025,All road users,20-29,102
+2025,All road users,30-39,70
+2025,All road users,40-49,51
+2025,All road users,50-59,75
+2025,All road users,60-69,79
+2025,All road users,70-79,150
+2025,All road users,80 and over,165
+2025,Cyclists,Under 15,11
+2025,Cyclists,15-19,8
+2025,Cyclists,20-29,15
+2025,Cyclists,30-39,6
+2025,Cyclists,40-49,15
+2025,Cyclists,50-59,25
+2025,Cyclists,60-69,40
+2025,Cyclists,70-79,84
+2025,Cyclists,80 and over,77
+2025,People in cars,Under 15,3
+2025,People in cars,15-19,24
+2025,People in cars,20-29,48
+2025,People in cars,30-39,37
+2025,People in cars,40-49,18
+2025,People in cars,50-59,19
+2025,People in cars,60-69,19
+2025,People in cars,70-79,27
+2025,People in cars,80 and over,33
+2025,Pedestrians,Under 15,3
+2025,Pedestrians,15-19,4
+2025,Pedestrians,20-29,6
+2025,Pedestrians,30-39,5
+2025,Pedestrians,40-49,6
+2025,Pedestrians,50-59,6
+2025,Pedestrians,60-69,3
+2025,Pedestrians,70-79,8
+2025,Pedestrians,80 and over,18
+2025,Mobility scooter users,Under 15,0
+2025,Mobility scooter users,15-19,0
+2025,Mobility scooter users,20-29,0
+2025,Mobility scooter users,30-39,0
+2025,Mobility scooter users,40-49,0
+2025,Mobility scooter users,50-59,0
+2025,Mobility scooter users,60-69,5
+2025,Mobility scooter users,70-79,16
+2025,Mobility scooter users,80 and over,33
+2025,Motorcyclists,Under 15,1
+2025,Motorcyclists,15-19,2
+2025,Motorcyclists,20-29,20
+2025,Motorcyclists,30-39,10
+2025,Motorcyclists,40-49,5
+2025,Motorcyclists,50-59,9
+2025,Motorcyclists,60-69,3
+2025,Motorcyclists,70-79,3
+2025,Motorcyclists,80 and over,0
+2025,Moped riders,Under 15,0
+2025,Moped riders,15-19,7
+2025,Moped riders,20-29,3
+2025,Moped riders,30-39,3
+2025,Moped riders,40-49,3
+2025,Moped riders,50-59,7
+2025,Moped riders,60-69,4
+2025,Moped riders,70-79,8
+2025,Moped riders,80 and over,3
+2025,People in vans and lorries,Under 15,0
+2025,People in vans and lorries,15-19,2
+2025,People in vans and lorries,20-29,9
+2025,People in vans and lorries,30-39,8
+2025,People in vans and lorries,40-49,4
+2025,People in vans and lorries,50-59,9
+2025,People in vans and lorries,60-69,4
+2025,People in vans and lorries,70-79,4
+2025,People in vans and lorries,80 and over,0
+2025,Other,Under 15,0
+2025,Other,15-19,2
+2025,Other,20-29,1
+2025,Other,30-39,1
+2025,Other,40-49,0
+2025,Other,50-59,0
+2025,Other,60-69,1
+2025,Other,70-79,0
+2025,Other,80 and over,1
+2025,Unknown,Under 15,0
+2025,Unknown,15-19,0
+2025,Unknown,20-29,0
+2025,Unknown,30-39,0
+2025,Unknown,40-49,0
+2025,Unknown,50-59,0
+2025,Unknown,60-69,0
+2025,Unknown,70-79,0
+2025,Unknown,80 and over,0

@@ -1,0 +1,301 @@
+year,traveller,deaths,men,women,share_pct,status
+1996,All road users,1251,894,357,100.0,final
+1996,Cyclists,239,150,89,19.1,final
+1996,People in cars,609,449,160,48.7,final
+1996,Pedestrians,132,67,65,10.6,final
+1996,Mobility scooter users,2,2,0,0.2,final
+1996,Motorcyclists,94,86,8,7.5,final
+1996,Moped riders,100,80,20,8.0,final
+1996,People in vans and lorries,27,25,2,2.2,final
+1996,Other,31,22,9,2.5,final
+1996,Unknown,17,13,4,1.4,final
+1997,All road users,1235,877,358,100.0,final
+1997,Cyclists,264,162,102,21.4,final
+1997,People in cars,591,432,159,47.9,final
+1997,Pedestrians,132,73,59,10.7,final
+1997,Mobility scooter users,12,7,5,1.0,final
+1997,Motorcyclists,98,86,12,7.9,final
+1997,Moped riders,86,68,18,7.0,final
+1997,People in vans and lorries,34,32,2,2.8,final
+1997,Other,5,5,0,0.4,final
+1997,Unknown,13,12,1,1.1,final
+1998,All road users,1149,829,320,100.0,final
+1998,Cyclists,212,140,72,18.5,final
+1998,People in cars,603,440,163,52.5,final
+1998,Pedestrians,133,77,56,11.6,final
+1998,Mobility scooter users,3,1,2,0.3,final
+1998,Motorcyclists,85,79,6,7.4,final
+1998,Moped riders,82,66,16,7.1,final
+1998,People in vans and lorries,21,20,1,1.8,final
+1998,Other,7,4,3,0.6,final
+1998,Unknown,3,2,1,0.3,final
+1999,All road users,1186,873,313,100.0,final
+1999,Cyclists,227,159,68,19.1,final
+1999,People in cars,587,427,160,49.5,final
+1999,Pedestrians,130,90,40,11.0,final
+1999,Mobility scooter users,10,3,7,0.8,final
+1999,Motorcyclists,83,76,7,7.0,final
+1999,Moped riders,96,75,21,8.1,final
+1999,People in vans and lorries,41,37,4,3.5,final
+1999,Other,4,3,1,0.3,final
+1999,Unknown,8,3,5,0.7,final
+2000,All road users,1166,861,305,100.0,final
+2000,Cyclists,233,148,85,20.0,final
+2000,People in cars,543,397,146,46.6,final
+2000,Pedestrians,114,80,34,9.8,final
+2000,Mobility scooter users,6,3,3,0.5,final
+2000,Motorcyclists,95,88,7,8.1,final
+2000,Moped riders,104,85,19,8.9,final
+2000,People in vans and lorries,58,51,7,5.0,final
+2000,Other,9,6,3,0.8,final
+2000,Unknown,4,3,1,0.3,final
+2001,All road users,1083,816,267,100.0,final
+2001,Cyclists,225,152,73,20.8,final
+2001,People in cars,504,371,133,46.5,final
+2001,Pedestrians,115,77,38,10.6,final
+2001,Mobility scooter users,7,4,3,0.6,final
+2001,Motorcyclists,85,80,5,7.8,final
+2001,Moped riders,78,70,8,7.2,final
+2001,People in vans and lorries,59,54,5,5.4,final
+2001,Other,4,4,0,0.4,final
+2001,Unknown,6,4,2,0.6,final
+2002,All road users,1066,790,276,100.0,final
+2002,Cyclists,195,132,63,18.3,final
+2002,People in cars,503,372,131,47.2,final
+2002,Pedestrians,108,61,47,10.1,final
+2002,Mobility scooter users,12,12,0,1.1,final
+2002,Motorcyclists,102,94,8,9.6,final
+2002,Moped riders,93,75,18,8.7,final
+2002,People in vans and lorries,47,40,7,4.4,final
+2002,Other,6,4,2,0.6,final
+2002,Unknown,0,0,0,0.0,final
+2003,All road users,1088,804,284,100.0,final
+2003,Cyclists,219,141,78,20.1,final
+2003,People in cars,496,372,124,45.6,final
+2003,Pedestrians,107,65,42,9.8,final
+2003,Mobility scooter users,12,10,2,1.1,final
+2003,Motorcyclists,96,91,5,8.8,final
+2003,Moped riders,87,69,18,8.0,final
+2003,People in vans and lorries,61,48,13,5.6,final
+2003,Other,10,8,2,0.9,final
+2003,Unknown,0,0,0,0.0,final
+2004,All road users,881,630,251,100.0,final
+2004,Cyclists,180,110,70,20.4,final
+2004,People in cars,420,296,124,47.7,final
+2004,Pedestrians,77,52,25,8.7,final
+2004,Mobility scooter users,29,21,8,3.3,final
+2004,Motorcyclists,91,83,8,10.3,final
+2004,Moped riders,58,48,10,6.6,final
+2004,People in vans and lorries,22,17,5,2.5,final
+2004,Other,4,3,1,0.5,final
+2004,Unknown,0,0,0,0.0,final
+2005,All road users,817,594,223,100.0,final
+2005,Cyclists,181,105,76,22.2,final
+2005,People in cars,356,260,96,43.6,final
+2005,Pedestrians,89,53,36,10.9,final
+2005,Mobility scooter users,16,14,2,2.0,final
+2005,Motorcyclists,78,75,3,9.5,final
+2005,Moped riders,62,54,8,7.6,final
+2005,People in vans and lorries,26,24,2,3.2,final
+2005,Other,6,6,0,0.7,final
+2005,Unknown,3,3,0,0.4,final
+2006,All road users,811,576,235,100.0,final
+2006,Cyclists,216,130,86,26.6,final
+2006,People in cars,340,242,98,41.9,final
+2006,Pedestrians,73,46,27,9.0,final
+2006,Mobility scooter users,21,14,7,2.6,final
+2006,Motorcyclists,59,54,5,7.3,final
+2006,Moped riders,66,59,7,8.1,final
+2006,People in vans and lorries,30,26,4,3.7,final
+2006,Other,6,5,1,0.7,final
+2006,Unknown,0,0,0,0.0,final
+2007,All road users,791,574,217,100.0,final
+2007,Cyclists,189,120,69,23.9,final
+2007,People in cars,317,228,89,40.1,final
+2007,Pedestrians,91,56,35,11.5,final
+2007,Mobility scooter users,13,9,4,1.6,final
+2007,Motorcyclists,65,62,3,8.2,final
+2007,Moped riders,67,57,10,8.5,final
+2007,People in vans and lorries,43,38,5,5.4,final
+2007,Other,5,4,1,0.6,final
+2007,Unknown,1,0,1,0.1,final
+2008,All road users,750,552,198,100.0,final
+2008,Cyclists,181,113,68,24.1,final
+2008,People in cars,317,236,81,42.3,final
+2008,Pedestrians,62,31,31,8.3,final
+2008,Mobility scooter users,22,16,6,2.9,final
+2008,Motorcyclists,67,64,3,8.9,final
+2008,Moped riders,54,47,7,7.2,final
+2008,People in vans and lorries,39,38,1,5.2,final
+2008,Other,6,5,1,0.8,final
+2008,Unknown,2,2,0,0.3,final
+2009,All road users,720,524,196,100.0,final
+2009,Cyclists,185,129,56,25.7,final
+2009,People in cars,296,216,80,41.1,final
+2009,Pedestrians,68,34,34,9.4,final
+2009,Mobility scooter users,12,9,3,1.7,final
+2009,Motorcyclists,70,65,5,9.7,final
+2009,Moped riders,55,40,15,7.6,final
+2009,People in vans and lorries,28,26,2,3.9,final
+2009,Other,1,1,0,0.1,final
+2009,Unknown,5,4,1,0.7,final
+2010,All road users,640,475,165,100.0,final
+2010,Cyclists,162,110,52,25.3,final
+2010,People in cars,246,191,55,38.4,final
+2010,Pedestrians,72,41,31,11.2,final
+2010,Mobility scooter users,19,13,6,3.0,final
+2010,Motorcyclists,63,56,7,9.8,final
+2010,Moped riders,43,33,10,6.7,final
+2010,People in vans and lorries,27,24,3,4.2,final
+2010,Other,7,6,1,1.1,final
+2010,Unknown,1,1,0,0.2,final
+2011,All road users,661,477,184,100.0,final
+2011,Cyclists,200,141,59,30.3,final
+2011,People in cars,231,159,72,34.9,final
+2011,Pedestrians,74,46,28,11.2,final
+2011,Mobility scooter users,29,17,12,4.4,final
+2011,Motorcyclists,52,52,0,7.9,final
+2011,Moped riders,45,35,10,6.8,final
+2011,People in vans and lorries,22,21,1,3.3,final
+2011,Other,7,5,2,1.1,final
+2011,Unknown,1,1,0,0.2,final
+2012,All road users,650,479,171,100.0,final
+2012,Cyclists,200,137,63,30.8,final
+2012,People in cars,232,165,67,35.7,final
+2012,Pedestrians,68,44,24,10.5,final
+2012,Mobility scooter users,23,19,4,3.5,final
+2012,Motorcyclists,54,51,3,8.3,final
+2012,Moped riders,50,42,8,7.7,final
+2012,People in vans and lorries,19,18,1,2.9,final
+2012,Other,3,2,1,0.5,final
+2012,Unknown,1,1,0,0.2,final
+2013,All road users,570,419,151,100.0,final
+2013,Cyclists,184,120,64,32.3,final
+2013,People in cars,193,150,43,33.9,final
+2013,Pedestrians,56,33,23,9.8,final
+2013,Mobility scooter users,32,27,5,5.6,final
+2013,Motorcyclists,29,29,0,5.1,final
+2013,Moped riders,53,37,16,9.3,final
+2013,People in vans and lorries,22,22,0,3.9,final
+2013,Other,1,1,0,0.2,final
+2013,Unknown,0,0,0,0.0,final
+2014,All road users,570,411,159,100.0,final
+2014,Cyclists,185,123,62,32.5,final
+2014,People in cars,187,124,63,32.8,final
+2014,Pedestrians,49,34,15,8.6,final
+2014,Mobility scooter users,27,21,6,4.7,final
+2014,Motorcyclists,55,53,2,9.6,final
+2014,Moped riders,47,37,10,8.2,final
+2014,People in vans and lorries,15,14,1,2.6,final
+2014,Other,3,3,0,0.5,final
+2014,Unknown,2,2,0,0.4,final
+2015,All road users,621,458,163,100.0,final
+2015,Cyclists,185,115,70,29.8,final
+2015,People in cars,224,167,57,36.1,final
+2015,Pedestrians,57,36,21,9.2,final
+2015,Mobility scooter users,41,36,5,6.6,final
+2015,Motorcyclists,47,46,1,7.6,final
+2015,Moped riders,45,36,9,7.2,final
+2015,People in vans and lorries,19,19,0,3.1,final
+2015,Other,2,2,0,0.3,final
+2015,Unknown,1,1,0,0.2,final
+2016,All road users,629,458,171,100.0,final
+2016,Cyclists,189,125,64,30.0,final
+2016,People in cars,231,167,64,36.7,final
+2016,Pedestrians,51,27,24,8.1,final
+2016,Mobility scooter users,38,30,8,6.0,final
+2016,Motorcyclists,45,44,1,7.2,final
+2016,Moped riders,44,36,8,7.0,final
+2016,People in vans and lorries,29,27,2,4.6,final
+2016,Other,2,2,0,0.3,final
+2016,Unknown,0,0,0,0.0,final
+2017,All road users,613,453,160,100.0,final
+2017,Cyclists,206,148,58,33.6,final
+2017,People in cars,201,142,59,32.8,final
+2017,Pedestrians,58,29,29,9.5,final
+2017,Mobility scooter users,25,19,6,4.1,final
+2017,Motorcyclists,51,50,1,8.3,final
+2017,Moped riders,46,41,5,7.5,final
+2017,People in vans and lorries,25,23,2,4.1,final
+2017,Other,1,1,0,0.2,final
+2017,Unknown,0,0,0,0.0,final
+2018,All road users,678,485,193,100.0,final
+2018,Cyclists,228,157,71,33.6,final
+2018,People in cars,233,163,70,34.4,final
+2018,Pedestrians,54,31,23,8.0,final
+2018,Mobility scooter users,44,33,11,6.5,final
+2018,Motorcyclists,42,39,3,6.2,final
+2018,Moped riders,39,29,10,5.8,final
+2018,People in vans and lorries,26,24,2,3.8,final
+2018,Other,12,9,3,1.8,final
+2018,Unknown,0,0,0,0.0,final
+2019,All road users,661,465,196,100.0,final
+2019,Cyclists,203,127,76,30.7,final
+2019,People in cars,237,159,78,35.9,final
+2019,Pedestrians,49,31,18,7.4,final
+2019,Mobility scooter users,42,33,9,6.4,final
+2019,Motorcyclists,52,50,2,7.9,final
+2019,Moped riders,45,34,11,6.8,final
+2019,People in vans and lorries,28,27,1,4.2,final
+2019,Other,5,4,1,0.8,final
+2019,Unknown,0,0,0,0.0,final
+2020,All road users,610,453,157,100.0,final
+2020,Cyclists,229,158,71,37.5,final
+2020,People in cars,195,141,54,32.0,final
+2020,Pedestrians,41,25,16,6.7,final
+2020,Mobility scooter users,34,27,7,5.6,final
+2020,Motorcyclists,44,43,1,7.2,final
+2020,Moped riders,36,31,5,5.9,final
+2020,People in vans and lorries,23,21,2,3.8,final
+2020,Other,8,7,1,1.3,final
+2020,Unknown,0,0,0,0.0,final
+2021,All road users,582,427,155,100.0,final
+2021,Cyclists,207,144,63,35.6,final
+2021,People in cars,175,129,46,30.1,final
+2021,Pedestrians,43,23,20,7.4,final
+2021,Mobility scooter users,32,23,9,5.5,final
+2021,Motorcyclists,52,51,1,8.9,final
+2021,Moped riders,50,37,13,8.6,final
+2021,People in vans and lorries,14,13,1,2.4,final
+2021,Other,9,7,2,1.5,final
+2021,Unknown,0,0,0,0.0,final
+2022,All road users,745,528,217,100.0,final
+2022,Cyclists,290,201,89,38.9,final
+2022,People in cars,221,146,75,29.7,final
+2022,Pedestrians,58,28,30,7.8,final
+2022,Mobility scooter users,40,29,11,5.4,final
+2022,Motorcyclists,45,42,3,6.0,final
+2022,Moped riders,54,46,8,7.2,final
+2022,People in vans and lorries,27,26,1,3.6,final
+2022,Other,10,10,0,1.3,final
+2022,Unknown,0,0,0,0.0,final
+2023,All road users,684,491,193,100.0,final
+2023,Cyclists,270,173,97,39.5,final
+2023,People in cars,194,144,50,28.4,final
+2023,Pedestrians,71,39,32,10.4,final
+2023,Mobility scooter users,53,44,9,7.7,final
+2023,Motorcyclists,46,44,2,6.7,final
+2023,Moped riders,32,30,2,4.7,final
+2023,People in vans and lorries,16,15,1,2.3,final
+2023,Other,2,2,0,0.3,final
+2023,Unknown,0,0,0,0.0,final
+2024,All road users,675,474,201,100.0,final
+2024,Cyclists,246,159,87,36.4,final
+2024,People in cars,220,167,53,32.6,final
+2024,Pedestrians,59,31,28,8.7,final
+2024,Mobility scooter users,57,38,19,8.4,final
+2024,Motorcyclists,56,53,3,8.3,final
+2024,Moped riders,30,21,9,4.4,final
+2024,People in vans and lorries,6,4,2,0.9,final
+2024,Other,1,1,0,0.1,final
+2024,Unknown,0,0,0,0.0,final
+2025,All road users,759,575,184,100.0,final
+2025,Cyclists,281,206,75,37.0,final
+2025,People in cars,228,171,57,30.0,final
+2025,Pedestrians,59,34,25,7.8,final
+2025,Mobility scooter users,54,43,11,7.1,final
+2025,Motorcyclists,53,42,11,7.0,final
+2025,Moped riders,38,34,4,5.0,final
+2025,People in vans and lorries,40,40,0,5.3,final
+2025,Other,6,5,1,0.8,final
+2025,Unknown,0,0,0,0.0,final
